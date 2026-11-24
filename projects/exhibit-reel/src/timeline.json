@@ -1,0 +1,1146 @@
+{
+ "fps": 30,
+ "frames": 1483,
+ "title": "The Diwali Spike",
+ "counter": "PART",
+ "theme": "paper",
+ "source": "18 Meta ad accounts, blended · read 12 Nov 2026 · enquiry = a chat started from an ad, not a booking",
+ "stack": [
+  "Cost per enquiry",
+  "18 ad accounts",
+  "September ₹147",
+  "October ₹165",
+  "Diwali week ₹210",
+  "Price to show the ad",
+  "Check two numbers"
+ ],
+ "keyword": "SPIKE",
+ "beats": [
+  {
+   "id": "b1",
+   "label": "Cost of one enquiry",
+   "flag": true,
+   "say": "Did your enquiries cost more this Diwali?",
+   "hi": {
+    "more": "accent",
+    "Diwali": "ink"
+   },
+   "tags": {
+    "Diwali": "2026"
+   },
+   "exhibit": {
+    "type": "bars",
+    "prefix": "₹",
+    "rows": [
+     {
+      "label": "September",
+      "value": 147,
+      "tone": "steel",
+      "at": 3
+     },
+     {
+      "label": "October",
+      "value": 165,
+      "tone": "ink",
+      "at": "enquiries"
+     },
+     {
+      "label": "Diwali week",
+      "value": 210,
+      "tone": "accent",
+      "at": "more"
+     }
+    ]
+   },
+   "from": 0,
+   "words": [
+    {
+     "w": "Did",
+     "f": 3,
+     "t": 7
+    },
+    {
+     "w": "your",
+     "f": 7,
+     "t": 10
+    },
+    {
+     "w": "enquiries",
+     "f": 10,
+     "t": 26
+    },
+    {
+     "w": "cost",
+     "f": 26,
+     "t": 37
+    },
+    {
+     "w": "more",
+     "f": 37,
+     "t": 45
+    },
+    {
+     "w": "this",
+     "f": 45,
+     "t": 52
+    },
+    {
+     "w": "Diwali?",
+     "f": 52,
+     "t": 62
+    }
+   ],
+   "to": 70
+  },
+  {
+   "id": "b2",
+   "label": "Where the numbers come from",
+   "say": "In our accounts, they did. We checked 18.",
+   "hi": {
+    "18": "accent"
+   },
+   "exhibit": {
+    "type": "tiles",
+    "count": 18,
+    "label": "ad accounts",
+    "at": "accounts",
+    "groups": [
+     {
+      "n": 8,
+      "label": "clinics",
+      "tone": "ink"
+     },
+     {
+      "n": 3,
+      "label": "salons",
+      "tone": "accent"
+     },
+     {
+      "n": 2,
+      "label": "online stores",
+      "tone": "gold"
+     },
+     {
+      "n": 5,
+      "label": "others",
+      "tone": "steel"
+     }
+    ]
+   },
+   "from": 70,
+   "words": [
+    {
+     "w": "In",
+     "f": 72,
+     "t": 76
+    },
+    {
+     "w": "our",
+     "f": 76,
+     "t": 80
+    },
+    {
+     "w": "accounts,",
+     "f": 80,
+     "t": 91
+    },
+    {
+     "w": "they",
+     "f": 91,
+     "t": 97
+    },
+    {
+     "w": "did.",
+     "f": 97,
+     "t": 106
+    },
+    {
+     "w": "We",
+     "f": 116,
+     "t": 120
+    },
+    {
+     "w": "checked",
+     "f": 120,
+     "t": 129
+    },
+    {
+     "w": "18.",
+     "f": 129,
+     "t": 138
+    }
+   ],
+   "to": 149
+  },
+  {
+   "id": "b3",
+   "label": "September to Diwali week",
+   "flag": true,
+   "say": "One enquiry went from ₹147 in September to ₹210 in Diwali week.",
+   "hi": {
+    "₹147": "ink",
+    "₹210": "accent"
+   },
+   "exhibit": {
+    "type": "kpis",
+    "tiles": [
+     {
+      "label": "September",
+      "value": 147,
+      "prefix": "₹",
+      "at": "₹147",
+      "sub": "one enquiry"
+     },
+     {
+      "label": "Diwali week",
+      "value": 210,
+      "from": 147,
+      "prefix": "₹",
+      "tone": "accent",
+      "at": "₹210",
+      "sub": "one enquiry"
+     }
+    ],
+    "loop": 1,
+    "loopAt": "Diwali",
+    "foot": "Enquiry = a chat started from an Instagram or Facebook ad. Not a booking.",
+    "footAt": "enquiry"
+   },
+   "from": 149,
+   "words": [
+    {
+     "w": "One",
+     "f": 151,
+     "t": 157
+    },
+    {
+     "w": "enquiry",
+     "f": 157,
+     "t": 171
+    },
+    {
+     "w": "went",
+     "f": 171,
+     "t": 182
+    },
+    {
+     "w": "from",
+     "f": 182,
+     "t": 188
+    },
+    {
+     "w": "₹147",
+     "f": 188,
+     "t": 206
+    },
+    {
+     "w": "in",
+     "f": 233,
+     "t": 238
+    },
+    {
+     "w": "September",
+     "f": 238,
+     "t": 253
+    },
+    {
+     "w": "to",
+     "f": 253,
+     "t": 269
+    },
+    {
+     "w": "₹210",
+     "f": 269,
+     "t": 288
+    },
+    {
+     "w": "in",
+     "f": 288,
+     "t": 310
+    },
+    {
+     "w": "Diwali",
+     "f": 310,
+     "t": 324
+    },
+    {
+     "w": "week.",
+     "f": 324,
+     "t": 332
+    }
+   ],
+   "to": 340
+  },
+  {
+   "id": "b4",
+   "label": "The first guess",
+   "wipe": true,
+   "say": "The easy answer: festive season, so ads got expensive.",
+   "hi": {
+    "easy": "ink",
+    "expensive": "accent"
+   },
+   "exhibit": {
+    "type": "typing",
+    "chip": "The easy answer",
+    "fields": [
+     {
+      "label": "Why did enquiries cost more?",
+      "text": "Festive season.",
+      "at": "festive"
+     },
+     {
+      "label": "So…",
+      "text": "Ads got expensive.",
+      "at": "ads"
+     }
+    ]
+   },
+   "from": 340,
+   "words": [
+    {
+     "w": "The",
+     "f": 342,
+     "t": 346
+    },
+    {
+     "w": "easy",
+     "f": 346,
+     "t": 354
+    },
+    {
+     "w": "answer:",
+     "f": 354,
+     "t": 368
+    },
+    {
+     "w": "festive",
+     "f": 382,
+     "t": 388
+    },
+    {
+     "w": "season,",
+     "f": 388,
+     "t": 401
+    },
+    {
+     "w": "so",
+     "f": 406,
+     "t": 410
+    },
+    {
+     "w": "ads",
+     "f": 410,
+     "t": 420
+    },
+    {
+     "w": "got",
+     "f": 420,
+     "t": 426
+    },
+    {
+     "w": "expensive.",
+     "f": 426,
+     "t": 439
+    }
+   ],
+   "to": 449
+  },
+  {
+   "id": "b5",
+   "label": "What 18 accounts showed",
+   "say": "But in October, showing the ad did not cost more.",
+   "hi": {
+    "not": "accent"
+   },
+   "exhibit": {
+    "type": "versus",
+    "a": {
+     "kicker": "The first guess",
+     "text": "Ads got expensive"
+    },
+    "b": {
+     "kicker": "What the accounts showed",
+     "text": "Showing the ad did not cost more"
+    },
+    "strikeAt": "showing",
+    "bAt": "not",
+    "stamp": "October",
+    "stampAt": "more"
+   },
+   "from": 449,
+   "words": [
+    {
+     "w": "But",
+     "f": 451,
+     "t": 454
+    },
+    {
+     "w": "in",
+     "f": 454,
+     "t": 457
+    },
+    {
+     "w": "October,",
+     "f": 457,
+     "t": 471
+    },
+    {
+     "w": "showing",
+     "f": 480,
+     "t": 489
+    },
+    {
+     "w": "the",
+     "f": 489,
+     "t": 494
+    },
+    {
+     "w": "ad",
+     "f": 494,
+     "t": 502
+    },
+    {
+     "w": "did",
+     "f": 502,
+     "t": 506
+    },
+    {
+     "w": "not",
+     "f": 506,
+     "t": 512
+    },
+    {
+     "w": "cost",
+     "f": 512,
+     "t": 520
+    },
+    {
+     "w": "more.",
+     "f": 520,
+     "t": 530
+    }
+   ],
+   "to": 536
+  },
+  {
+   "id": "b6",
+   "label": "The price of the ad, October vs September",
+   "say": "Showing it a thousand times cost about 5% less. So did a click.",
+   "hi": {
+    "5%": "accent",
+    "click": "ink"
+   },
+   "exhibit": {
+    "type": "kpis",
+    "tiles": [
+     {
+      "label": "Shown 1,000 times",
+      "value": -5,
+      "suffix": "%",
+      "tone": "accent",
+      "at": "thousand"
+     },
+     {
+      "label": "One click",
+      "value": -5,
+      "suffix": "%",
+      "tone": "accent",
+      "at": "So"
+     }
+    ],
+    "foot": "October vs September · the median of 18 accounts",
+    "footAt": "less"
+   },
+   "from": 536,
+   "words": [
+    {
+     "w": "Showing",
+     "f": 538,
+     "t": 546
+    },
+    {
+     "w": "it",
+     "f": 546,
+     "t": 550
+    },
+    {
+     "w": "a",
+     "f": 550,
+     "t": 553
+    },
+    {
+     "w": "thousand",
+     "f": 553,
+     "t": 564
+    },
+    {
+     "w": "times",
+     "f": 564,
+     "t": 578
+    },
+    {
+     "w": "cost",
+     "f": 578,
+     "t": 586
+    },
+    {
+     "w": "about",
+     "f": 586,
+     "t": 595
+    },
+    {
+     "w": "5%",
+     "f": 595,
+     "t": 608
+    },
+    {
+     "w": "less.",
+     "f": 618,
+     "t": 628
+    },
+    {
+     "w": "So",
+     "f": 643,
+     "t": 647
+    },
+    {
+     "w": "did",
+     "f": 647,
+     "t": 651
+    },
+    {
+     "w": "a",
+     "f": 651,
+     "t": 655
+    },
+    {
+     "w": "click.",
+     "f": 655,
+     "t": 662
+    }
+   ],
+   "to": 667
+  },
+  {
+   "id": "b7",
+   "label": "Where it changed",
+   "say": "People saw the ads. People clicked. A smaller share sent a message.",
+   "hi": {
+    "smaller": "accent"
+   },
+   "exhibit": {
+    "type": "bars",
+    "values": false,
+    "rows": [
+     {
+      "label": "Saw the ad",
+      "value": 100,
+      "tone": "steel",
+      "at": 2
+     },
+     {
+      "label": "Clicked",
+      "value": 62,
+      "tone": "ink",
+      "at": "clicked"
+     },
+     {
+      "label": "Messages per click",
+      "value": 36,
+      "tone": "accent",
+      "at": "A",
+      "shrinkTo": 0.8,
+      "shrinkAt": "share"
+     }
+    ],
+    "note": "An illustration, not to scale",
+    "noteAt": "message"
+   },
+   "from": 667,
+   "words": [
+    {
+     "w": "People",
+     "f": 669,
+     "t": 677
+    },
+    {
+     "w": "saw",
+     "f": 677,
+     "t": 685
+    },
+    {
+     "w": "the",
+     "f": 685,
+     "t": 690
+    },
+    {
+     "w": "ads.",
+     "f": 690,
+     "t": 700
+    },
+    {
+     "w": "People",
+     "f": 705,
+     "t": 713
+    },
+    {
+     "w": "clicked.",
+     "f": 713,
+     "t": 724
+    },
+    {
+     "w": "A",
+     "f": 737,
+     "t": 741
+    },
+    {
+     "w": "smaller",
+     "f": 741,
+     "t": 751
+    },
+    {
+     "w": "share",
+     "f": 751,
+     "t": 761
+    },
+    {
+     "w": "sent",
+     "f": 761,
+     "t": 768
+    },
+    {
+     "w": "a",
+     "f": 768,
+     "t": 773
+    },
+    {
+     "w": "message.",
+     "f": 773,
+     "t": 781
+    }
+   ],
+   "to": 791
+  },
+  {
+   "id": "b8",
+   "label": "Why, as far as we can tell",
+   "say": "Our reading: the customer was busy with the big online sales.",
+   "hi": {
+    "reading": "ink",
+    "busy": "accent"
+   },
+   "exhibit": {
+    "type": "doc",
+    "title": "Our reading",
+    "sub": "18 ad accounts · October 2026",
+    "rows": [
+     [
+      "Who",
+      "The customer"
+     ],
+     [
+      "Was",
+      "Busy with online sales"
+     ]
+    ],
+    "hiRow": 1,
+    "hiAt": "busy",
+    "stamp": "Not a measured cause",
+    "stampAt": "sales",
+    "stampTone": "ink",
+    "stampX": 250
+   },
+   "from": 791,
+   "words": [
+    {
+     "w": "Our",
+     "f": 794,
+     "t": 799
+    },
+    {
+     "w": "reading:",
+     "f": 799,
+     "t": 809
+    },
+    {
+     "w": "the",
+     "f": 822,
+     "t": 825
+    },
+    {
+     "w": "customer",
+     "f": 825,
+     "t": 836
+    },
+    {
+     "w": "was",
+     "f": 836,
+     "t": 843
+    },
+    {
+     "w": "busy",
+     "f": 843,
+     "t": 854
+    },
+    {
+     "w": "with",
+     "f": 854,
+     "t": 861
+    },
+    {
+     "w": "the",
+     "f": 861,
+     "t": 865
+    },
+    {
+     "w": "big",
+     "f": 865,
+     "t": 870
+    },
+    {
+     "w": "online",
+     "f": 870,
+     "t": 884
+    },
+    {
+     "w": "sales.",
+     "f": 884,
+     "t": 896
+    }
+   ],
+   "to": 907
+  },
+  {
+   "id": "b9",
+   "label": "Before you blame the ads",
+   "wipe": true,
+   "flag": true,
+   "say": "So before you blame your ads, check two numbers: the price of showing the ad, and the cost of an enquiry.",
+   "hi": {
+    "two": "accent",
+    "price": "ink",
+    "cost": "ink"
+   },
+   "exhibit": {
+    "type": "checks",
+    "chip": "Pro tip",
+    "items": [
+     {
+      "text": "The price of showing the ad",
+      "at": "price"
+     },
+     {
+      "text": "The cost of an enquiry",
+      "at": "cost"
+     }
+    ]
+   },
+   "from": 907,
+   "words": [
+    {
+     "w": "So",
+     "f": 909,
+     "t": 913
+    },
+    {
+     "w": "before",
+     "f": 913,
+     "t": 920
+    },
+    {
+     "w": "you",
+     "f": 920,
+     "t": 925
+    },
+    {
+     "w": "blame",
+     "f": 925,
+     "t": 932
+    },
+    {
+     "w": "your",
+     "f": 932,
+     "t": 938
+    },
+    {
+     "w": "ads,",
+     "f": 938,
+     "t": 947
+    },
+    {
+     "w": "check",
+     "f": 957,
+     "t": 960
+    },
+    {
+     "w": "two",
+     "f": 960,
+     "t": 968
+    },
+    {
+     "w": "numbers:",
+     "f": 968,
+     "t": 980
+    },
+    {
+     "w": "the",
+     "f": 993,
+     "t": 998
+    },
+    {
+     "w": "price",
+     "f": 998,
+     "t": 1004
+    },
+    {
+     "w": "of",
+     "f": 1004,
+     "t": 1010
+    },
+    {
+     "w": "showing",
+     "f": 1010,
+     "t": 1019
+    },
+    {
+     "w": "the",
+     "f": 1019,
+     "t": 1025
+    },
+    {
+     "w": "ad,",
+     "f": 1025,
+     "t": 1034
+    },
+    {
+     "w": "and",
+     "f": 1034,
+     "t": 1040
+    },
+    {
+     "w": "the",
+     "f": 1040,
+     "t": 1044
+    },
+    {
+     "w": "cost",
+     "f": 1044,
+     "t": 1051
+    },
+    {
+     "w": "of",
+     "f": 1051,
+     "t": 1057
+    },
+    {
+     "w": "an",
+     "f": 1057,
+     "t": 1059
+    },
+    {
+     "w": "enquiry.",
+     "f": 1059,
+     "t": 1071
+    }
+   ],
+   "to": 1084
+  },
+  {
+   "id": "b10",
+   "label": "Our accounts, September to October",
+   "flag": true,
+   "say": "In our accounts this October, the ads did not cost more. The enquiries did.",
+   "hi": {
+    "not": "ink",
+    "enquiries": "accent"
+   },
+   "exhibit": {
+    "type": "slope",
+    "left": "September",
+    "right": "October",
+    "series": [
+     {
+      "name": "price to show the ad",
+      "from": 100,
+      "to": 95,
+      "tone": "ink",
+      "label": "−5%",
+      "at": "ads"
+     },
+     {
+      "name": "cost per enquiry",
+      "from": 100,
+      "to": 112,
+      "tone": "accent",
+      "label": "+12%",
+      "at": "enquiries"
+     }
+    ],
+    "foot": "−5% is the median account. +12% is all 18 accounts blended."
+   },
+   "from": 1084,
+   "words": [
+    {
+     "w": "In",
+     "f": 1086,
+     "t": 1089
+    },
+    {
+     "w": "our",
+     "f": 1089,
+     "t": 1092
+    },
+    {
+     "w": "accounts",
+     "f": 1092,
+     "t": 1103
+    },
+    {
+     "w": "this",
+     "f": 1103,
+     "t": 1111
+    },
+    {
+     "w": "October,",
+     "f": 1111,
+     "t": 1125
+    },
+    {
+     "w": "the",
+     "f": 1134,
+     "t": 1136
+    },
+    {
+     "w": "ads",
+     "f": 1136,
+     "t": 1145
+    },
+    {
+     "w": "did",
+     "f": 1145,
+     "t": 1151
+    },
+    {
+     "w": "not",
+     "f": 1151,
+     "t": 1157
+    },
+    {
+     "w": "cost",
+     "f": 1157,
+     "t": 1164
+    },
+    {
+     "w": "more.",
+     "f": 1164,
+     "t": 1178
+    },
+    {
+     "w": "The",
+     "f": 1190,
+     "t": 1193
+    },
+    {
+     "w": "enquiries",
+     "f": 1193,
+     "t": 1205
+    },
+    {
+     "w": "did.",
+     "f": 1205,
+     "t": 1221
+    }
+   ],
+   "to": 1226
+  },
+  {
+   "id": "b11",
+   "label": "Save this",
+   "wipe": true,
+   "say": "Save this for the next festive season, and send it to a friend who blames the ads.",
+   "hi": {
+    "Save": "accent",
+    "send": "ink"
+   },
+   "exhibit": {
+    "type": "save",
+    "saveAt": "Save",
+    "sendAt": "send",
+    "quote": "It's the ads.",
+    "quoteAt": "friend"
+   },
+   "from": 1226,
+   "words": [
+    {
+     "w": "Save",
+     "f": 1228,
+     "t": 1236
+    },
+    {
+     "w": "this",
+     "f": 1236,
+     "t": 1242
+    },
+    {
+     "w": "for",
+     "f": 1242,
+     "t": 1247
+    },
+    {
+     "w": "the",
+     "f": 1247,
+     "t": 1250
+    },
+    {
+     "w": "next",
+     "f": 1250,
+     "t": 1257
+    },
+    {
+     "w": "festive",
+     "f": 1257,
+     "t": 1267
+    },
+    {
+     "w": "season,",
+     "f": 1267,
+     "t": 1281
+    },
+    {
+     "w": "and",
+     "f": 1281,
+     "t": 1296
+    },
+    {
+     "w": "send",
+     "f": 1296,
+     "t": 1303
+    },
+    {
+     "w": "it",
+     "f": 1303,
+     "t": 1307
+    },
+    {
+     "w": "to",
+     "f": 1307,
+     "t": 1311
+    },
+    {
+     "w": "a",
+     "f": 1311,
+     "t": 1316
+    },
+    {
+     "w": "friend",
+     "f": 1316,
+     "t": 1322
+    },
+    {
+     "w": "who",
+     "f": 1322,
+     "t": 1330
+    },
+    {
+     "w": "blames",
+     "f": 1330,
+     "t": 1338
+    },
+    {
+     "w": "the",
+     "f": 1338,
+     "t": 1346
+    },
+    {
+     "w": "ads.",
+     "f": 1346,
+     "t": 1355
+    }
+   ],
+   "to": 1364
+  },
+  {
+   "id": "b12",
+   "label": "Comment SPIKE",
+   "flag": true,
+   "say": "Comment SPIKE and I'll send you the two-number check.",
+   "hi": {
+    "SPIKE": "accent"
+   },
+   "tags": {
+    "SPIKE": "DM"
+   },
+   "exhibit": {
+    "type": "comment",
+    "keyword": "SPIKE",
+    "promise": "the two-number check",
+    "typeAt": "SPIKE",
+    "sendAt": "send",
+    "cards": [
+     {
+      "kicker": "Diwali week",
+      "big": "₹210"
+     },
+     {
+      "kicker": "Ad price, Oct",
+      "big": "−5%"
+     },
+     {
+      "kicker": "Accounts",
+      "big": "18"
+     }
+    ]
+   },
+   "from": 1364,
+   "words": [
+    {
+     "w": "Comment",
+     "f": 1367,
+     "t": 1376
+    },
+    {
+     "w": "SPIKE",
+     "f": 1376,
+     "t": 1386
+    },
+    {
+     "w": "and",
+     "f": 1398,
+     "t": 1401
+    },
+    {
+     "w": "I'll",
+     "f": 1401,
+     "t": 1406
+    },
+    {
+     "w": "send",
+     "f": 1406,
+     "t": 1410
+    },
+    {
+     "w": "you",
+     "f": 1410,
+     "t": 1415
+    },
+    {
+     "w": "the",
+     "f": 1415,
+     "t": 1419
+    },
+    {
+     "w": "two-number",
+     "f": 1419,
+     "t": 1431
+    },
+    {
+     "w": "check.",
+     "f": 1431,
+     "t": 1440
+    }
+   ],
+   "to": 1483
+  }
+ ]
+}

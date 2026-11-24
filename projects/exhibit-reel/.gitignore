@@ -1,0 +1,6 @@
+node_modules
+out
+.remotion
+public/voice.wav
+__pycache__/
+reels/*/voice.wav
