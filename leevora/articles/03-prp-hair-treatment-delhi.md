@@ -29,7 +29,7 @@ author: "Leevora Aesthetics editorial team"
 
 PRP is platelet-rich plasma: a small sample of your own blood is spun in a centrifuge, and the platelet-rich part is injected into the thinning areas of your scalp. For pattern hair loss, trials suggest it works, modestly.
 
-You may have three quotes on your phone for these three letters, one a fraction of another. Start with the research. A 2024 meta-analysis in *Anais Brasileiros de Dermatologia* pooled 13 randomised trials and found roughly 28 more hairs per square centimetre with PRP than with placebo. Its authors rated that evidence as low certainty: the trials were small, varied widely and showed publication bias.
+You may have three quotes on your phone for these three letters, one a fraction of another. A 2024 meta-analysis in *Anais Brasileiros de Dermatologia* pooled 13 randomised trials and found roughly 28 more hairs per square centimetre with PRP than with placebo. Its authors rated that evidence as low certainty: the trials were small, varied widely and showed publication bias.
 
 So the fair reading is "probably helps, modestly, in the right person". GFC is a related option with [its own page](/hair/gfc/), and [PRP for hair at Leevora](/hair/prp/) has one too.
 
@@ -64,7 +64,7 @@ Read these as reports, not our promise. Leevora quotes no session numbers online
 
 It is not permanent. Pattern hair loss is hereditary and keeps going, and PRP does not switch it off, so any gain needs upkeep. The AAD says repeat injections are needed. None of the reviews we read could say how long a gain lasts once sessions stop.
 
-Other treatments share this. The AAD says of minoxidil: "If you stop applying minoxidil, you lose its benefits." Count the upkeep when you compare prices.
+Minoxidil behaves the same way. The AAD says: "If you stop applying minoxidil, you lose its benefits." Count the upkeep when you compare prices.
 
 ## Is PRP hair treatment painful, and what are the side effects?
 
@@ -87,9 +87,9 @@ Four things decide it: how the PRP is prepared, who injects it, how many session
 | Sessions | A per-session price says little without the course and upkeep | What will a year cost? |
 | Inclusions | Consultation, numbing and reviews may or may not be counted | What does this cover? |
 
-Compare the full course, the same preparation and the same grade of person. A low per-session price for an unexplained preparation by an unnamed person is a different purchase.
+Compare the full course, the same preparation and the same grade of person. A low per-session price for an unexplained preparation is a different purchase.
 
-At Leevora, a qualified doctor carries out PRP, and the price is explained at the consultation. We are near Subhash Nagar Metro (Blue Line, Gate no. 3), two stops from Rajouri Garden. [Book a consultation online](/book/).
+At Leevora, a qualified doctor carries out PRP, and the price is explained at the consultation. We are in West Delhi, near Subhash Nagar Metro Station (Blue Line, Gate no. 3), two stops from Rajouri Garden. [Book a consultation online](/book/).
 
 <!-- OWNER: optional. Add your real starting price here, e.g. "At Leevora, this starts from Rs ____ per session." -->
 
