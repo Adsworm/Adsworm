@@ -1,6 +1,7 @@
 # Leevora Aesthetics: Google Business Profile Build-up Kit (start from zero)
 
 _Everything here is copy-paste ready. Facts match leevoraaesthetics.com. Keywords were checked on Google India autocomplete on 10 Nov 2026._
+_Updated 13 Dec 2026: the website now says laser hair reduction and fat freezing are "assessed and overseen by a qualified doctor" (a trained therapist carries out the session). The wording below matches that. Exosome and PDRN lines no longer say who carries them out._
 _This file replaces `02-gbp-captions-batch-1.md` and `06-gbp-post-services-overview.md`._
 
 ## How to use this kit
@@ -24,9 +25,9 @@ Nothing else in the name. Adding keywords to it can get the profile suspended.
 
 Use "Dermatologist" only if an MD dermatologist practises at the clinic.
 
-## A3. Business description (658 of 750 characters)
+## A3. Business description (662 of 750 characters)
 ```
-Leevora Aesthetics is a skin clinic and unisex salon at Subhash Nagar Metro, West Delhi, two stops from Rajouri Garden. A qualified doctor carries out the clinical treatments: laser hair reduction (laser hair removal) for women and men, PRP, GFC and exosome therapy for hair fall, PDRN skin boosters, anti-wrinkle injections, dermal fillers, HydraFacial, chemical peels, pigmentation care, fat freezing and a weight-management programme. The salon offers haircuts, hair colour, hair wash and blow-dry, hair spa and hair extensions. Every first visit starts with a consultation, which has no fee. Gate 3, Subhash Nagar Metro. Open every day, 10:30 am to 8 pm.
+Leevora Aesthetics is a skin clinic and unisex salon at Subhash Nagar Metro, West Delhi, two stops from Rajouri Garden. A qualified doctor assesses every clinical treatment first: laser hair reduction (laser hair removal) for women and men, PRP, GFC and exosome therapy for hair fall, PDRN skin boosters, anti-wrinkle injections, dermal fillers, HydraFacial, chemical peels, pigmentation care, fat freezing and a weight-management programme. The salon offers haircuts, hair colour, hair wash and blow-dry, hair spa and hair extensions. Every first visit starts with a consultation, which has no fee. Gate 3, Subhash Nagar Metro. Open every day, 10:30 am to 8 pm.
 ```
 
 ## A4. Contact and hours
@@ -39,17 +40,17 @@ Leevora Aesthetics is a skin clinic and unisex salon at Subhash Nagar Metro, Wes
 - Turn on **WhatsApp / chat** in the profile if the option is shown.
 
 ## A5. Services (add each one under "Services"; every description is under 300 characters)
-**Laser hair reduction (laser hair removal)** (215 chars)
+**Laser hair reduction (laser hair removal)** (229 chars)
 ```
-Laser hair reduction for women and men at Subhash Nagar Metro, two stops from Rajouri Garden. Full body or one area. Carried out by a qualified doctor after a look at your skin and hair. The consultation has no fee.
+Laser hair reduction for women and men at Subhash Nagar Metro, two stops from Rajouri Garden. Full body or one area. Assessed and overseen by a qualified doctor, who looks at your skin and hair first. The consultation has no fee.
 ```
 **Full body laser hair reduction** (161 chars)
 ```
 Full body laser hair removal in West Delhi, planned as a course of sessions. A qualified doctor checks skin and hair first, then explains the plan and its price.
 ```
-**Beard laser for men** (157 chars)
+**Beard laser for men** (167 chars)
 ```
-Laser hair removal for men: beard line shaping along the cheek, jaw and neck. We mark the line with you at a mirror first. Carried out by a qualified doctor.
+Laser hair removal for men: beard line shaping along the cheek, jaw and neck. We mark the line with you at a mirror first. Assessed and overseen by a qualified doctor.
 ```
 **PRP hair treatment** (174 chars)
 ```
@@ -59,13 +60,13 @@ PRP hair treatment for hair fall and thinning, prepared from your own blood and 
 ```
 GFC (growth factor concentrate) hair treatment, prepared from your own blood and done by a doctor only. The doctor explains whether GFC or PRP suits your scalp.
 ```
-**Exosome therapy for hair** (167 chars)
+**Exosome therapy for hair** (137 chars)
 ```
-Exosome hair therapy in Delhi, carried out by a doctor only. Discussed alongside PRP and GFC after the doctor has looked at your scalp and the cause of your hair fall.
+Exosome hair therapy in Delhi. Discussed alongside PRP and GFC after the doctor has looked at your scalp and the cause of your hair fall.
 ```
-**PDRN skin booster** (149 chars)
+**PDRN skin booster** (154 chars)
 ```
-PDRN skin booster, often searched as the salmon DNA treatment. Carried out by a doctor only, after a camera skin analysis. Subhash Nagar, West Delhi.
+PDRN skin booster, often searched as the salmon DNA treatment. A doctor assesses your skin first, after a camera skin analysis. Subhash Nagar, West Delhi.
 ```
 **Anti-wrinkle injections** (162 chars)
 ```
@@ -151,12 +152,12 @@ Hair extensions for length and volume, matched to your hair's colour and texture
 - **Creative:** Your carousel slide 01 ("Skin, laser, hair. Plus a salon."), without the WhatsApp number.
 - **Searches it targets:** skin clinic subhash nagar · unisex salon subhash nagar · laser hair removal west delhi
 
-**Caption** (654 characters)
+**Caption** (657 characters)
 ```
 Skin clinic and unisex salon at Subhash Nagar Metro, West Delhi. At Leevora Aesthetics, a doctor looks at your skin or scalp first, and the consultation has no fee.
 
 → Laser hair reduction (laser hair removal) for women and men
-→ Hair fall: PRP, GFC and exosome therapy, by a doctor only
+→ Hair fall: PRP and GFC by a doctor only, and exosome therapy
 → Skin: PDRN skin boosters, HydraFacial, chemical peels, pigmentation care
 → Anti-wrinkle injections and dermal fillers
 → Body: fat freezing and a weight-management programme
@@ -168,12 +169,12 @@ Individual results vary.
 
 ## POST 2: Laser hair reduction
 - **Type:** Update · **Button:** Call now
-- **Creative:** Headline: "Laser hair reduction, carried out by a doctor." Sub-line: "Full body, or one area." Photo: the laser room or handpiece in use.
+- **Creative:** Headline: "Laser hair reduction, overseen by a doctor." Sub-line: "Full body, or one area." Photo: the laser room or handpiece in use.
 - **Searches it targets:** laser hair reduction in rajouri garden · laser hair removal rajouri garden / west delhi
 
-**Caption** (581 characters)
+**Caption** (591 characters)
 ```
-Laser hair reduction near Rajouri Garden, carried out by a qualified doctor. At Leevora Aesthetics, your skin and hair are checked first, because both decide how the laser is set and how many sessions you need.
+Laser hair reduction near Rajouri Garden, assessed and overseen by a qualified doctor. At Leevora Aesthetics, your skin and hair are checked first, because both decide how the laser is set and how many sessions you need.
 
 Full body or one area: face, underarms, arms, legs or back. For women and men.
 
@@ -238,9 +239,9 @@ Gate 3, Subhash Nagar Metro, West Delhi. Open every day, 10:30 am to 8 pm.
 - **Creative:** Headline: "Fat freezing. One small area at a time." Sub-line: "Decided by a doctor." Photo: the machine or treatment room. No before/after bodies.
 - **Searches it targets:** fat freezing in delhi · fat freezing treatment in delhi · cryolipolysis in delhi
 
-**Caption** (532 characters)
+**Caption** (552 characters)
 ```
-Fat freezing in West Delhi (cryolipolysis), carried out by a doctor at Leevora Aesthetics, Subhash Nagar.
+Fat freezing in West Delhi (cryolipolysis), assessed and overseen by a qualified doctor at Leevora Aesthetics, Subhash Nagar.
 
 A cooled applicator is held on one small area at a time. It is not a way to lose weight, and we say that at the start.
 
@@ -302,12 +303,12 @@ Gate 3, Subhash Nagar Metro, West Delhi. Open every day, 10:30 am to 8 pm.
 
 ## POST 10: Exosome therapy
 - **Type:** Update · **Button:** Call now
-- **Creative:** Headline: "Exosome therapy for hair. By a doctor only." Sub-line: "PRP, GFC or exosomes: which suits you?"
+- **Creative:** Headline: "Exosome therapy for hair. A doctor assesses first." Sub-line: "PRP, GFC or exosomes: which suits you?"
 - **Searches it targets:** exosome therapy in delhi · exosome hair therapy in delhi · exosome therapy for hair loss in delhi
 
-**Caption** (513 characters)
+**Caption** (519 characters)
 ```
-Exosome therapy for hair fall in Delhi, carried out by a doctor only, at Leevora Aesthetics, Subhash Nagar.
+Exosome therapy for hair fall in Delhi, at Leevora Aesthetics, Subhash Nagar. A doctor assesses your scalp first.
 
 Exosome hair therapy is one of the newer options people ask about alongside PRP and GFC. It is not right for everyone. The doctor looks at your scalp and the cause of your hair fall first, then explains which of the three, if any, suits you, and what each costs.
 
@@ -339,11 +340,11 @@ Suitability is assessed at a consultation. Results vary from person to person.
 - **Creative:** Headline: "A sharp beard line, without the daily razor." Photo: a man's beard line, grooming style.
 - **Searches it targets:** laser hair removal for men in delhi · laser hair removal for men beard
 
-**Caption** (463 characters)
+**Caption** (486 characters)
 ```
 Laser hair removal for men in West Delhi: beard line shaping at Leevora Aesthetics, Subhash Nagar.
 
-We mark the line with you at a mirror first: cheek line, jaw and neck. Then a qualified doctor carries out the laser hair reduction over a course of sessions.
+We mark the line with you at a mirror first: cheek line, jaw and neck. The laser hair reduction is then planned as a course of sessions, assessed and overseen by a qualified doctor.
 
 Chest, back and shoulders can be planned too. The consultation has no fee.
 
@@ -356,9 +357,9 @@ Results vary from person to person.
 - **Creative:** Headline: "PDRN skin booster." Sub-line: "Skin analysis first." Photo: close-up of skin (your slide 02 style).
 - **Searches it targets:** pdrn skin booster in delhi · pdrn treatment in delhi · salmon dna treatment in delhi · skin booster in delhi
 
-**Caption** (495 characters)
+**Caption** (500 characters)
 ```
-PDRN skin booster in Delhi, carried out by a doctor only, at Leevora Aesthetics, Subhash Nagar.
+PDRN skin booster in Delhi, at Leevora Aesthetics, Subhash Nagar. A doctor assesses your skin first.
 
 PDRN, often searched as the salmon DNA treatment, is a skin booster people ask about for dull, tired-looking skin. Every visit starts with a camera skin analysis, so the doctor can tell you whether it suits your skin, or whether something simpler would do.
 
