@@ -29,7 +29,7 @@ author: "Leevora Aesthetics editorial team"
 
 It is real: a PDRN skin booster places purified fragments of DNA, taken from salmon or trout, into the skin. Nobody is putting fish on your face. The Seoul reel with rows of tiny bumps on a cheek shows the same thing under a catchier name.
 
-PDRN stands for polydeoxyribonucleotide. Polynucleotides (PN) are longer chains of the same material. A 2025 review in the journal *Pharmaceutics* notes that no agreed criteria separate the two and that the labels are used inconsistently. Both are sold under several brand names.
+PDRN stands for polydeoxyribonucleotide. Polynucleotides (PN) are longer chains of the same material. A 2025 review in the journal *Pharmaceutics* notes that no agreed criteria separate the two and that the labels are used inconsistently.
 
 The idea is that the fragments prompt skin cells to make collagen. A 2026 narrative review in the *Journal of Cutaneous and Aesthetic Surgery* (JCAS) says more controlled trials are needed.
 
@@ -37,7 +37,7 @@ The idea is that the fragments prompt skin cells to make collagen. A 2026 narrat
 
 It is used for skin quality (fine lines, texture, pores, hydration), and the evidence is encouraging but small.
 
-A 2024 systematic review in the *Journal of Cosmetic Dermatology*, by Lampridou and colleagues, found nine studies covering 219 patients. It rated them low to moderate in quality and reported "limited consensus regarding their optimal use". Follow-up ran from 12 to 28 weeks. One of the nine trials is marked as retracted in the review's own reference list.
+A 2024 systematic review in the *Journal of Cosmetic Dermatology*, by Lampridou and colleagues, found nine studies covering 219 patients. It rated them low to moderate in quality and reported "limited consensus regarding their optimal use". Follow-up ran from 12 to 28 weeks.
 
 In one split-face trial, 27 women had polynucleotides on one side and hyaluronic acid on the other. Pore volume improved more on the polynucleotide side at 16 and 28 weeks. That is one small trial.
 
@@ -55,7 +55,7 @@ They do different jobs: PDRN and hyaluronic acid skin boosters aim at the qualit
 | Evidence | Small trials, low to moderate quality | Mixed, depends on the type used | Long established |
 | Can it be dissolved | No | Yes, with an enzyme | Hyaluronic acid fillers, yes |
 
-A 2024 overview in *Archives of Plastic Surgery* reports that one kind of hyaluronic acid improved skin texture in a study while another gave inconsistent results. It also warns against injecting products approved only for use on the skin's surface.
+A 2024 overview in *Archives of Plastic Surgery* reports that one kind of hyaluronic acid improved skin texture while another gave inconsistent results. It also warns against injecting products approved only for use on the skin's surface.
 
 > **Booster, filler or neither?** That is a question for a doctor, and the consultation has no fee. [Message us on WhatsApp](https://wa.me/918076467352?text=Hello%20Leevora%2C%20I%20read%20your%20guide%20on%20PDRN%20skin%20boosters.%20I%27d%20like%20to%20book%20a%20consultation.) or [call +91 80764 67352](tel:+918076467352).
 
@@ -63,7 +63,7 @@ A 2024 overview in *Archives of Plastic Surgery* reports that one kind of hyalur
 
 In the published studies the side effects were mostly mild and brief, but the JCAS review states that no long-term safety data exist.
 
-The Lampridou review found no severe adverse events across its nine studies. People did report swelling (half or more of the participants in two trials), pain at the injection site, redness and itching. Any injection can also become infected or, rarely, set off an allergic reaction.
+The Lampridou review found no severe adverse events across its nine studies. People did report swelling (half or more of participants in two trials), pain at the injection site, redness and itching. Any injection can also become infected or, rarely, set off an allergic reaction.
 
 Who should not have it, according to the JCAS review:
 
@@ -87,7 +87,7 @@ The trials in the systematic review followed people for 28 weeks at most. The lo
 
 ## Which salmon DNA claims are myths?
 
-Four of the common ones are.
+Four common ones are.
 
 - **Myth: it is salmon sperm on your face.** Fact: it is DNA fragments, purified from salmon or trout.
 - **Myth: it is a type of filler.** Fact: it adds no volume and will not reshape lips or cheeks.
@@ -115,7 +115,7 @@ Four things decide the price of PDRN treatment, or of any skin booster injection
 
 To compare quotes fairly, ask each clinic for the total for the whole course, for the same area, in writing. Read any PDRN skin booster price in India the same way.
 
-Leevora is near Subhash Nagar Metro Station (Blue Line, Gate no. 3), two stops from Rajouri Garden, open every day from 10:30 am to 8:00 pm.
+For PDRN or salmon DNA treatment in Delhi, Leevora is near Subhash Nagar Metro Station (Blue Line, Gate no. 3), two stops from Rajouri Garden, open every day from 10:30 am to 8:00 pm.
 
 <!-- OWNER: optional. Add your real starting price here, e.g. "At Leevora, this starts from Rs ____ per session." -->
 
