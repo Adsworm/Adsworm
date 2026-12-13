@@ -43,7 +43,6 @@ Nobody has shown that either is better. You are quoted PRP. Then someone mention
 |---|---|---|
 | What is injected | Plasma with the platelets in it | Fluid with growth factors already released |
 | Growth factors released | In your scalp | In the tube |
-| Quality depends on | How the clinic spins and prepares it | The kit, used exactly as directed |
 | Track record | Longer, mostly in pattern hair loss | Shorter. Few, small, mostly Indian studies |
 | Head-to-head trial, 2026 | Hair improved | Improved by a similar amount |
 | Pain in that trial | Rated higher | Rated lower |
@@ -55,7 +54,7 @@ A 2026 randomised trial in the Journal of Cutaneous and Aesthetic Surgery gave 4
 
 ## Is GFC or PRP more painful?
 
-GFC was rated less painful in the one randomised trial that compared them, and the gap was statistically significant. It was a small trial and pain is personal, so we give no pain score. Both mean a blood draw and many small scalp injections. You will feel them. Ask what numbing is used.
+GFC was rated less painful in the 2026 randomised trial, and the gap was statistically significant. It was a small trial and pain is personal, so we give no pain score. Both mean a blood draw and many small scalp injections. You will feel them. Ask what numbing is used.
 
 ## Is GFC hair treatment safe, and what are the side effects?
 
@@ -75,7 +74,7 @@ It is temporary, in the sense that it needs upkeep. Neither GFC nor PRP makes ne
 
 There is no good comparison yet. PRF (platelet-rich fibrin) is spun without an anticoagulant, so a fibrin mesh forms and releases growth factors more slowly. Its hair studies are small, and we found no trial that tests it against GFC.
 
-Exosome therapy sits further out. Exosomes are tiny packets that cells use to send signals, and the products are generally not made from your own blood. A 2025 review in Dermatologic Surgery found nine clinical studies in hair loss, covering 125 patients. Side effects were rare, but it noted at least ten serious adverse events across dermatology and asked for larger trials. At Leevora, a qualified doctor assesses you first.
+Exosome therapy is newer still, with less human evidence than PRP. Exosomes are tiny packets that cells use to send signals, and the products are generally not made from your own blood. A 2025 review in Dermatologic Surgery found nine clinical studies in hair loss, covering 125 patients. Side effects were rare, but it noted at least ten serious adverse events across dermatology and asked for larger trials. At Leevora, a qualified doctor assesses you first.
 
 ## What decides GFC vs PRP cost in Delhi?
 

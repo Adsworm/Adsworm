@@ -29,7 +29,7 @@ author: "Leevora Aesthetics editorial team"
 
 Four things decide it: the area, the number of sessions, who does the work, and what the price includes.
 
-Picture the usual evening. Three quotes sit in your WhatsApp. A salon gives a per-session rate. One clinic gives a package of six. Another says "full body, unlimited". Each is pricing a different thing. One note on words: the accurate name for what you searched is [laser hair reduction](/laser/).
+Picture the usual evening. Three quotes sit in your WhatsApp. A salon gives a per-session rate. One clinic gives a package of six. Another says "full body, unlimited". Each is pricing a different thing. One note on words: the accurate name is [laser hair reduction](/laser/), so laser hair reduction cost in Delhi is the same question.
 
 | What decides the price | Why it moves the number | What to ask |
 |---|---|---|

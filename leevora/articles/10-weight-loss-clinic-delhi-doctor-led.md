@@ -22,7 +22,7 @@ author: "Leevora Aesthetics editorial team"
 |---|---|
 | What it is | A doctor-led programme: assessment, then a plan for food, movement, sleep and routine, with follow-up visits |
 | What it is not | A slimming package, a crash plan or fat freezing |
-| Pace health bodies call safe | Half a kilogram a week (ICMR-NIN); 0.5 to 1 kg a week (NHS). A report, not our promise |
+| Pace health bodies advise | Half a kilogram a week is considered safe (ICMR-NIN); aim for 0.5 to 1 kg a week (NHS). A report, not our promise |
 | Where | Near Subhash Nagar Metro, Gate no. 3, West Delhi. Every day, 10:30 am to 8:00 pm |
 
 ## What should a weight loss clinic in Delhi do first?
@@ -56,7 +56,7 @@ At Leevora the [weight-management programme](/body/weight-management/) is led by
 
 ## Do slimming treatments work?
 
-Mostly not for weight. Wraps and sauna belts make you sweat, so the scale drops because you lost water, and it comes back when you drink. NIDDK warns against any claim of weight loss without diet or exercise, or from one specific body part.
+Mostly not for weight. Wraps and sauna belts make you sweat, so the scale drops because you lost water, and it comes back when you drink. NIDDK tells people to be wary of any claim of weight loss without diet or exercise, or from one specific body part.
 
 Fat loss treatment and weight loss are different things. [Fat freezing](/body/fat-freezing/) shapes one small, stubborn pocket of fat. It is not a way to lose weight, and it has its own side effects, including a rare one in which the treated fat grows instead of shrinking. See [how long fat freezing results take](/journal/fat-freezing-results-how-long/).
 
@@ -129,7 +129,7 @@ Yes. A doctor-led programme built on food, movement, sleep and routine is non-su
 
 ### Do I need blood tests before a weight management programme?
 
-Not always. A doctor orders tests when your history suggests a cause worth checking, such as thyroid function or blood sugar. If you have recent reports, bring them along.
+Not always. A doctor orders tests when your history suggests a cause worth checking, such as thyroid function or blood sugar. If you have recent reports, bring them along. A clinic that orders the same large panel for everyone deserves a question.
 
 ### Weight management programme kya hota hai?
 
