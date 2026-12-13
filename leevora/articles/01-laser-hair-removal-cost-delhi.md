@@ -39,7 +39,7 @@ Picture the usual evening. Three quotes sit in your WhatsApp. A salon gives a pe
 | Who assesses, who carries it out | A doctor's oversight costs more than an unsupervised operator. | "Who examines my skin, and who runs each session?" |
 | What the price includes | Consultation, patch test, tax and review visits can sit outside the figure. | "Is anything charged on top?" |
 
-Press every clinic on the fourth row. The American Academy of Dermatology (AAD) says laser on darker skin "must be performed very carefully", warns that burns, scars and lasting colour change can occur, and recommends a dermatologist for laser work. At Leevora, a qualified doctor assesses you and oversees the course, and a trained therapist carries out the session.
+Press every clinic on the fourth row. The American Academy of Dermatology (AAD) says laser on darker skin "must be performed very carefully", and warns that burns, scars and lasting colour change can occur in inexperienced hands. At Leevora, a qualified doctor assesses you and oversees the course, and a trained therapist carries out the session.
 
 <!-- OWNER: optional. Add your real starting price here, e.g. "At Leevora, this starts from Rs ____ per session." -->
 

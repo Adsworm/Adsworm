@@ -117,7 +117,7 @@ A clinic cannot do the eating, walking and sleeping for you. It can find a cause
 
 ### Is weight loss medication safe?
 
-No medicine is free of side effects, and none suits everyone. Whether any medicine is appropriate for you is a doctor's decision, made after an assessment. Do not buy weight-loss pills or injections online, or from a gym or salon.
+No medicine is free of side effects, and none suits everyone. Whether any medicine is appropriate for you is a doctor's decision, made after an assessment. Do not buy weight-loss pills or injections online, or from a gym or a trainer.
 
 ### Is fat loss treatment the same as weight loss?
 

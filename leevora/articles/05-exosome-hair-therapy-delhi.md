@@ -74,7 +74,7 @@ To be fair to exosomes, the same review notes their short-term results were comp
 
 The trials measured change at 6 to 12 weeks, and how long it lasts is unknown. In one study in the 2025 review, average density went from about 150 to 157 hairs per square centimetre over 12 weeks. A scalp scan can count that. Whether you would see it in the mirror is another question.
 
-Pattern hair loss continues over time, so expect any gain to need maintaining. For comparison, the review describes a PRP study where the effect held for 12 months, then declined.
+Pattern hair loss continues over time, so expect any gain to need maintaining. For comparison, the review describes a PRP study where the effect held for 12 months and later declined.
 
 ## What does exosome therapy cost in Delhi?
 
@@ -120,7 +120,7 @@ It depends on how it is applied. The published studies used scalp injections or 
 No, and nobody can honestly call it that. Most studies followed people for only 6 to 12 weeks, and pattern hair loss continues over time. Treat any gain as something that may need maintaining.
 
 ### Can exosome hair treatment cause cancer?
-The hair studies we read reported no severe adverse events, but weeks of follow-up cannot rule it out. The concern is theoretical: a dermatology review notes that very high doses in mice have been associated with tumour induction and progression.
+The hair studies in the 2025 review reported no severe adverse events, but weeks of follow-up cannot rule it out. The concern is theoretical: a dermatology review notes that very high doses in mice have been associated with tumour induction and progression.
 
 ### How many sessions of exosome hair therapy are needed?
 There is no agreed number. Trials in the 2025 review ranged from a single session to three sessions four weeks apart. At Leevora, the number is discussed at your consultation, after the doctor has assessed your scalp.

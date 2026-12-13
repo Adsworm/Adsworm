@@ -140,4 +140,4 @@ Yeh botulinum toxin naam ki dawa ka ek brand naam hai, jise log aam bol-chaal me
 1. "Botulinum toxin therapy: FAQs", American Academy of Dermatology Association. https://www.aad.org/public/cosmetic/wrinkles/botulinum-toxin-faqs Accessed 13 December 2026.
 2. "Botulinum toxin therapy: Overview", American Academy of Dermatology Association. https://www.aad.org/public/cosmetic/wrinkles/botulinum-toxin-overview Accessed 13 December 2026.
 3. "Botulinum toxin", DermNet. https://dermnetnz.org/topics/botulinum-toxin Accessed 13 December 2026.
-4. Botulinum toxin injections: what it is, results and side effects (Health Library treatment page), Cleveland Clinic. https://my.clevelandclinic.org/health/treatments/8312-botulinum-toxin-injections Accessed 13 December 2026.
+4. "Botox (Botulinum Toxin): What It Is, Results & Side Effects", Cleveland Clinic. https://my.clevelandclinic.org/health/treatments/8312-botulinum-toxin-injections Accessed 13 December 2026.

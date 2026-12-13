@@ -40,7 +40,7 @@ Most faces have both kinds, which is why we say [laser hair reduction](/laser/).
 
 ## Does laser hair removal work for PCOS facial hair?
 
-It reduces the hair, and it does nothing to the PCOS. Raised androgens keep turning fine facial hairs into dark ones. Laser disables the follicles it reaches, and the hormones go on recruiting new ones.
+It reduces the hair, and it does nothing to the PCOS. With PCOS, androgens (male-type hormones) keep turning fine facial hairs into dark ones. Laser disables the follicles it reaches, and the hormones go on recruiting new ones.
 
 So you can have laser with PCOS. The guideline says it "should be considered" for facial hair, on evidence it grades as low quality. It adds that "a greater number of laser treatment sessions may be required in women with PCOS", and that doctor-prescribed hormonal medication alongside laser may work better than laser alone. It found "no evidence to support the efficacy of home-based IPL kits".
 
@@ -50,7 +50,7 @@ Laser manages the hair. A gynaecologist or endocrinologist manages the cause, an
 
 It can be, when the device type and settings are chosen for your skin tone. The laser targets pigment, and brown skin carries pigment too. With settings meant for paler skin, the surface absorbs energy intended for the hair, and that is how burns and dark patches happen.
 
-The American Academy of Dermatology (AAD) says laser "must be performed very carefully" in people who tan or have darker skin. In practice that means a longer wavelength (the Nd:YAG type is usually described as safest for darker skin), skin cooling, a test patch, and no session on a fresh tan.
+The American Academy of Dermatology (AAD) says laser "must be performed very carefully" in people who tan or have darker skin. In practice that means a longer wavelength (the Nd:YAG type is usually described as safest for darker skin), skin cooling, a test patch, and no session on a fresh tan. At Leevora a qualified doctor assesses you and oversees the course, and a trained therapist carries out the session.
 
 ## What are the side effects, and can facial laser cause cancer?
 
