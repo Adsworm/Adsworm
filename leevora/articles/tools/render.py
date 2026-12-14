@@ -362,7 +362,8 @@ def wa_link(fm, placement):
     return WA + urllib.parse.quote(text, safe="")
 
 
-def render(path, kit, known_slugs=()):
+def render(path, kit, known_slugs=(), drafts=None):
+    drafts = drafts or {}
     art = parse(path)
     fm = art["fm"]
     slug, url = fm["slug"], "%s/journal/%s/" % (SITE, fm["slug"])
@@ -486,10 +487,12 @@ def render(path, kit, known_slugs=()):
         href = "/journal/%s/" % item["slug"]
         if href in kit.assets["cards"]:
             more.append(frag(kit.assets["cards"][href]))
-        else:  # a new article: reuse a live card's picture as a stand-in
-            li = copy.copy(cproto)
-            li.select_one(".jr-tag").string = item["tag"]
-            a = li.select_one(".jr-more__link"); a["href"] = href; a.string = item["title"]
+        else:  # another draft: its own headline and tag, and the card picture of its stand-in cover
+            target = drafts.get(item["slug"], {})
+            donor = kit.assets["cards"].get("/journal/%s/" % target.get("coverFrom", ""))
+            li = frag(donor).li if donor else copy.copy(cproto)
+            li.select_one(".jr-tag").string = target.get("tag", item["tag"])
+            a = li.select_one(".jr-more__link"); a["href"] = href; a.string = smart(target.get("h1", item["title"]))
             li["data-preview-card"] = "stand-in picture"
             more.append(li)
 
@@ -511,14 +514,18 @@ def render(path, kit, known_slugs=()):
         if pl in PLACEMENT_CODE:
             a["href"] = wa_link(fm, pl)
     for a in main.select("a[data-track]"):
-        a["data-track-article"] = slug
+        if a.get("data-track-placement") in PLACEMENT_CODE:
+            a["data-track-article"] = slug
 
-    # preview marker and the proposed click listener (see tools/enquiry-tracking.js)
+    # Reserve links: the live booking form already forwards utm_source, utm_medium and utm_campaign to the lead record
+    for a in main.select('.jr-cta a[href="/book/"], .article-body__rail a[href="/book/"]'):
+        medium = "article-rail" if a.find_parent(class_="article-body__rail") else "article-cta"
+        a["href"] = "/book/?utm_source=journal&utm_medium=%s&utm_campaign=%s" % (medium, str(fm["ref"]).lower())
+
+    # preview marker
     badge = ('<div style="position:fixed;left:12px;bottom:84px;z-index:99999;background:#1c1c1c;color:#fff;font:600 12px/1 system-ui,sans-serif;'
              'padding:8px 10px;border-radius:4px;opacity:.9;pointer-events:none">Preview · not live</div>')
     s.body.append(frag(badge))
-    js = open(os.path.join(HERE, "enquiry-tracking.js"), encoding="utf-8").read()
-    s.body.append(frag("<script>%s</script>" % js))
 
     scope(s, kit)
     localize(s, known_slugs)
@@ -532,13 +539,14 @@ if __name__ == "__main__":
     kit = Kit()
     files = sys.argv[1:] or sorted(glob.glob(os.path.join(ROOT, "[0-9][0-9]-*.md")))
     every = [f for f in sorted(glob.glob(os.path.join(ROOT, "[0-9][0-9]-*.md"))) if not os.path.basename(f).startswith("00")]
-    known = set()
+    known, drafts = set(), {}
     for f in every:
-        m = re.search(r'^slug:\s*"?([a-z0-9-]+)', open(f, encoding="utf-8").read(), re.M)
-        if m:
-            known.add(m.group(1))
+        m = re.match(r"---\n(.*?)\n---\n", open(f, encoding="utf-8").read(), re.S)
+        fm = yaml.safe_load(m.group(1)) if m else {}
+        if fm.get("slug"):
+            known.add(fm["slug"]); drafts[fm["slug"]] = fm
     for f in files:
         if os.path.basename(f).startswith("00"):
             continue
-        out, _ = render(f, kit, known)
+        out, _ = render(f, kit, known, drafts)
         print("wrote", os.path.relpath(out, ROOT))

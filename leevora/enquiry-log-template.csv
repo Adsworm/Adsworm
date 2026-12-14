@@ -1,0 +1,4 @@
+date,channel,ref,source_said,interest,booked,attended,started_treatment,notes
+2026-12-20,whatsapp,FFC-A,,fat freezing,yes,yes,no,Example row: delete before use
+2026-12-20,call,,Google Maps,laser hair reduction,yes,no,no,Example row: delete before use
+2026-12-21,form,lhc,,laser hair reduction,yes,yes,yes,Example row: ref taken from the lead utm_campaign

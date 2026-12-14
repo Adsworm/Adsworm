@@ -1,158 +1,146 @@
 ---
-title: "PDRN Skin Booster in Delhi: Is Salmon DNA Real?"
-description: "A PDRN skin booster uses purified salmon DNA to improve skin quality. See what the evidence supports, who should avoid it and what to ask a Delhi clinic."
-slug: "pdrn-salmon-dna-skin-booster-delhi"
-category: "Skin"
-primaryKeyword: "PDRN skin booster"
-secondaryKeywords: ["pdrn skin booster in delhi", "salmon dna treatment in delhi", "pdrn treatment in delhi", "what is salmon dna used for", "is salmon dna treatment safe", "pdrn skin booster side effects", "how long does salmon dna treatment last", "pdrn treatment vs skin booster", "pdrn treatment cost in delhi", "skin booster injection price in delhi", "pdrn treatment before and after", "pdrn treatment in hindi"]
-readTime: "6 min read"
+title: "PDRN treatment in Delhi: what salmon DNA can do"
+description: "PDRN treatment in Delhi, explained: where salmon DNA comes from, what small studies show for hair and skin, the safety questions, and what to ask a clinic."
+slug: "pdrn-salmon-dna-treatment-delhi"
+tag: "Skin"
+h1: "PDRN, the salmon DNA injectable: what is known?"
+crumb: "PDRN and salmon DNA"
+readTime: "5 min read"
 date: "2026-12-13"
-author: "Leevora Aesthetics editorial team"
+dateLong: "13 December 2026"
+inShort: "PDRN is purified DNA, taken from salmon or trout sperm cells and given by injection. It was a wound-healing medicine before it reached aesthetic clinics. The skin studies are small. For hair loss there is one trial of 40 women, with no placebo group. The evidence is thin, so the decision belongs with a doctor."
+coverFrom: "salon-facial-vs-clinic-facial"
+waText: "Hello Leevora Aesthetics, I was reading your journal and have a question."
+ref: "PDR"
+primaryKeyword: "PDRN treatment in Delhi"
+secondaryKeywords: ["salmon DNA", "PDRN skin booster", "polynucleotides", "PDRN for hair loss", "is PDRN safe", "PDRN treatment kya hota hai"]
+related: ["/hair/", "/skin/consultation/", "/first-visit/"]
+keepReading:
+  - {slug: "exosome-hair-therapy-delhi", tag: "Hair", title: "Exosome hair therapy in Delhi: what the evidence says"}
+  - {slug: "salon-facial-vs-clinic-facial", tag: "Skin", title: "Salon facial or clinic facial: how they differ"}
+  - {slug: "first-consultation-questions", tag: "First visit", title: "Questions to ask at a skin consultation"}
 ---
 
-# PDRN skin booster in Delhi: what salmon DNA can and cannot do
+:::pick What brought you here?
+Hair fall :: The hair evidence is one 2015 trial of 40 women, with no placebo group. Find the cause of the hair fall first.
+Skin quality :: Skin has more studies than hair, and they are still small. Ask what a clinic would try first.
+A fish allergy :: Say so before anything else. The product is made from fish, and one review advises caution and a patch test.
+:::
 
-> **Short answer:** A PDRN skin booster is a course of small injections of purified DNA fragments, taken from salmon or trout, meant to improve skin quality and not to add volume. It is a real treatment with early, small studies behind it. The evidence is promising but thin, so a doctor should decide whether it suits you.
+## What is PDRN?
 
-> **Ask before you decide.** The consultation has no fee, and you will be told if this is wrong for your skin. [Message us on WhatsApp](https://wa.me/918076467352?text=Hello%20Leevora%2C%20I%20read%20your%20guide%20on%20PDRN%20skin%20boosters.%20I%27d%20like%20to%20book%20a%20consultation.) or [call +91 80764 67352](tel:+918076467352).
+PDRN is short for polydeoxyribonucleotide: short fragments of DNA, purified and given by injection. "Salmon DNA" is the same thing under a catchier name.
 
-## At a glance
+:::glance
+What it is :: Purified DNA fragments
+Source :: Salmon or trout
+Evidence :: Small, early studies
+At Leevora :: Hair menu, doctor only
+:::
 
-| | |
-|---|---|
-| What it is | Purified DNA fragments (PDRN or polynucleotides) from salmon or trout, placed in the skin |
-| What it is for | Skin quality: texture, fine lines, hydration. It adds no volume |
-| Evidence | Early. A 2024 systematic review found nine studies, 219 patients, low to moderate quality |
-| At Leevora | A camera skin analysis, then a qualified doctor assesses you. The consultation has no fee |
+You will also meet the word polynucleotides, or PN: longer chains of the same material. A 2025 review in *Pharmaceutics* says no standard criteria separate the two, and that the term PN is used inconsistently. So ask what is in the vial, not what the treatment is called.
 
-## What is a PDRN skin booster, and is salmon DNA real?
+## Is it really salmon DNA?
 
-It is real: a PDRN skin booster places purified fragments of DNA, taken from salmon or trout, into the skin. Nobody is putting fish on your face. The Seoul reel with rows of tiny bumps on a cheek shows the same thing under a catchier name.
+Yes. The DNA is extracted from the sperm cells of salmon or trout, then purified and sterilised. It is an animal product, which matters if you are vegetarian.
 
-PDRN stands for polydeoxyribonucleotide. Polynucleotides (PN) are longer chains of the same material. A 2025 review in the journal *Pharmaceutics* notes that no agreed criteria separate the two and that the labels are used inconsistently.
+:::myths
+It is salmon sperm in a syringe :: Sperm cells are the raw material. The DNA is extracted and purified, and the fragments are what is injected.
+Korea approves it, so it is proven :: South Korea approves PDRN as a medicine for graft wounds. That is not a trial result for hair or wrinkles.
+A PDRN serum does the same job :: One narrative review says creams and serums may have limited penetration, and so do less than injections.
+:::
 
-The idea is that the fragments prompt skin cells to make collagen. A 2026 narrative review in the *Journal of Cutaneous and Aesthetic Surgery* (JCAS) says more controlled trials are needed.
+## What has it been studied for?
 
-## What is salmon DNA used for, and does the evidence hold up?
+Mostly wound repair and skin quality. Hair and scalp have a little.
 
-It is used for skin quality (fine lines, texture, pores, hydration), and the evidence is encouraging but small.
+:::compare
+| | What exists | How far it goes |
+|---|---|---|
+| Wound repair | Its older medical use, before aesthetics | South Korea approves PDRN for graft wounds |
+| Skin quality | Nine studies in a 2024 systematic review | Rated low and moderate in quality |
+| Hair loss | One randomised trial of 40 women, from 2015 | No placebo group, not repeated since |
+:::
 
-A 2024 systematic review in the *Journal of Cosmetic Dermatology*, by Lampridou and colleagues, found nine studies covering 219 patients. It rated them low to moderate in quality and reported "limited consensus regarding their optimal use". Follow-up ran from 12 to 28 weeks.
+## Does PDRN help hair loss?
 
-In one split-face trial, 27 women had polynucleotides on one side and hyaluronic acid on the other. Pore volume improved more on the polynucleotide side at 16 and 28 weeks. That is one small trial.
+It may, but one small trial cannot settle it.
 
-Regulation differs by country. The *Pharmaceutics* review says South Korea approves PDRN as a medicine for wounds and classes polynucleotide injectables as medical devices. That says nothing about what a product is registered as in India. Ask.
+In 2015 a Korean team treated 40 women with female pattern hair loss. Twenty had 12 weekly PDRN injections into the scalp. Twenty had one session of PRP first, then the same 12. Hair counts rose in both groups, by about 18 per cent on average with PDRN alone.
 
-## How is PDRN different from a hyaluronic acid skin booster or a filler?
+Nobody had a placebo. A 2026 commentary in the *Journal of Cosmetic Dermatology* calls it the only randomised trial, and says that without a "saline or sham control group" a placebo response cannot be ruled out. It concludes that PDRN "should be considered investigational". Since 2015 it found only a few small case series.
 
-They do different jobs: PDRN and hyaluronic acid skin boosters aim at the quality of the skin, and a filler adds volume and shape.
+The commentary also notes that research has gone more heavily into PRP. [PRP at Leevora](/hair/prp/) has its own page, and we have a guide to [exosome hair therapy](/journal/exosome-hair-therapy-delhi/).
 
-| | PDRN or polynucleotides | Hyaluronic acid skin booster | Dermal filler |
-|---|---|---|---|
-| What goes in | DNA fragments from salmon or trout | Hyaluronic acid, in small amounts in the skin | A thicker gel, usually hyaluronic acid, under the skin |
-| The aim | Skin quality | Hydration, mainly | Volume and shape: lips, cheeks, folds |
-| Adds volume | No | Very little | Yes |
-| Evidence | Small trials, low to moderate quality | Mixed, depends on the type used | Long established |
-| Can it be dissolved | No | Yes, with an enzyme | Hyaluronic acid fillers, yes |
+## Is the skin evidence stronger?
 
-A 2024 overview in *Archives of Plastic Surgery* reports that one kind of hyaluronic acid improved skin texture while another gave inconsistent results. It also warns against injecting products approved only for use on the skin's surface.
+There is more of it, and it is still thin.
 
-> **Booster, filler or neither?** That is a question for a doctor, and the consultation has no fee. [Message us on WhatsApp](https://wa.me/918076467352?text=Hello%20Leevora%2C%20I%20read%20your%20guide%20on%20PDRN%20skin%20boosters.%20I%27d%20like%20to%20book%20a%20consultation.) or [call +91 80764 67352](tel:+918076467352).
+A 2024 systematic review in the same journal found nine studies of polynucleotides, with 219 treated patients. Eight were on the face. The ninth was the hair trial above. The authors rated the studies "low and moderate quality" and found "limited consensus regarding their optimal use". Two of the four authors declare ties to a maker or a distributor of polynucleotide products.
 
-## Is PDRN treatment safe, and what are the side effects?
+A skin concern starts with a [skin consultation](/skin/consultation/).
 
-In the published studies the side effects were mostly mild and brief, but the JCAS review states that no long-term safety data exist.
+## Is PDRN safe?
 
-The Lampridou review found no severe adverse events across its nine studies. People did report swelling (half or more of participants in two trials), pain at the injection site, redness and itching. Any injection can also become infected or, rarely, set off an allergic reaction.
+The published studies report mild, short-lived effects. A 2026 narrative review says there is no long-term data.
 
-Who should not have it, according to the JCAS review:
+The systematic review found no severe adverse events in its nine studies. The mild ones were pain, swelling, itching, bruising and redness, "typically resolving within a week". Swelling was common in two studies beside the eyes: half of participants in one, about seven in ten in the other.
+
+The narrative review, written by one practising dermatologist in New Delhi for the *Journal of Cutaneous and Aesthetic Surgery*, lists who should not have it:
 
 - anyone under 18
-- anyone pregnant or breastfeeding, because there are no studies
-- anyone with an active infection, an autoimmune condition or epilepsy
+- anyone pregnant or breastfeeding, for lack of studies
+- anyone with an infection, an autoimmune condition or epilepsy
 - anyone who has reacted to the product before
 
-Fish allergy is a listed caution. The same review says not everyone with a fish allergy reacts, and it advises a patch test for anyone with that history. Tell the doctor. The product is also made from fish, which matters if you are vegetarian.
+:::note blush !Fish or seafood allergy
+The same review says people who react to fish should be cautious, that not everyone with a fish allergy reacts, and that a patch test beforehand may help. It does not mention shellfish, so tell the doctor about any seafood allergy.
+:::
 
-## How many sessions, and how long does salmon DNA treatment last?
+## What does approved mean here?
 
-Published sources describe three or four sessions a few weeks apart, with effects reported to last 6 to 12 months. Read these as reports. At Leevora the number is discussed at your consultation.
+It means approved for one use, in one country, as one kind of product.
 
-1. **Assessment.** Your skin, history, allergies and medicines are checked first.
-2. **First course.** The JCAS review says most studies gave one session every two to four weeks, for three or four sessions.
-3. **The wait.** The same review reports that results show in four to eight weeks and improve over three to six months.
-4. **Top-ups.** A European consensus cited in the *Archives of Plastic Surgery* overview says effects typically last 6 to 12 months after three sessions.
+The *Pharmaceutics* review says South Korea approves PDRN as a medicine for graft wounds and tissue regeneration, and classes polynucleotide products as medical devices. The 2026 commentary says PDRN entered aesthetic practice "largely through off-label cosmetics use". Neither tells you what a given product is registered as in India. Ask to see the box.
 
-The trials in the systematic review followed people for 28 weeks at most. The longer figure rests on expert consensus.
+:::cta Wondering if PDRN belongs in your plan? Ask a doctor first. The consultation has no fee.
+:::
 
-## Which salmon DNA claims are myths?
+## What should I ask?
 
-Four common ones are.
+Ask what is in the vial and why it is suggested for you.
 
-- **Myth: it is salmon sperm on your face.** Fact: it is DNA fragments, purified from salmon or trout.
-- **Myth: it is a type of filler.** Fact: it adds no volume and will not reshape lips or cheeks.
-- **Myth: a PDRN serum does the same job.** Fact: the JCAS review says creams and serums may have limited penetration and so are less effective than injections.
-- **Myth: it is big in Korea, so it is proven.** Fact: nine studies, 219 patients, low to moderate quality.
+:::ask
+- Which product is this, and may I see the sealed box?
+- Is it PDRN or a polynucleotide, and what is it registered as in India?
+- What are you treating, and what would you try before this?
+- How many sessions do you expect, and what does the total include?
+- What should I expect afterwards, and whom do I call?
+:::
 
-## Why does Leevora show no PDRN before and after photos?
+At Leevora, PDRN is on our menu under hair treatments and is given by a doctor only. What it would be used for in your case is decided at the consultation, which has no fee. Start with a [hair-fall consultation](/hair/), or read about [your first visit](/first-visit/). We are near Subhash Nagar Metro Station (Blue Line, Gate no. 3), open every day from 10:30 am to 8:00 pm.
 
-Because a photo of someone else's face tells you little about yours, and lighting, angle and make-up all flatter a picture. Leevora shows no before-and-after photos for any treatment. Judge a clinic by these instead:
+:::faq
+### How many PDRN sessions are needed?
+There is no standard number. The narrative review says most studies gave three or four sessions, two to four weeks apart. The hair trial used 12 weekly sessions. Yours is discussed at the consultation.
 
-- whether it tells you the limits of the evidence without being asked
-- whether a doctor examines you and is willing to say no
-- your own starting point. Every skin visit at Leevora starts with a camera skin analysis
+### Is there downtime after PDRN injections?
+Usually a little. The narrative review describes redness and swelling for one to three days, and cites advice to avoid sunlight and sun lamps for 48 hours. Leave a gap before a wedding or a shoot.
 
-At our [skin clinic in West Delhi](/skin/), a qualified doctor assesses you first and says whether this suits your skin or whether something simpler would do. See what happens at a [skin consultation](/skin/consultation/), or [book a visit](/book/).
+### Is PDRN the same as a skin booster?
+"Skin booster" is a loose name for injectables aimed at skin quality, and the *Pharmaceutics* review says polynucleotides are commonly used in them. The name tells you little, so ask what the product is.
 
-## What decides PDRN treatment cost in Delhi?
-
-Four things decide the price of PDRN treatment, or of any skin booster injection, in Delhi. An advertised per-session figure usually leaves out at least two.
-
-- **Area.** Face alone, or face and neck.
-- **Number of sessions** in the course.
-- **Who carries it out,** with which product and how much of it.
-- **What the price includes.** Consultation, numbing, a review visit.
-
-To compare quotes fairly, ask each clinic for the total for the whole course, for the same area, in writing. Read any PDRN skin booster price in India the same way.
-
-For PDRN or salmon DNA treatment in Delhi, Leevora is near Subhash Nagar Metro Station (Blue Line, Gate no. 3), two stops from Rajouri Garden, open every day from 10:30 am to 8:00 pm.
-
-<!-- OWNER: optional. Add your real starting price here, e.g. "At Leevora, this starts from Rs ____ per session." -->
-
-## Questions to bring
-
-- [ ] Is this product approved for injection, and may I see the sealed box?
-- [ ] Who assesses me, and who carries out the session?
-- [ ] Why this for my skin, and would something simpler do?
-- [ ] How many sessions do you expect, and what does the total include?
-- [ ] What side effects should I expect, and whom do I call afterwards?
-
-[Send us these on WhatsApp](https://wa.me/918076467352?text=Hello%20Leevora%2C%20I%20read%20your%20guide%20on%20PDRN%20skin%20boosters%20and%20I%20have%20a%20few%20questions%20before%20I%20book.)
-
-## FAQ
-
-### Is a skin booster painful?
-It involves a series of small injections, so you will feel it. Pain at the injection site was among the effects reported in the trials. Pain is personal, so we give no pain score. Ask what is done for comfort.
-
-### Is a skin booster worth it?
-It depends on what you expect. A booster will not reshape lips or cheeks. If you want better skin quality and accept gradual change backed by early evidence, it is worth a conversation.
-
-### Is there downtime after a PDRN skin booster?
-Usually a little. The JCAS review reports redness and swelling for one to three days after injections, and cites advice to avoid sunlight and sun lamps for 48 hours. Plan around a wedding or a shoot.
-
-### Do I need PDRN, or would a hydra facial do?
-Often something simpler comes first. Dullness, congestion or a neglected routine may be better served by a [hydra facial](/skin/hydra-facial/), daily sunscreen and patience. At the consultation a doctor tells you which group you are in.
+### What decides PDRN treatment cost in Delhi?
+The product, the amount used, the area and the number of sessions. Ask any clinic for the whole-course total in writing. We explain the price at the consultation, before anything begins.
 
 ### PDRN treatment kya hota hai?
-PDRN treatment mein salmon ya trout machhli ke DNA ke shuddh, chhote tukde skin mein chhote injection se diye jaate hain. Iska maqsad skin ki quality behtar karna hai; yeh filler ki tarah volume nahin badhata. Research abhi shuruaati hai, isliye pehle doctor se jaanch karwayein.
+PDRN treatment mein salmon ya trout machhli ke sperm cells se nikala gaya, saaf kiya hua DNA injection se diya jaata hai. Skin par iski research chhoti hai, aur baalon par abhi sirf ek chhoti study hai. Isliye pehle doctor se jaanch karwayein.
+:::
 
-> **Still deciding whether salmon DNA is for you?** Bring your questions. The consultation has no fee. [Message us on WhatsApp](https://wa.me/918076467352?text=Hello%20Leevora%2C%20I%20read%20your%20guide%20on%20PDRN%20skin%20boosters.%20I%27d%20like%20to%20book%20a%20consultation.) or [call +91 80764 67352](tel:+918076467352).
-
-*This is general information, not medical advice. Suitability is assessed in consultation. Results vary from person to person.*
-
-## Sources
-
-1. "The Effectiveness of Polynucleotides in Esthetic Medicine: A Systematic Review", Journal of Cosmetic Dermatology (Wiley), via PubMed Central. https://pmc.ncbi.nlm.nih.gov/articles/PMC11845969/ Accessed 13 December 2026.
-2. "Injectable 'Skin Boosters' in Aging Skin Rejuvenation: A Current Overview", Archives of Plastic Surgery (Thieme), via PubMed Central. https://pmc.ncbi.nlm.nih.gov/articles/PMC11560330/ Accessed 13 December 2026.
-3. "Polynucleotides and polydeoxyribonucleotides in dermatology: a narrative review", Journal of Cutaneous and Aesthetic Surgery. https://jcasonline.com/polynucleotides-and-polydeoxyribonucleotides-in-dermatology-a-narrative-review Accessed 13 December 2026.
-4. "Comparison of Polynucleotide and Polydeoxyribonucleotide in Dermatology: Molecular Mechanisms and Clinical Perspectives", Pharmaceutics (MDPI), via PubMed Central. https://pmc.ncbi.nlm.nih.gov/articles/PMC12388916/ Accessed 13 December 2026.
+:::sources
+- Lee SH, Zheng Z, Kang JS, Kim DY, Oh SH, Cho SB. [Therapeutic efficacy of autologous platelet-rich plasma and polydeoxyribonucleotide on female pattern hair loss](https://pubmed.ncbi.nlm.nih.gov/25524027/). Wound Repair and Regeneration, 2015. Abstract only. Accessed 13 December 2026.
+- Bakshi N, Dai A, Tabatabaei ET, Daveluy S. [Polydeoxyribonucleotide in Female Pattern Hair Loss: Current Evidence and Knowledge Gaps](https://pmc.ncbi.nlm.nih.gov/articles/PMC13318850/). Journal of Cosmetic Dermatology, 2026. A clinical commentary. Accessed 13 December 2026.
+- Lampridou S, Bassett S, Cavallini M, Christopoulos G. [The Effectiveness of Polynucleotides in Esthetic Medicine: A Systematic Review](https://pmc.ncbi.nlm.nih.gov/articles/PMC11845969/). Journal of Cosmetic Dermatology, 2024. Two authors declare ties to a maker or distributor of polynucleotide products. Accessed 13 December 2026.
+- Kim ST. [Comparison of Polynucleotide and Polydeoxyribonucleotide in Dermatology: Molecular Mechanisms and Clinical Perspectives](https://pmc.ncbi.nlm.nih.gov/articles/PMC12388916/). Pharmaceutics, 2025. A single-author review. Accessed 13 December 2026.
+- Arora G. [Polynucleotides and polydeoxyribonucleotides in dermatology: a narrative review](https://jcasonline.com/polynucleotides-and-polydeoxyribonucleotides-in-dermatology-a-narrative-review). Journal of Cutaneous and Aesthetic Surgery, 2026. A narrative review by one practising dermatologist. Accessed 13 December 2026.
+:::

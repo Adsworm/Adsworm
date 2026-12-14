@@ -24,7 +24,7 @@ python3 leevora/articles/tools/render.py leevora/articles/09-fat-freezing-cost-s
 | `date`, `dateLong` | "2026-12-13" and "13 December 2026" |
 | `inShort` | The "In short" box: 35 to 65 words, the direct answer, plain text only |
 | `coverFrom` | Slug of a live journal article whose cover stands in until this article has its own image |
-| `waText` | The prefilled WhatsApp message for this article. Starts "Hello Leevora Aesthetics," and names the article's topic |
+| `waText` | The prefilled WhatsApp message. Use the live journal's sentence, "Hello Leevora Aesthetics, I was reading your journal and have a question." The article is identified by `ref`, not by naming the topic in the link |
 | `ref` | 3 or 4 capital letters, unique per article. The renderer appends "(Ref XXX-A)", "-Q" or "-R" to `waText` for the in-article block, the questions box and the side rail |
 | `primaryKeyword`, `secondaryKeywords` | For the record. The primary keyword must appear in the title, description, h1 or inShort |
 | `related` | 2 to 4 service "doors", each an href that exists in `tools/assets.json` under `doors` |
@@ -79,7 +79,7 @@ Length: 800 to 1,350 words counting everything a reader sees. The live articles 
 ## Clinic facts verified on the live site, 13 December 2026
 
 - Leevora Aesthetics, 2nd Floor, Plot 52, WZ-112B, near Subhash Nagar Metro Station (Blue Line, Gate no. 3), Meenakshi Garden, New Delhi 110018. Parking below. Open every day, 10:30 am to 8:00 pm. Phone +91 80764 67352.
-- The consultation has no fee. Skin analysis by camera comes first. The price of any treatment is explained at the clinic before anything begins. The site says "We don't quote figures or show before-and-after photos."
+- The consultation has no fee. A skin analysis comes first (home page: "A skin analysis first, for everyone"). The price of any treatment is explained at the clinic before anything begins. The site says "We don't quote figures or show before-and-after photos."
 - Laser hair reduction and fat freezing: "assessed and overseen by a qualified doctor, and a trained therapist carries out the session."
 - PRP and GFC: carried out by a qualified doctor. Pages: `/hair/prp/`, `/hair/gfc/`.
 - The home page menu lists, with no page of their own: Exosomes "(by a doctor only)" and PDRN "(by a doctor only)", both under Hair; Anti-wrinkle injections and Dermal fillers "(by a doctor only)" under Injectables.

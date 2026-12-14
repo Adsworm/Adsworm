@@ -1,142 +1,151 @@
 ---
-title: "GFC vs PRP for Hair Loss: Which Is Better? A Fair Look"
-description: "GFC vs PRP, compared fairly: what each one injects, what the small trials show, pain, safety and what decides the cost in Delhi. Read before you pay."
-slug: "gfc-vs-prp-hair-treatment"
-category: "Hair"
-primaryKeyword: "GFC vs PRP"
-secondaryKeywords: ["gfc vs prp which is better", "difference between prp and gfc", "what is gfc hair treatment", "gfc or prp which is more painful", "gfc hair treatment side effects", "gfc hair treatment is permanent or temporary", "gfc hair treatment how many sessions", "gfc hair treatment results", "gfc vs prp cost", "gfc treatment cost in delhi", "gfc hair treatment vs prf", "gfc hair treatment in delhi", "gfc or prp me kya antar hai"]
+title: "GFC hair treatment in Delhi: how good is the evidence?"
+description: "GFC hair treatment in Delhi, explained plainly: what GFC is, how it is prepared, how thin the research is, how it differs from PRP, and what to ask first."
+slug: "gfc-hair-treatment-delhi"
+tag: "Hair"
+h1: "GFC for hair in Delhi: what it is, and what the evidence shows"
+crumb: "GFC for hair"
 readTime: "6 min read"
 date: "2026-12-13"
-author: "Leevora Aesthetics editorial team"
+dateLong: "13 December 2026"
+inShort: "GFC, or growth factor concentrate, is a scalp injection prepared from your own blood with a commercial kit. It has far less published research than PRP. In the one randomised trial we read, 44 people in all, hair improved by a similar amount with each. Nobody has shown that GFC works better."
+coverFrom: "first-consultation-questions"
+waText: "Hello Leevora Aesthetics, I was reading your journal and have a question."
+ref: "GFC"
+primaryKeyword: "GFC hair treatment in Delhi"
+secondaryKeywords: ["GFC vs PRP", "what is GFC hair treatment", "difference between PRP and GFC", "GFC hair treatment side effects", "GFC hair treatment is permanent or temporary", "GFC hair treatment how many sessions", "GFC treatment cost in Delhi", "GFC hair treatment kya hota hai"]
+related: ["/hair/gfc/", "/hair/prp/", "/hair/"]
+keepReading:
+  - {slug: "prp-hair-treatment-delhi", tag: "Hair", title: "PRP hair treatment in Delhi: does it work?"}
+  - {slug: "exosome-hair-therapy-delhi", tag: "Hair", title: "Exosome hair therapy in Delhi: what the evidence says"}
+  - {slug: "first-consultation-questions", tag: "First visit", title: "Questions to ask at a skin consultation"}
 ---
 
-# GFC vs PRP: which is better for hair loss, and is GFC an upsell?
+:::pick Where are you with GFC?
+Offered GFC :: Ask why GFC, and why not PRP, for your scalp. The research ranks neither above the other, so the reason should be about you.
+Comparing it with PRP :: The one randomised trial we read found similar hair gains with both. It was small and short. Neither is the upgrade.
+No diagnosis yet :: Start there. Every GFC study we read was in pattern hair loss, so the cause matters more than the choice of injection.
+:::
 
-> **Short answer:** In GFC vs PRP, neither has been shown to be better. PRP injects your own platelet-rich plasma. GFC uses a kit to release the platelets' growth factors first, then injects that fluid. A 2026 systematic review of ten small studies found both helped pattern hair loss and could not name a winner.
+## What is GFC hair treatment?
 
-> **Offered both and not sure?** The consultation has no fee, and we say so plainly if neither suits you. [Message us on WhatsApp](https://wa.me/918076467352?text=Hello%20Leevora%2C%20I%20read%20your%20guide%20on%20GFC%20vs%20PRP.%20I%27d%20like%20to%20book%20a%20hair-fall%20consultation.) or [call +91 80764 67352](tel:+918076467352).
+GFC, or growth factor concentrate, is a fluid prepared from a sample of your own blood and injected into the scalp. A kit makes the platelets release their growth factors before anything is injected.
 
-## At a glance
+:::glance
+Made from :: Your own blood, using a kit
+What is injected :: Fluid with growth factors
+Research :: Thin: few, small, short
+Against PRP :: No winner shown
+:::
 
-| | |
-|---|---|
-| PRP | Your blood, spun to concentrate the platelets, injected into the scalp |
-| GFC | Your blood, processed in a kit so the platelets release their growth factors, which are injected |
-| Which is better | Not settled. The comparisons are few and small |
-| At Leevora | Both are carried out by a qualified doctor after a hair-fall consultation |
+GFC is a commercial preparation method, not one fixed recipe. The two papers that describe their method used kits from different makers, at different spin speeds. One calls the activating solution in its tube "proprietary". So GFC at one clinic may not match GFC at another.
 
-## What is GFC hair treatment, and what is the difference between PRP and GFC?
+[GFC at Leevora](/hair/gfc/) is carried out by a qualified doctor, after a scalp consultation.
 
-GFC (growth factor concentrate) is a scalp injection made from your own blood, like PRP. The difference is what ends up in the syringe.
+## How is GFC prepared?
 
-With [PRP](/hair/prp/), your blood is spun to concentrate the platelets, to roughly five times their normal level according to Harvard Health Publishing. That plasma is injected, and the platelets release their growth factors in your scalp.
+In three stages: a blood draw, a wait while the platelets are activated, and one spin in a centrifuge.
 
-With [GFC](/hair/gfc/), the blood goes into a kit tube that holds an activator, so the platelets release their growth factors in the tube. The fluid carrying them is drawn off and injected. It is usually described as cell-free, or close to it.
+In a 2026 trial in the *Journal of Cutaneous and Aesthetic Surgery*, about 10 mL of blood was drawn, left to stand for 30 minutes and spun once for 10 minutes. Then 4 to 5 mL of fluid was injected in small amounts.
 
-GFC is a name used mostly in India, and nearly every study we found on it is Indian. It is a variation on PRP, not a separate class of treatment.
+You may see GFC called cell-free. We could not confirm that. A 2024 report in *Cureus* says the spin is meant to separate the growth factors from the blood cells, but neither paper reports measuring what was left.
 
-## GFC vs PRP: which is better for hair loss?
+## How is GFC different from PRP?
 
-Nobody has shown that either is better. You are quoted PRP. Then someone mentions GFC, "the advanced one", at a higher price. Your suspicion is fair. So is the treatment.
+Both begin as your own blood. The difference is where the growth factors are released: in the tube with GFC, in your scalp with PRP.
 
-| | PRP | GFC |
+:::compare
+| | GFC | PRP |
 |---|---|---|
-| What is injected | Plasma with the platelets in it | Fluid with growth factors already released |
-| Growth factors released | In your scalp | In the tube |
-| Track record | Longer, mostly in pattern hair loss | Shorter. Few, small, mostly Indian studies |
-| Head-to-head trial, 2026 | Hair improved | Improved by a similar amount |
-| Pain in that trial | Rated higher | Rated lower |
-| Typical quote | Often lower | Often higher (single-use kit) |
+| Growth factors released | In the tube | In the scalp |
+| How the trial made it | A kit, one spin | Standard tubes, two spins |
+| Anticoagulant | None in the trial | Yes |
+| Published research | A few small, recent studies | Far more |
+:::
 
-The case for GFC is a more repeatable dose, where PRP varies with each clinic's method. The case for PRP is a longer record. Neither is proof.
+The last row matters most. What PRP's longer record shows is in our [guide to PRP hair treatment](/journal/prp-hair-treatment-delhi/).
 
-A 2026 randomised trial in the Journal of Cutaneous and Aesthetic Surgery gave 44 adults with pattern hair loss three monthly sessions of GFC or PRP, with minoxidil for everyone. The ratio of thick hairs to fine hairs rose by roughly 40 per cent in both groups, with no significant difference. The kit maker supplied the GFC kits. A 2026 systematic review of ten studies agreed: both helped, some studies favoured GFC, and all were too small and varied to call one superior. So the answer depends on your scalp, the cause of your hair fall and the doctor's assessment.
+## What is the evidence for GFC?
 
-## Is GFC or PRP more painful?
+Thin. We read four papers: a small trial, a review, a look back at clinic records, and a report on five men followed for eight weeks. All date from 2024 or later, and all come from India.
 
-GFC was rated less painful in the 2026 randomised trial, and the gap was statistically significant. It was a small trial and pain is personal, so we give no pain score. Both mean a blood draw and many small scalp injections. You will feel them. Ask what numbing is used.
+The trial gave 44 adults with pattern hair loss three monthly sessions of GFC or PRP. Everyone also used minoxidil. Hair was counted four weeks after the third session. The paper reports the ratio of thick to fine hairs rising 38.7 per cent with GFC and 40.8 per cent with PRP, with no significant difference.
 
-## Is GFC hair treatment safe, and what are the side effects?
+Three limits matter. No group used minoxidil alone, so the trial cannot show how much the injections added. Only 40 people finished. And the authors call the follow-up "relatively short".
 
-It appears safe in the short term, and the long term has not been measured. Harvard Health lists the mild risks of PRP as pain, redness, headaches and temporary hair shedding. The 2026 trial saw no significant side effects in either group. Three things clinics tend to leave out:
+:::note blush !Who supplied the kits
+The GFC kit's maker supplied the kits used in the trial and measured the growth factor levels the paper reports. A dermatologists' association gave a thesis grant. The authors declare no conflict of interest.
+:::
 
-- Any injection can cause an infection. It is rare, and clean technique is why.
-- Harvard Health says PRP may not be appropriate for people with a bleeding disorder or an autoimmune disease.
-- The trials ran for months, not years. For GFC, long-term safety is unmeasured, which is different from proven.
+## Is GFC better than PRP?
 
-> **Want to know which one your scalp calls for?** A qualified doctor looks first, and the consultation has no fee. [Message us on WhatsApp](https://wa.me/918076467352?text=Hello%20Leevora%2C%20I%20read%20your%20guide%20on%20GFC%20vs%20PRP.%20I%27d%20like%20to%20book%20a%20hair-fall%20consultation.) or [call +91 80764 67352](tel:+918076467352).
+Nobody has shown that. A 2026 review of ten studies concluded that "no definitive conclusions regarding the comparative efficacy or superiority of GFC over PRP can be drawn".
 
-## Is GFC hair treatment permanent or temporary, and how many sessions does it take?
+:::myths
+More growth factors, more hair :: The trial's growth factor levels for GFC were measured by the kit's maker. PRP's were not measured. The hair counts came out alike anyway.
+GFC is proven to hurt less :: The trial found a median pain score of 2 with GFC and 6 with PRP. Its authors can only suggest why, and one small trial is not proof.
+A quick start means it lasts :: A 2026 look back at 42 patients found GFC ahead on hair count early on, and PRP ahead on hair diameter at six months.
+:::
 
-It is temporary, in the sense that it needs upkeep. Neither GFC nor PRP makes new follicles. Both support the ones you still have. Harvard Health describes the usual PRP plan as three sessions about a month apart, then maintenance every three to six months. The GFC trial also used three monthly sessions. Those are reports. We quote no session number online. Yours is discussed at the consultation.
+## Who may GFC suit?
 
-## How does GFC compare with PRF and exosome therapy?
+On the published evidence, adults with pattern hair loss in its earlier grades, once a doctor has confirmed that this is the cause.
 
-There is no good comparison yet. PRF (platelet-rich fibrin) is spun without an anticoagulant, so a fibrin mesh forms and releases growth factors more slowly. Its hair studies are small, and we found no trial that tests it against GFC.
+:::fit Whom the trial studied | Whom the trial left out
++ Women and men aged 18 to 45
++ Pattern hair loss in its earlier grades
++ No earlier treatment for it
+- Pregnancy or breastfeeding
+- A low platelet count
+- A tendency to keloid scars
+- An active scalp infection
+- Hair loss from any other cause
+:::
 
-Exosome therapy is newer still, with less human evidence than PRP. Exosomes are tiny packets that cells use to send signals, and the products are generally not made from your own blood. A 2025 review in Dermatologic Surgery found nine clinical studies in hair loss, covering 125 patients. Side effects were rare, but it noted at least ten serious adverse events across dermatology and asked for larger trials. At Leevora, a qualified doctor assesses you first.
+Being left out does not make GFC wrong for you, only unstudied in people like you. At the [hair-fall consultation](/hair/), a doctor looks at the scalp before suggesting anything.
 
-## What decides GFC vs PRP cost in Delhi?
+## What are the risks of GFC?
 
-Four things decide the price. The kit is one reason GFC is often quoted higher per session than PRP.
+The short-term risks reported so far are those of any scalp injection. The long term has not been studied.
 
-- **Area:** how much of the scalp is treated.
-- **Number of sessions:** a per-session price means little until you know how many.
-- **Who carries it out:** a doctor's time costs more than a technician's.
-- **What the price includes:** the kit, numbing, review visits.
+GFC means a blood draw and many small injections. Expect soreness. Any injection can bleed, bruise or become infected. The trial reported no significant side effects in either group, naming redness, prolonged pain and inflamed hair follicles. Its authors say longer follow-up is needed to pick up "delayed adverse events".
 
-To compare quotes fairly, put the same number of sessions side by side and ask each clinic who injects. We give no price here. You hear it at the consultation.
+At Leevora the doctor explains the known risks before any treatment.
 
-<!-- OWNER: optional. Add your real starting price here, e.g. "At Leevora, this starts from Rs ____ per session." -->
+:::cta Offered GFC, or weighing it against PRP? Bring your questions. The consultation has no fee.
+:::
 
-## How do you choose between GFC and PRP?
+## What should I ask?
 
-Choose after a diagnosis, not before. This order works at any clinic:
+Ask why GFC, for you, before you ask what it costs.
 
-1. **Find the cause.** Start with a [hair-fall consultation](/hair/). Pattern hair loss and shedding after illness need different answers.
-2. **Ask why this one.** If GFC is recommended over PRP, ask for the reason in your case.
-3. **Agree the measure.** Decide how progress will be judged, and when you would stop.
-4. **Then book.** [Book a consultation](/book/) when you are ready.
+:::ask
+- What is causing my hair fall, and how did you confirm it?
+- Why GFC for me, and not PRP, or no injection at all?
+- Which kit do you use, and who prepares and injects it?
+- How many sessions, and how will we measure the change?
+- What are the risks for me, and who do I call afterwards?
+:::
 
-## Questions to bring
+We are near Subhash Nagar Metro Station (Blue Line, Gate no. 3) in West Delhi, open every day from 10:30 am to 8:00 pm. For any clinic, read [what to ask at a first consultation](/journal/first-consultation-questions/).
 
-- [ ] What is causing my hair fall, and how did you confirm it?
-- [ ] Why GFC and not PRP, or the reverse, for my scalp?
-- [ ] Who prepares the blood, and does a doctor inject?
-- [ ] How many sessions, and what does the total include?
-- [ ] How will we measure progress, and when would you stop?
+:::faq
+### Is GFC hair treatment permanent?
+Nobody knows yet. The longest follow-up in the papers we read was six months, so they cannot say what happens after that, or how often sessions need repeating.
 
-[Send us these on WhatsApp](https://wa.me/918076467352?text=Hello%20Leevora%2C%20I%20read%20your%20GFC%20vs%20PRP%20guide%20and%20have%20a%20few%20questions%20before%20I%20decide.)
+### How many GFC sessions are needed?
+The two comparisons we read used three sessions about a month apart. Those are research protocols, not a plan for you. At Leevora the number and spacing are discussed at your consultation, once the doctor has seen the scalp.
 
-## FAQ
+### What decides the cost of GFC in Delhi?
+Mostly the number of sessions, the kit, who injects, and what the price includes. Compare totals for the same number of sessions. We do not quote figures online. The doctor explains the plan and its price at the consultation, which has no fee.
 
-### Does GFC hair treatment actually work?
+### GFC hair treatment kya hota hai?
+GFC, yaani growth factor concentrate, aapke apne khoon se banta hai. Kit se platelets ke growth factors nikaale jaate hain, aur woh fluid scalp mein inject hota hai. Research abhi kam hai, aur yeh PRP se behtar saabit nahin hua hai.
+:::
 
-It seems to help some people with pattern hair loss, on limited evidence. Studies report thicker, denser hair with both GFC and PRP, but they are small, short and often run alongside minoxidil. We promise no result.
-
-### How soon do GFC hair treatment results show?
-
-Not in the first weeks. Harvard Health says improvement with PRP may be seen only after the first three monthly sessions. The GFC trial measured its results at three to four months. Read both as reports, not as our promise.
-
-### Can GFC or PRP regrow hair on a bald patch?
-
-Unlikely, where the follicles have gone. Both treatments act on follicles that are still alive and producing thinner hair. A doctor can tell which you have by examining the scalp.
-
-### Where can I get GFC hair treatment in Delhi?
-
-Leevora Aesthetics is in West Delhi, near Subhash Nagar Metro Station (Blue Line, Gate no. 3), two stops from Rajouri Garden. A qualified doctor carries out GFC and PRP. Open every day, 10:30 am to 8:00 pm.
-
-### GFC or PRP me kya antar hai?
-
-Dono aapke apne khoon se bante hain. PRP mein platelet-rich plasma seedha scalp mein inject hota hai, aur GFC mein kit se platelets ke growth factors pehle nikaale jaate hain. Kaun sa behtar hai, yeh research se abhi pakka nahin hai.
-
-> **Still weighing GFC against PRP?** Bring your quotes and your questions. The consultation has no fee. [Message us on WhatsApp](https://wa.me/918076467352?text=Hello%20Leevora%2C%20I%20read%20your%20guide%20on%20GFC%20vs%20PRP.%20I%27d%20like%20to%20book%20a%20hair-fall%20consultation.) or [call +91 80764 67352](tel:+918076467352).
-
-*This is general information, not medical advice. Suitability is assessed in consultation. Results vary from person to person.*
-
-## Sources
-
-1. Bansal S, Sharma S, Chouhan P, et al. "Efficacy of platelet-rich plasma versus growth factor concentrate in androgenetic alopecia: a systematic review." Journal of Cranio-Maxillofacial Surgery, 2026 (PubMed record and abstract). https://pubmed.ncbi.nlm.nih.gov/42838026/ Accessed 13 December 2026.
-2. Choubey S, Besra L, Satish N, Srinivas CR. "Efficacy of autologous growth factor concentrate versus platelet-rich plasma injection in patients with androgenetic alopecia receiving topical minoxidil: A randomized controlled trial." Journal of Cutaneous and Aesthetic Surgery, 2026. https://jcasonline.com/efficacy-of-autologous-growth-factor-concentrate-versus-platelet-rich-plasma-injection-in-patients-with-androgenetic-alopecia-receiving-topical-minoxidil-a-randomized-controlled-trial/ Accessed 13 December 2026.
-3. "Platelet-rich plasma: Does the cure for hair loss lie within our blood?" Harvard Health Publishing. https://www.health.harvard.edu/blog/platelet-rich-plasma-does-the-cure-for-hair-loss-lie-within-our-blood-2020051119748 Accessed 13 December 2026.
-4. Queen D, Avram MR. "Exosomes for Treating Hair Loss: A Review of Clinical Studies." Dermatologic Surgery, 2025 (PubMed record and abstract). https://pubmed.ncbi.nlm.nih.gov/39447204/ Accessed 13 December 2026.
+:::sources
+- Choubey S, Besra L, Satish N, Srinivas CR. [Efficacy of autologous growth factor concentrate versus platelet-rich plasma injection in patients with androgenetic alopecia receiving topical minoxidil: a randomized controlled trial](https://jcasonline.com/efficacy-of-autologous-growth-factor-concentrate-versus-platelet-rich-plasma-injection-in-patients-with-androgenetic-alopecia-receiving-topical-minoxidil-a-randomized-controlled-trial/). Journal of Cutaneous and Aesthetic Surgery, 2026. 44 patients; GFC kits supplied by the kit's maker. Accessed 13 December 2026.
+- Bansal S, Sharma S, Chouhan P, et al. [Efficacy of platelet-rich plasma versus growth factor concentrate in androgenetic alopecia: a systematic review](https://pubmed.ncbi.nlm.nih.gov/42838026/). Journal of Cranio-Maxillofacial Surgery, 2026. Abstract only. Accessed 13 December 2026.
+- Garg S, Thirumalaiswamy A. [Clinical and Trichoscopic Analysis of PRP Versus GFC Used for Male and Female Pattern Hair Loss](https://pubmed.ncbi.nlm.nih.gov/40557953/). Dermatologic Surgery, 2026. Retrospective, 42 patients; abstract only. Accessed 13 December 2026.
+- Bhargava A, Singh VK, Tiwari R, Arya A, Chokshi K. [Revitalizing Hair Growth: A New Regimen Utilizing Growth Factor Concentrate for Hair Loss Treatment](https://pmc.ncbi.nlm.nih.gov/articles/PMC11283646/). Cureus, 2024. Five patients, eight weeks, no comparison group. Accessed 13 December 2026.
+:::

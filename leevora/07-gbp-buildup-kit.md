@@ -2,6 +2,15 @@
 
 _Everything here is copy-paste ready. Facts match leevoraaesthetics.com. Keywords were checked on Google India autocomplete on 10 Nov 2026._
 _Updated 13 Dec 2026: the website now says laser hair reduction and fat freezing are "assessed and overseen by a qualified doctor" (a trained therapist carries out the session). The wording below matches that. Exosome and PDRN lines no longer say who carries them out._
+
+_Updated 14 Dec 2026, after re-checking the live site. Hold or change these before posting:_
+
+- _**PDRN.** The website's menu lists PDRN under Hair, "by a doctor only". This kit calls it a "PDRN skin booster" (description, service 13, Post 13). Do not post those lines until the owner confirms PDRN is offered for skin. If it is for scalp only, reword to "PDRN for hair, by a doctor only"._
+- _**"Camera skin analysis".** The live pages say "a skin analysis first". The word "camera" is not on the site today. Use "skin analysis" unless the owner confirms the camera._
+- _**Exosomes, PDRN, anti-wrinkle injections, dermal fillers.** The menu says "by a doctor only" for all four, so that phrase can be used for them._
+- _**Hair extensions and hair colour.** Neither is on the website's menu or salon pages. Add them to the site before leaning on them in the profile._
+- _**Exosome therapy.** Read `08-journal-reconciliation-and-plan.md`, section 6, before promoting it._
+
 _This file replaces `02-gbp-captions-batch-1.md` and `06-gbp-post-services-overview.md`._
 
 ## How to use this kit

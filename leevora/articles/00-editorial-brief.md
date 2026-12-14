@@ -1,5 +1,7 @@
 # Leevora journal articles: editorial brief (shared by every writer)
 
+> Superseded on 14 December 2026 by `tools/FORMAT.md`. Kept for history only. Two things in it are no longer right: the plain-Markdown format, and "camera skin analysis" (the live site says "A skin analysis first, for everyone").
+
 Read this whole file before you research or write. It is the contract for the article.
 
 ## 1. What the article is for

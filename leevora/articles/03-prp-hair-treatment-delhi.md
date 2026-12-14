@@ -1,149 +1,148 @@
 ---
-title: "PRP Hair Treatment in Delhi: Does It Work, Is It Worth It?"
-description: "PRP hair treatment in Delhi, explained straight: what the evidence supports, sessions, side effects, what decides the cost, and a one-minute self-check."
+title: "PRP hair treatment in Delhi: does it work?"
+description: "PRP hair treatment in Delhi, checked against the trials: how much hair it adds, who it tends to help, what a course involves and how to judge a clinic."
 slug: "prp-hair-treatment-delhi"
-category: "Hair"
-primaryKeyword: "PRP hair treatment in Delhi"
-secondaryKeywords: ["prp hair treatment does it work", "is prp hair treatment worth it", "how many prp sessions are needed for hair growth", "prp hair treatment side effects", "is prp hair treatment permanent", "prp hair treatment cost in delhi", "after prp for hair what to do", "prp hair treatment kya hota hai"]
-readTime: "6 min read"
+tag: "Hair"
+h1: "PRP for hair in Delhi: does it work, and for whom?"
+crumb: "PRP for hair"
+readTime: "5 min read"
 date: "2026-12-13"
-author: "Leevora Aesthetics editorial team"
+dateLong: "13 December 2026"
+inShort: "PRP hair treatment in Delhi is worth asking about mainly for early pattern hair loss. Pooled trials found a modest gain in hair density over placebo, and their authors rate that evidence as low certainty. It does not stop hair loss for good, it needs repeat sessions, and the cause of the hair fall has to be found first."
+coverFrom: "first-consultation-questions"
+waText: "Hello Leevora Aesthetics, I was reading your journal and have a question."
+ref: "PRP"
+primaryKeyword: "PRP hair treatment in Delhi"
+secondaryKeywords: ["prp hair treatment does it work", "is prp hair treatment worth it", "how many prp sessions are needed for hair growth", "prp hair treatment side effects", "is prp hair treatment permanent", "prp for hair loss in women", "prp hair treatment kya hota hai"]
+related: ["/hair/prp/", "/hair/", "/hair/scalp/"]
+keepReading:
+  - {slug: "gfc-hair-treatment-delhi", tag: "Hair", title: "GFC hair treatment in Delhi: how it differs from PRP"}
+  - {slug: "exosome-hair-therapy-delhi", tag: "Hair", title: "Exosome hair therapy in Delhi: what the evidence says"}
+  - {slug: "first-consultation-questions", tag: "First visit", title: "Questions to ask at a skin consultation"}
 ---
 
-# PRP Hair Treatment in Delhi: Does It Work, and Is It Worth It?
+:::pick What brings you here?
+Slow thinning :: Gradual thinning at the parting, crown or hairline is what the trials studied. Early stages did better than long-bald areas.
+Hair fall, cause unknown :: Find the cause first. Cleveland Clinic says people with thyroid disease or lupus are unlikely to see results from PRP.
+Comparing two quotes :: PRP has no single standard recipe. Compare how it is prepared, who injects it and what the full course includes.
+:::
 
-> **Short answer:** PRP hair treatment in Delhi is worth considering mainly for early pattern hair loss. Trials show a modest gain in hair density over placebo, and the evidence is rated low certainty. It does not cure hair loss, it needs repeat sessions, and it only makes sense once a doctor has found why your hair is falling.
+## Does PRP for hair work?
 
-> **Find the cause before you pay for a course.** The hair-fall consultation has no fee. [Message us on WhatsApp](https://wa.me/918076467352?text=Hello%20Leevora%2C%20I%20read%20your%20guide%20on%20PRP%20hair%20treatment.%20I%27d%20like%20to%20book%20a%20hair-fall%20consultation.) or [call +91 80764 67352](tel:+918076467352).
+For pattern hair loss, probably, and modestly. Pooled trials show more hair than placebo, and their authors rate the evidence as low certainty.
 
-## At a glance
+:::glance
+What it is :: Your own blood, concentrated
+Studied most in :: Pattern hair loss
+Upkeep :: Repeat sessions are needed
+At Leevora :: A qualified doctor does it
+:::
 
-| | |
-|---|---|
-| What it is | Your own blood, spun to concentrate platelets, injected into the scalp |
-| Evidence is strongest for | Early pattern hair loss, in women and men |
-| What it does not do | Cure hair loss or revive long-bald areas |
-| At Leevora | A qualified doctor carries it out, after a hair-fall consultation |
+A 2024 meta-analysis in *Anais Brasileiros de Dermatologia* reviewed 14 randomised trials with 431 people between them, 10 to 80 in each, and pooled 13. Most measured the result within six months. On average, PRP added about 28 hairs per square centimetre more than placebo.
 
-## What is PRP, and does PRP hair treatment work?
+Read the limits with that number: only about 57 per cent of the trials found a statistically significant difference from placebo, and hair thickness did not reliably change. The trials used different methods and showed publication bias. Three list a company as funder.
 
-PRP is platelet-rich plasma: a small sample of your own blood is spun in a centrifuge, and the platelet-rich part is injected into the thinning areas of your scalp. For pattern hair loss, trials suggest it works, modestly.
+We do not quote success rates, and results vary from person to person.
 
-You may have three quotes on your phone for these three letters, one a fraction of another. A 2024 meta-analysis in *Anais Brasileiros de Dermatologia* pooled 13 randomised trials and found roughly 28 more hairs per square centimetre with PRP than with placebo. Its authors rated that evidence as low certainty: the trials were small, varied widely and showed publication bias.
+## Who is it likely to help?
 
-So the fair reading is "probably helps, modestly, in the right person". GFC is a related option with [its own page](/hair/gfc/), and [PRP for hair at Leevora](/hair/prp/) has one too.
+People with early, patterned thinning whose cause a doctor has confirmed. The American Academy of Dermatology (AAD) says effective treatment "begins with finding the cause", sometimes with a blood test or scalp biopsy.
 
-## Will PRP help your kind of hair loss?
+:::fit PRP is worth asking about | Something else comes first
++ Thinning is gradual and patterned
++ It began recently and is mild to moderate
++ A doctor has named the cause
+- The area has been bald for years
+- A thyroid condition or lupus is behind the hair loss
+- You take blood thinners or have a platelet disorder
+:::
 
-It depends on the cause, so the cause comes first. The American Academy of Dermatology (AAD) says effective treatment "begins with finding the cause", sometimes with a blood test or scalp biopsy.
+Cleveland Clinic names recent, mild to moderate thinning. India's IADVL PRP taskforce, in a 2021 consensus, calls grades II to V of the seven-grade male pattern scale the ideal group.
 
-A one-minute self-check:
+Other kinds of hair loss have thinner evidence. For patchy hair loss (alopecia areata), a 2022 review in *Drug Design, Development and Therapy* found trials pointing both ways. For scarring hair loss it found only case reports.
 
-| PRP is more likely to help if | PRP is less likely to help if |
-|---|---|
-| Thinning is gradual and patterned: a wider parting, a thinner crown, a receding hairline | Hair is shedding all over, months after illness, childbirth or stress. This often settles once the trigger passes |
-| It began recently and is mild to moderate | The area has been bald for years |
-| A doctor has examined your scalp and named the cause | A thyroid problem or deficiency is still unchecked |
-| You accept repeat sessions | You want one sitting and a finished result |
+At Leevora, PRP is planned after the [hair-fall consultation](/hair/) with a qualified doctor. An itchy or flaking scalp is a different visit: [scalp consultation and care](/hair/scalp/).
 
-Cleveland Clinic says PRP suits recent, mild to moderate thinning, and that people with thyroid disease or lupus are unlikely to see results. A 2022 review in *Drug Design, Development and Therapy* found mixed results for patchy hair loss (alopecia areata) and only case reports for scarring hair loss.
+## What does a course involve?
 
-A table is not a diagnosis. At Leevora, PRP follows a [hair-fall consultation](/hair/) with a qualified doctor. An itchy or flaking scalp is a different visit: [scalp consultation and care](/hair/scalp/).
+In published schedules, a session a month for about three months, then top-ups spaced months apart.
 
-## How many PRP sessions are needed for hair growth, and how soon does it show?
-
-Published schedules start with one session a month for three months, then top-ups. The AAD says most patients return once a month for three months, then once every three to six months. Cleveland Clinic describes much the same, continuing for up to two years.
-
-How long does PRP take to work? Cleveland Clinic's dermatologist says about three months. The AAD describes the first sign as losing less hair. Shedding slows before thickness shows.
-
-Read these as reports, not our promise. Leevora quotes no session numbers online and shows no before-and-after photos. Your number is discussed at the consultation.
-
-> **Your session count depends on your scalp, so ask the doctor.** The consultation has no fee. [Message us on WhatsApp](https://wa.me/918076467352?text=Hello%20Leevora%2C%20I%20read%20your%20guide%20on%20PRP%20hair%20treatment.%20I%27d%20like%20to%20book%20a%20consultation%20about%20sessions%20and%20cost.) or [call +91 80764 67352](tel:+918076467352).
-
-## Is PRP hair treatment permanent, or does it wear off?
-
-It is not permanent. Pattern hair loss is hereditary and keeps going, and PRP does not switch it off, so any gain needs upkeep. The AAD says repeat injections are needed. None of the reviews we read could say how long a gain lasts once sessions stop.
-
-Minoxidil behaves the same way. The AAD says: "If you stop applying minoxidil, you lose its benefits." Count the upkeep when you compare prices.
-
-## Is PRP hair treatment painful, and what are the side effects?
-
-There are needles in the scalp, so you will feel it. How much is personal, and we give no pain score. Cleveland Clinic says local anaesthesia is typically used. Ask any clinic what it uses.
-
-The commonly reported side effects are brief: soreness at the injection sites, mild headache, itching, redness, swelling and sometimes temporary shedding.
-
-Can PRP hair treatment go wrong? Yes, in two ways. One is infection, a risk with any injection that is not kept sterile. The 2024 meta-analysis found no high-risk adverse effects, and adds that this "does not guarantee the absence of potential risks". The commoner way is quieter: PRP given for the wrong kind of hair loss.
-
-The 2022 review lists reasons to hold off, including platelet disorders, infection at the site, anaemia and recent anti-inflammatory painkillers. Tell the doctor every medicine you take, blood thinners especially.
-
-## What decides the cost of PRP hair treatment in Delhi?
-
-Four things decide it: how the PRP is prepared, who injects it, how many sessions are planned and what the quote includes. That is why one name carries such different prices across Delhi.
-
-| What decides the price | Why it matters | Ask |
+:::compare
+| | Opening course | After that |
 |---|---|---|
-| Preparation | No single standard exists. The 2022 review says platelets should reach about two to six times the normal blood level, and kits, spins and activators differ | How is it prepared? Is the kit sterile and single-use? |
-| Who carries it out | A doctor's time costs more, and a doctor can judge your scalp each visit | Who injects, and with what qualification? |
-| Sessions | A per-session price says little without the course and upkeep | What will a year cost? |
-| Inclusions | Consultation, numbing and reviews may or may not be counted | What does this cover? |
+| AAD | Once a month for 3 months | Once every 3 to 6 months |
+| Cleveland Clinic | Monthly for three months | Every three or four months, for up to two years |
+| IADVL taskforce | At least three to five sessions, a month apart | Not addressed |
+:::
 
-Compare the full course, the same preparation and the same grade of person. A low per-session price for an unexplained preparation is a different purchase.
+The AAD says that within the first few months "you may notice that you are losing less or minimal amounts of hair". Cleveland Clinic's dermatologist puts improvement at about three months.
 
-At Leevora, a qualified doctor carries out PRP, and the price is explained at the consultation. We are in West Delhi, near Subhash Nagar Metro Station (Blue Line, Gate no. 3), two stops from Rajouri Garden. [Book a consultation online](/book/).
+These are published reports, not our schedule. We do not quote a number of sessions online. For the visit itself, see [PRP for hair at Leevora](/hair/prp/).
 
-<!-- OWNER: optional. Add your real starting price here, e.g. "At Leevora, this starts from Rs ____ per session." -->
+## Does the result last?
 
-## What should you do after PRP for hair?
+Not without upkeep. Pattern hair loss is progressive, and the AAD says plainly: "You will need to return for repeat injections."
 
-Follow the doctor's written instructions first. The usual pattern:
+Nobody can yet say how long a gain holds once sessions stop. Of the 14 trials, only one followed people for two years.
 
-1. **Carry on with your day.** The AAD says PRP usually needs no downtime.
-2. **Expect a tender scalp.** Soreness, a mild headache or itching is commonly reported.
-3. **Ask before taking a painkiller.** Some anti-inflammatory ones affect platelets. Never stop a prescribed medicine on your own.
-4. **Get the washing, colouring and gym rules in writing.** Clinics differ.
-5. **Report anything that worsens.** Spreading redness, pus or fever needs a same-day call.
+Minoxidil behaves the same way. The AAD says: "If you stop applying minoxidil, you lose its benefits." The IADVL taskforce advises doctors not to lean on PRP as a stand-alone therapy.
 
-## Questions to bring
+## What are the risks?
 
-Ask these at any clinic, ours included.
+Mostly brief ones. Cleveland Clinic lists discomfort or pain at the injection sites, headaches, itching and temporary shedding.
 
-- [ ] What is causing my hair fall, and how do you know?
-- [ ] Who injects the PRP, and what is their qualification?
-- [ ] How is it prepared, and is the kit sterile and single-use?
-- [ ] How many sessions, how far apart, and what upkeep?
-- [ ] What does the full course cost, and what does it include?
+The 2024 meta-analysis found no high-risk side effects in its trials. Its authors add that small trials reporting no serious harm are not proof of no risk. Any injection also carries a risk of infection if it is not kept sterile.
 
-[Send us these on WhatsApp](https://wa.me/918076467352?text=Hello%20Leevora%2C%20I%20read%20your%20guide%20on%20PRP%20hair%20treatment.%20Here%20are%20my%20questions%20before%20I%20book%20a%20consultation%3A)
+:::note blush !Tell the doctor first
+The 2022 review's reasons to hold PRP include a low platelet count or platelet disorder, infection at the site, anaemia, recent anti-inflammatory painkillers, cancer and tobacco use. Cleveland Clinic adds blood thinners. Never stop a prescribed medicine on your own.
+:::
 
-## FAQ
+## How do you judge a clinic?
 
-### Is PRP hair treatment safe for diabetic patients?
+By what it tells you before you pay: who examines your scalp, who injects, how the PRP is prepared and what the course includes.
 
-That is a question for the doctor at your consultation, not for a web page. Diabetes can slow healing and raise infection risk, and the 2022 review lists infection among the reasons to hold PRP. Bring your recent reports and medicine list.
+The same three letters cover different products. The 2022 review says there is no standardised method of preparation. The IADVL taskforce is blunt: "interindividual variability and operator dependency is what holds back PRP".
+
+A vague answer to any of the four is a reason to keep looking.
+
+At Leevora, PRP is carried out by a qualified doctor. The consultation has no fee, and it ends with a plan and its price, or with the reason PRP does not suit you. Weighing the two? Read [how GFC differs from PRP](/journal/gfc-hair-treatment-delhi/).
+
+:::cta Not sure PRP suits your hair fall? Ask the doctor first. The consultation has no fee.
+:::
+
+## What should I ask?
+
+Start with your own scalp, then the clinic.
+
+:::ask
+- What is causing my hair fall, and how do you know?
+- Who injects it, and what is their qualification?
+- How is the PRP prepared, and how is it kept sterile?
+- How many sessions, and what upkeep after that?
+- What happens if nothing has changed at the review?
+- What does the full course cost, and what does it include?
+:::
+
+We are near Subhash Nagar Metro Station (Blue Line, Gate no. 3), open every day from 10:30 am to 8:00 pm. For any clinic, read [questions to ask at a skin consultation](/journal/first-consultation-questions/).
+
+:::faq
+### Is PRP safe if I have diabetes?
+The sources we read do not settle it, so it is decided at the consultation. The 2024 meta-analysis left out people with chronic diseases, and the 2022 review's list of reasons to hold PRP does not name diabetes. Tell the doctor, and bring recent reports and your medicine list.
 
 ### Can PRP for hair cause cancer?
+None of the sources we read reports that. They cannot rule it out either: the trials are small and short, and the 2024 meta-analysis left out people with cancer. The 2022 review lists cancer, especially of the bone or blood, as a reason for caution. Tell the doctor your history first.
 
-We found no trial reporting cancer from scalp PRP, which is made from your own blood. The trials are small and short, so that is not proof. The 2022 review lists cancer as a reason for caution. Tell the doctor your history.
-
-### How many PRP sessions does a woman need for hair loss?
-
-The AAD and Cleveland Clinic schedules do not differ for women: monthly for about three months, then top-ups. The 2022 review reports mixed results in women. Hormones and deficiencies are worth checking first.
-
-### How do I choose a doctor for hair PRP in Delhi?
-
-Check three things instead of trusting a ranking: a qualified doctor examines your scalp first, you know who will inject, and the preparation and full-course price are stated plainly. At Leevora, a qualified doctor carries out PRP.
+### Does PRP work for hair loss in women?
+The evidence is mixed. The 2022 review cites one meta-analysis in which the gain in women's hair density fell short of statistical significance, and others that found a gain. It calls the question "still controversial".
 
 ### PRP hair treatment kya hota hai?
+PRP mein aapke apne khoon ka sample machine mein ghumakar platelets wala hissa alag kiya jaata hai, aur use scalp mein injection se lagaya jaata hai. Trials mein pattern hair loss mein density thodi badhi hai, par yeh baal jhadna hamesha ke liye nahin rokta. Pehle doctor se wajah pata karwayein.
+:::
 
-PRP mein aapke apne khoon ka chhota sample machine mein ghumakar platelets wala hissa alag kiya jaata hai, aur use scalp mein injection se lagaya jaata hai. Yeh baal jhadna jad se khatam nahin karta, par pattern hair loss mein density thodi badha sakta hai. Pehle doctor se wajah pata karwayein.
-
-> **Bring your quotes and your questions.** The consultation has no fee, and if PRP does not suit you we will say so plainly. [Message us on WhatsApp](https://wa.me/918076467352?text=Hello%20Leevora%2C%20I%20read%20your%20guide%20on%20PRP%20hair%20treatment.%20I%27d%20like%20to%20book%20a%20consultation.) or [call +91 80764 67352](tel:+918076467352).
-
-*This is general information, not medical advice. Suitability is assessed in consultation. Results vary from person to person.*
-
-## Sources
-
-1. "Hair loss: Diagnosis and treatment", American Academy of Dermatology Association. https://www.aad.org/public/diseases/hair-loss/treatment/diagnosis-treat. Accessed 13 December 2026.
-2. "Can Platelet-Rich Plasma Help With Hair Loss?", Cleveland Clinic Health Essentials. https://health.clevelandclinic.org/hair-loss-got-you-down-platelet-rich-plasma-may-regrow-it. Accessed 13 December 2026.
-3. Kieling L, Konzen AT, Zanella RK, Valente DS. "Is autologous platelet-rich plasma capable of increasing hair density in patients with androgenic alopecia? A systematic review and meta-analysis of randomized clinical trials", Anais Brasileiros de Dermatologia, 2024;99(6):847-862. https://pmc.ncbi.nlm.nih.gov/articles/PMC11551241/. Accessed 13 December 2026.
-4. Paichitrojjana A, Paichitrojjana A. "Platelet Rich Plasma and Its Use in Hair Regrowth: A Review", Drug Design, Development and Therapy, 2022;16:635-645. https://pmc.ncbi.nlm.nih.gov/articles/PMC8922312/. Accessed 13 December 2026.
+:::sources
+- American Academy of Dermatology Association. [Hair loss: Diagnosis and treatment](https://www.aad.org/public/diseases/hair-loss/treatment/diagnosis-treat). Last updated 13 December 2022. Accessed 13 December 2026.
+- Cleveland Clinic. [Can Platelet-Rich Plasma Help With Hair Loss?](https://health.clevelandclinic.org/hair-loss-got-you-down-platelet-rich-plasma-may-regrow-it). Health Essentials, 29 October 2026. Accessed 13 December 2026.
+- Kieling L, Konzen AT, Zanella RK, Valente DS. [Is autologous platelet-rich plasma capable of increasing hair density in patients with androgenic alopecia? A systematic review and meta-analysis of randomized clinical trials](https://pmc.ncbi.nlm.nih.gov/articles/PMC11551241/). Anais Brasileiros de Dermatologia, 2024. Small trials, evidence rated low certainty. Accessed 13 December 2026.
+- Paichitrojjana A, Paichitrojjana A. [Platelet Rich Plasma and Its Use in Hair Regrowth: A Review](https://pmc.ncbi.nlm.nih.gov/articles/PMC8922312/). Drug Design, Development and Therapy, 2022. Narrative review. Accessed 13 December 2026.
+- Sharma A, Chouhan K, Bhatia S, Dashore S. [Platelet-Rich Plasma in Androgenetic Alopecia](https://pmc.ncbi.nlm.nih.gov/articles/PMC8664169/). Indian Dermatology Online Journal, 2021. Consensus recommendations of the IADVL PRP Taskforce. Accessed 13 December 2026.
+:::

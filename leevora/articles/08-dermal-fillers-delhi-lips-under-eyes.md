@@ -1,142 +1,143 @@
 ---
-title: "Dermal Fillers in Delhi: Lips, Under-Eyes and Safety"
-description: "Dermal fillers in Delhi for lips and under-eyes: what is injected, how long it lasts, the real risks, and the red flags to check before anyone injects you."
+title: "Dermal fillers in Delhi: lips, under-eyes, risks"
+description: "Dermal fillers in Delhi for lips and under-eyes: how long they last, the blood-vessel risk in the FDA's own words, and what to ask before anyone injects you."
 slug: "dermal-fillers-delhi-lips-under-eyes"
-category: "Skin"
-primaryKeyword: "dermal fillers in Delhi"
-secondaryKeywords: ["lip fillers in Delhi", "under eye fillers", "are dermal fillers safe", "lip fillers how long do they last", "1ml lip filler vs 0.5 ml", "dermal fillers side effects", "dermal fillers vs anti-wrinkle injections", "dermal fillers cost in Delhi", "lip fillers kya hota hai"]
-readTime: "6 min read"
+tag: "Skin"
+h1: "Dermal fillers in Delhi: lips, under-eyes and what can go wrong"
+crumb: "Dermal fillers"
+readTime: "5 min read"
 date: "2026-12-13"
-author: "Leevora Aesthetics editorial team"
+dateLong: "13 December 2026"
+inShort: "The dermal fillers in Delhi covered here are hyaluronic acid gels that add volume to lips or fill a hollow under the eye. Reports put the effect at 6 to 18 months. The serious risk is filler entering a blood vessel, which can harm skin or sight. So ask who injects, and what they keep ready."
+coverFrom: "salon-facial-vs-clinic-facial"
+waText: "Hello Leevora Aesthetics, I was reading your journal and have a question."
+ref: "DFL"
+primaryKeyword: "dermal fillers in Delhi"
+secondaryKeywords: ["lip fillers in Delhi", "under eye fillers", "how long do lip fillers last", "are dermal fillers safe", "can fillers be dissolved", "lip fillers kya hota hai"]
+related: ["/skin/consultation/", "/first-visit/"]
+keepReading:
+  - {slug: "anti-wrinkle-injections-delhi", tag: "Skin", title: "Anti-wrinkle injections in Delhi: a first-timer's guide"}
+  - {slug: "first-consultation-questions", tag: "First visit", title: "Questions to ask at a skin consultation"}
+  - {slug: "pre-bridal-timeline-winter-wedding", tag: "Bridal", title: "When to start pre-bridal care"}
 ---
 
-# Dermal fillers in Delhi: lips, under-eyes and what can go wrong
+:::pick What brings you here?
+Fuller lips :: Reports put lip filler at months, not years. Ask for a small first amount and a review two weeks later. Taking it away means dissolving it.
+Under-eye hollows :: This area does not suit every eye, and the US regulator treats it more cautiously than lips. Filler fills a hollow, not a colour.
+Safety first :: The serious risk is filler entering a blood vessel. The chances are low, and it can harm skin or sight. Ask who injects, and what they keep ready.
+:::
 
-> **Short answer:** Dermal fillers in Delhi are mostly hyaluronic acid gels, injected to add volume to lips or soften an under-eye hollow. The change shows the same day, settles in about two weeks and fades over months. Hyaluronic acid filler can be dissolved. The rare serious risk is filler entering a blood vessel, so who injects you matters most.
+## What is a dermal filler?
 
-> **Not sure fillers suit your face?** The consultation has no fee, and the doctor will say so plainly. [Message us on WhatsApp](https://wa.me/918076467352?text=Hello%20Leevora%2C%20I%20read%20your%20guide%20on%20dermal%20fillers.%20I%27d%20like%20to%20book%20a%20consultation.) or [call +91 80764 67352](tel:+918076467352).
+A gel injected under the skin to add volume. This guide covers the hyaluronic acid kind, which wears off and can be dissolved.
 
-## At a glance
+:::glance
+What it is :: A gel that adds volume
+How long :: 6 to 18 months in reports
+Main risk :: A blocked blood vessel
+At Leevora :: By a doctor only
+:::
 
-| | |
-|---|---|
-| What is injected | Usually hyaluronic acid gel, which an enzyme can dissolve |
-| When it shows | The same day, under swelling. Judge it at about two weeks |
-| How long lips last | Typically 12 to 18 months, Cleveland Clinic reports. It varies |
-| Who injects at Leevora | A doctor only, after a face assessment |
+The US Food and Drug Administration (FDA) describes hyaluronic acid as "a type of sugar" that is "present in body tissues, such as in skin and cartilage". The uses it has approved include lips, cheeks, chin and facial folds.
 
-## What is used in dermal fillers, and what can they be used for?
+Lines made by movement are a different treatment, covered in our [guide to anti-wrinkle injections in Delhi](/journal/anti-wrinkle-injections-delhi/).
 
-Most fillers used on the face are gels of hyaluronic acid, a substance your skin already contains. The gel adds volume where it is placed: a thin lip, an under-eye hollow, a deep fold. The US Food and Drug Administration (FDA) lists lips, cheeks, chin and facial folds among approved uses. Other materials exist, and the FDA warns that fillers not made of hyaluronic acid can be difficult or impossible to remove.
+## How long do fillers last?
 
-## Are dermal fillers safe, and what can go wrong?
+Months, and the sources do not agree on how many.
 
-For most people the problems are small and short, but no filler injection is risk-free. The FDA lists bruising, redness, swelling, pain, tenderness and itching as common, and says many settle within days to weeks.
+The FDA's page on filler materials, dated November 2020, says the effects of hyaluronic acid last approximately 6 to 12 months. Cleveland Clinic says lip fillers "typically last 12 to 18 months", and less in younger people. These are reports, not a promise from us.
 
-The risk that matters most is rare. The FDA calls it "the most concerning risk": filler unintentionally injected into a blood vessel, which blocks the blood supply. Doctors call it vascular occlusion. Reported outcomes include death of skin tissue, vision loss including blindness, and stroke. The warning signs are unusual pain, a change in vision, or skin near the site turning white, grey or blue. They need medical attention at once.
+## What is the serious risk?
 
-What you control is who holds the syringe: someone who knows facial anatomy and can treat a blocked vessel on the spot.
+Filler entering a blood vessel and blocking it. Doctors call this vascular occlusion.
 
-## Is under-eye filler safe, and does it work for everyone?
+The FDA calls it "the most concerning risk". It says the chances are low, and that the complications "can be serious and may be permanent". Those reported "include necrosis (death of tissue), vision abnormalities including blindness, and stroke".
 
-It does not suit everyone, and it is the area that asks most of the injector. The skin is thin, the eye is close, and a small excess shows. The FDA's consumer page on fillers lists the area around the eyes among uses it recommends against. Cleveland Clinic, which does describe the treatment, says not everyone is a good candidate and that some eyes turn puffy.
+:::note blush !Signs that cannot wait
+The FDA says to seek medical attention immediately for unusual pain, vision changes, skin near the injection site turning white, grey or blue, or any sign of a stroke.
+:::
 
-One London eye surgeon's published record covers 583 patients (Wilde and colleagues, 2023). After a first treatment 82% reported no complication, 10% had swelling lasting a median of four weeks, and 3.3% saw a bluish tint through the skin. More filler meant more swelling.
+Most effects are milder. It lists bruising, redness, swelling, pain, tenderness and itching as common, and says many settle in days to weeks. Some effects, it says, appear months or years later.
 
-Filler fills a hollow. It does not lighten pigment, so some dark circles need a different answer. A careful doctor will sometimes say no at the [skin consultation](/skin/consultation/).
+## Are under-eye fillers approved?
 
-## Is 1 ml of lip filler too much compared with 0.5 ml?
+In the United States at least one is, with conditions, and the FDA's general advice still warns against the area.
 
-Neither number is right or wrong on its own. By Cleveland Clinic's measure 1 ml is about one-fifth of a teaspoon, and 0.5 ml is half of that. The smaller amount gives a modest change and the larger adds more volume. Lips look overdone when the amount is too much for that face.
+The FDA's consumer page, current as of July 2023, lists the "periorbital area (around the eyes)" among places it recommends against injecting, and adds: "These uses for dermal fillers are not approved by the FDA." Yet the FDA's device record shows that in May 2021 it approved a hyaluronic acid filler for "the improvement of infraorbital hollowing in adults over the age of 21".
 
-The careful approach is less first, review later. Cleveland Clinic describes a follow-up at two weeks, where you decide whether you want more. Adding is easy. Removing means dissolving. The amount is decided at your assessment, not from a menu.
+Both stood on the FDA's site when we checked. Read it narrowly: under the eye, approval belongs to a named product, not to fillers in general. That product may be sold only to practitioners "trained in facial anatomy and vasculature, safe injection techniques, and identification and management of potential adverse events".
 
-## Are lip fillers painful, and how soon do results show?
-
-You will feel it, and numbing takes off much of the edge. We give no pain score. Cleveland Clinic describes a numbing cream that works in 15 to 30 minutes, a pinching sensation, and mild soreness that should pass within 12 to 24 hours.
-
-The result is visible straight away, under swelling. Cleveland Clinic's timeline: swelling usually goes in 24 to 48 hours and may take up to a week. Read it as a report, not as our promise.
-
-A careful filler visit runs in this order:
-
-1. **Assessment.** The doctor asks about medicines, allergies, cold sores, pregnancy and past fillers.
-2. **A plan you agree to:** area, product, amount, price.
-3. **Numbing.**
-4. **Injection in small amounts.**
-5. **A short wait**, then aftercare instructions.
-6. **Review at about two weeks**, when any top-up is decided.
-
-Our [first visit page](/first-visit/) explains how a visit to Leevora runs.
-
-> **Afraid of looking overdone?** Say so at the consultation. It has no fee, and the doctor assesses the area you have in mind first. [Message us on WhatsApp](https://wa.me/918076467352?text=Hello%20Leevora%2C%20I%20read%20your%20guide%20on%20dermal%20fillers.%20I%27d%20like%20to%20book%20a%20consultation.) or [call +91 80764 67352](tel:+918076467352).
-
-## Dermal fillers vs anti-wrinkle injections: which do you need?
-
-They do different jobs. Fillers add volume. Anti-wrinkle injections use botulinum toxin (often called Botox, which is one brand name) to relax the muscle that folds skin into a line.
-
-| | Dermal fillers | Anti-wrinkle injections |
+:::compare
+| | Lips | Under-eyes |
 |---|---|---|
-| What it does | Fills a hollow or fold | Relaxes a muscle |
-| Typical concerns | Thin lips, hollows, deep folds | Frown lines, forehead lines, crow's feet |
-| When it shows | The same day | After some days |
-| Can it be undone | Hyaluronic acid can be dissolved | No. It wears off in months |
-| At Leevora | Doctor only | Doctor only |
+| US approval | Among the approved uses | A named product, with training conditions |
+| Blocked-vessel risk, UK guideline | Moderate | High |
+| How long, as reported | 12 to 18 months (Cleveland Clinic) | 73.4% still improved at 12 months (maker's trial) |
+| Soon after | Swelling for 24 to 48 hours, sometimes a week | A local reaction in 56.3%, most gone within a week |
+:::
 
-## How do you choose who injects dermal fillers in Delhi?
+The under-eye figures come from the maker's own trial of 140 people, which the FDA reviewed. A trial that size cannot measure a rare event, and the same FDA summary records vision problems reported after the product went on sale.
 
-Choose the injector before the price. The FDA says a filler injection "should be considered a medical procedure, not a cosmetic treatment". Red flags when choosing who injects you:
+Filler does not change skin colour, so dark circles made by pigment are a question of [changes in skin colour](/skin/pigmentation/).
 
-- The injector is not a doctor, or will not state a qualification.
-- No assessment or medical history before the needle.
-- They will not name the product or show its labelling.
-- A needle-free "pen". The FDA has approved none for fillers.
-- Filler bought online. The FDA warns it could be counterfeit.
-- No clear answer to "what do you do if a vessel is blocked?"
-- A package that pushes more syringes today.
-- It happens at a home, a party or a beauty counter.
+## Can a filler be dissolved?
 
-At Leevora, dermal fillers are performed by a doctor only, after a face assessment. Put this list to us. Our [skin clinic](/skin/) is near Subhash Nagar Metro Station (Blue Line, Gate no. 3), two stops from Rajouri Garden.
+A hyaluronic acid filler can, with an injected enzyme called hyaluronidase. The FDA says other fillers may be "difficult or impossible to remove".
 
-## What decides the cost of lip and under-eye fillers in Delhi?
+Cleveland Clinic calls lip fillers "reversible" for this reason. The FDA is more guarded: removal may need "injections, surgery, or other interventions", and these "carry their own risks".
 
-Four things: the product and how much is used, the area, who injects, and what the price includes. Quotes across Delhi are hard to compare because some are per syringe, some per ml and some per area. Ask every clinic for the same details in writing: product type, amount in ml, whether a doctor injects, and whether the review is included. A low quote for an unnamed product from an unnamed injector is not a saving. We print no figure here. You hear the price at the consultation, which you can [book online](/book/).
+The same enzyme is the emergency treatment for a blocked vessel. A 2021 guideline by four UK clinicians, drawn from their own casework, says hyaluronidase "has been shown to prevent tissue necrosis" and that "Rapid deployment rescues threatened tissue." It warns that advanced damage may not be reversed. So the enzyme should be in the room.
 
-<!-- OWNER: optional. Add your real starting price here, e.g. "At Leevora, this starts from Rs ____ per session." -->
+## Who should inject fillers?
 
-## Questions to bring
+A doctor who knows the blood vessels of the face and can treat a blocked one on the spot. The FDA advises a licensed provider with experience in dermatology or plastic surgery.
 
-- [ ] Who will inject me, and what is their medical qualification?
-- [ ] Which product is it, and may I see its labelling?
-- [ ] How much do you plan to use, and why that amount for my face?
-- [ ] What would you do, at once, if a blood vessel were blocked?
-- [ ] Is the review included, and what if I want it dissolved?
+:::myths
+A filler is a beauty treatment :: The FDA says having filler injected "should be considered a medical procedure, not a cosmetic treatment".
+A needle-free pen is the gentle option :: The FDA has approved no needle-free device for injecting fillers, and says it is aware of serious adverse events with them.
+Filler bought online is the same thing :: The FDA says not to buy fillers online, because they "could be counterfeit".
+:::
 
-[Send us these on WhatsApp](https://wa.me/918076467352?text=Hello%20Leevora%2C%20I%20read%20your%20guide%20on%20dermal%20fillers%20and%20I%20have%20a%20few%20questions%20before%20I%20book.)
+On our own menu, dermal fillers are listed "by a doctor only". Put every question below to us as well.
 
-## FAQ
+:::cta Unsure whether a filler suits your face? Ask the doctor first. The consultation has no fee.
+:::
 
-### How long do lip fillers last?
-Cleveland Clinic says lip fillers typically last 12 to 18 months, depending on age and metabolism, and that younger people often break filler down faster. Treat the figure as a report, not as our promise.
+## What should I ask in Delhi?
 
-### Can dermal fillers be dissolved if I do not like the result?
-Hyaluronic acid fillers can. A doctor injects an enzyme, hyaluronidase, that breaks the gel down, which is why Cleveland Clinic calls lip filler reversible. The FDA notes that removal carries its own risks.
+Ask every clinic in Delhi the same questions, ours included, and weigh the answers before the price.
 
-### What are the long-term side effects of lip fillers?
-The FDA reports that lumps, filler moving from where it was placed, and swelling after illness or dental work can appear months or years later. It adds that repeated use over a long period has not been tested in a controlled study.
+:::ask
+- Are you a doctor, and will you inject me yourself?
+- Which product is it, and may I see its labelling?
+- Is hyaluronidase in the room, and what would you do if a vessel were blocked?
+- For under-eyes: is this product approved for that area?
+- Is the review included, and what if I want it dissolved?
+:::
+
+To compare quotes, get the product, the amount in ml, who injects and whether the review is included. The price is explained at the [skin consultation](/skin/consultation/), which has no fee.
+
+We are near Subhash Nagar Metro Station (Blue Line, Gate no. 3), open every day. See [what happens at a first visit](/first-visit/) and our [questions to ask at a skin consultation](/journal/first-consultation-questions/).
+
+:::faq
+### Do lip fillers hurt?
+Cleveland Clinic describes a numbing cream that takes 15 to 30 minutes to work, a pinching sensation during the injections, and soreness that should pass within 12 to 24 hours.
 
 ### How long before a wedding should I get lip fillers?
-At least two weeks, by Cleveland Clinic's advice, so that swelling has gone. In Delhi's wedding season, book the assessment earlier still. A small first amount and a review need time.
+At least two weeks, by Cleveland Clinic's advice, so that you have recovered. A first time also needs room for the review, so start earlier.
+
+### Can I have fillers while pregnant?
+The FDA says the safety of fillers "is unknown when used during pregnancy, while breast feeding, and in patients under 22 years of age". Say so at the consultation.
 
 ### Lip fillers kya hota hai?
-Lip fillers ek injection treatment hai jisme hyaluronic acid gel honthon mein thodi matra mein daala jaata hai, taaki shape aur volume behtar dikhe. Iska asar hamesha nahi rehta, aur zaroorat ho to doctor ise dissolve kar sakte hain. Ise clinic mein doctor se hi karwayein.
+Lip fillers ek injection treatment hai jisme hyaluronic acid gel honthon mein thodi matra mein daala jaata hai, taaki volume badhe. Iska asar hamesha nahin rehta, aur zaroorat ho to doctor ise dissolve kar sakte hain. Ise doctor se hi karwayein.
+:::
 
-> **Have the conversation before the syringe.** The consultation has no fee, and if fillers do not suit you we will say so. [Message us on WhatsApp](https://wa.me/918076467352?text=Hello%20Leevora%2C%20I%20read%20your%20guide%20on%20dermal%20fillers.%20I%27d%20like%20to%20book%20a%20consultation.) or [call +91 80764 67352](tel:+918076467352).
-
-*This is general information, not medical advice. Suitability is assessed in consultation. Results vary from person to person.*
-
-## Sources
-
-1. "Dermal Fillers (Soft Tissue Fillers)", U.S. Food and Drug Administration. https://www.fda.gov/medical-devices/aesthetic-cosmetic-devices/dermal-fillers-soft-tissue-fillers. Accessed 13 December 2026.
-2. "Lip Fillers", Cleveland Clinic. https://my.clevelandclinic.org/health/treatments/22133-lip-fillers. Accessed 13 December 2026.
-3. "Is Tear Trough Filler Safe?", Cleveland Clinic Health Essentials. https://health.clevelandclinic.org/is-tear-trough-filler-safe. Accessed 13 December 2026.
-4. Wilde CL, Gupta A, Lee S, Ezra DG. "Tear Trough Filler Using the Three-point Tangent Technique: Lessons from 1452 Tear Trough Applications", Plastic and Reconstructive Surgery Global Open, 2023;11(6):e5060. https://pmc.ncbi.nlm.nih.gov/articles/PMC10256367/. Accessed 13 December 2026.
+:::sources
+- U.S. Food and Drug Administration. [Dermal Fillers (Soft Tissue Fillers)](https://www.fda.gov/medical-devices/aesthetic-cosmetic-devices/dermal-fillers-soft-tissue-fillers). Content current as of 6 July 2023. Accessed 13 December 2026.
+- U.S. Food and Drug Administration. [FDA-Approved Dermal Fillers](https://www.fda.gov/medical-devices/aesthetic-cosmetic-devices/fda-approved-dermal-fillers). Content current as of 9 November 2020. Accessed 13 December 2026.
+- U.S. Food and Drug Administration. [Premarket approval P110033/S053: approval order and summary of safety and effectiveness data](https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P110033S053). Approved 28 May 2021. The trial was run by the filler's maker. Accessed 13 December 2026.
+- Cleveland Clinic. [Lip Fillers](https://my.clevelandclinic.org/health/treatments/22133-lip-fillers). Last updated 1 December 2021. Accessed 13 December 2026.
+- Murray G, Convery C, Walker L, Davies E. [Guideline for the Management of Hyaluronic Acid Filler-induced Vascular Occlusion](https://pmc.ncbi.nlm.nih.gov/articles/PMC8211329/). Journal of Clinical and Aesthetic Dermatology, 2021. An expert guideline, not a trial. Accessed 13 December 2026.
+:::

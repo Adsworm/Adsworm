@@ -1,137 +1,136 @@
 ---
-title: "Laser Hair Removal for Face: Upper Lip, Chin and PCOS"
-description: "Laser hair removal for face hair works on dark upper lip and chin hair, less on fine hair. With PCOS, expect a longer course. Read what clinics leave out."
+title: "Laser hair removal for face: upper lip, chin, PCOS"
+description: "Laser hair removal for face hair: what it does on the upper lip and chin, what changes with PCOS, the risks to ask about, and when to see a doctor first."
 slug: "laser-hair-removal-face-upper-lip-chin-pcos"
-category: "Laser"
-primaryKeyword: "laser hair removal for face"
-secondaryKeywords: ["does laser hair removal work on upper lip", "does laser hair removal work on your chin", "laser hair removal for pcos facial hair", "can you do laser hair removal with pcos", "full face laser hair removal how many sessions", "chin laser hair removal how many sessions", "face laser hair removal side effects long term", "is laser hair removal on upper lip permanent", "face laser hair removal cost in delhi", "upper lip laser hair removal cost in delhi", "facial laser hair removal in delhi", "face laser hair removal in hindi"]
-readTime: "5 min read"
+tag: "Laser"
+h1: "Laser for facial hair: the upper lip, the chin and PCOS"
+crumb: "Laser for facial hair"
+readTime: "6 min read"
 date: "2026-12-13"
-author: "Leevora Aesthetics editorial team"
+dateLong: "13 December 2026"
+inShort: "Laser hair removal for face hair is really reduction. It acts on dark, thick hair on the upper lip, chin and sideburns, and far less on fine or pale hair. With PCOS, the international guideline says more sessions may be needed. Laser does not change hormones, so a doctor's care still matters."
+coverFrom: "laser-hair-reduction-myths-and-facts"
+waText: "Hello Leevora Aesthetics, I was reading your journal and have a question."
+ref: "LHF"
+primaryKeyword: "laser hair removal for face"
+secondaryKeywords: ["does laser hair removal work on upper lip", "does laser hair removal work on your chin", "laser hair removal for pcos facial hair", "can you do laser hair removal with pcos", "full face laser hair removal how many sessions", "chin laser hair removal how many sessions", "face laser hair removal side effects", "is laser hair removal on upper lip permanent", "pcos mein laser hair removal"]
+related: ["/laser/", "/skin/consultation/", "/first-visit/"]
+keepReading:
+  - {slug: "laser-hair-removal-cost-delhi", tag: "Laser", title: "Laser hair removal cost in Delhi: what decides it"}
+  - {slug: "does-laser-hair-reduction-hurt", tag: "Laser", title: "Does laser hair reduction hurt? What a session feels like"}
+  - {slug: "laser-hair-reduction-myths-and-facts", tag: "Laser", title: "Laser hair reduction: myths and facts"}
 ---
 
-# Laser hair removal for face: upper lip, chin and the PCOS question
+:::pick Which hair brought you here?
+The upper lip :: Dark upper-lip hair gives the laser something to act on. Soft, pale down responds far less.
+The chin and jaw :: Thick, dark chin hair is the kind laser acts on. It is also the kind the NHS says a doctor should check, particularly if your periods are irregular.
+I have PCOS :: You can have laser. The international PCOS guideline says to consider it for facial hair, and that more sessions may be needed.
+:::
 
-> **Short answer:** Laser hair removal for face hair works on dark, coarse hair on the upper lip, chin and sideburns, over a course of sessions. It reduces hair and does not erase it. Fine, pale hair responds poorly. With PCOS the hormones keep prompting new growth, so courses run longer and maintenance sessions are common.
+## Does laser work on facial hair?
 
-> **Not sure which kind of hair you have?** The consultation has no fee, and we say so if laser does not suit you. [Message us on WhatsApp](https://wa.me/918076467352?text=Hello%20Leevora%2C%20I%20read%20your%20guide%20on%20laser%20hair%20removal%20for%20the%20face.%20I%27d%20like%20to%20book%20a%20consultation.) or [call +91 80764 67352](tel:+918076467352).
+On dark, thick hair, yes: a course of sessions reduces how much grows back. On fine, pale or grey hair it does much less. Most faces carry both kinds, so the answer starts with a close look.
 
-## At a glance
+:::glance
+Works on :: Dark, thick facial hair
+Works less on :: Fine, pale or grey hair
+With PCOS :: More sessions may be needed
+Hormones :: Need a doctor, not a laser
+:::
 
-| | |
-|---|---|
-| Works on | Dark, coarse hair on the upper lip, chin and sideburns |
-| Works poorly on | Fine, pale or grey hair |
-| With PCOS | Reduces the hair, not the cause. Longer course, maintenance common |
-| At Leevora | A qualified doctor assesses and oversees; a trained therapist carries out the session |
+The 2023 international PCOS guideline calls laser "relatively ineffective in women with blond, grey or white hair".
 
-## Does laser hair removal for face work on the upper lip and chin?
+People search for laser hair removal. We say [laser hair reduction](/laser/), because less hair is what a course aims for.
 
-Yes, if the hair is dark and coarse. You know the routine: threading every two weeks, and the one chin hair you find in the car mirror at a red light. Laser light is absorbed by pigment in the hair, so pigment is what it needs. The 2023 international PCOS guideline says laser is "relatively ineffective in women with blond, grey or white hair".
+## Should I see a doctor first?
 
-A one-minute check, in daylight:
+If the hair is thick and dark, yes, particularly if your periods are irregular. The NHS gives that advice because the growth "might be caused by a medical condition that can be treated".
 
-1. Look at the hair you normally thread or pluck.
-2. Dark, and visible at arm's length? Laser suits it.
-3. Soft, pale, visible only up close? Expect little.
-4. Did it appear quickly, or with irregular periods or acne? See a doctor first.
+The NHS says this kind of hair is usually linked to androgens, often called male hormones. A doctor can arrange the blood test that measures them. None of this rules laser out.
 
-Most faces have both kinds, which is why we say [laser hair reduction](/laser/). "Removal" is the word people search for.
+:::note blush !When it cannot wait
+The NHS says to ask for an urgent appointment if new thick, dark hair suddenly starts growing on your face and body, your voice is getting lower, or your muscles are getting bigger. See a doctor before you book any laser.
+:::
 
-## Does laser hair removal work for PCOS facial hair?
+## Can I have laser with PCOS?
 
-It reduces the hair, and it does nothing to the PCOS. With PCOS, androgens (male-type hormones) keep turning fine facial hairs into dark ones. Laser disables the follicles it reaches, and the hormones go on recruiting new ones.
+Yes. The 2023 guideline says laser "should be considered for reducing facial hirsutism", the medical word for this hair. It rates the evidence behind that as very low in certainty, so read it as a reasonable option, not a proven one.
 
-So you can have laser with PCOS. The guideline says it "should be considered" for facial hair, on evidence it grades as low quality. It adds that "a greater number of laser treatment sessions may be required in women with PCOS", and that doctor-prescribed hormonal medication alongside laser may work better than laser alone. It found "no evidence to support the efficacy of home-based IPL kits".
+:::note butter PCOS or PMOS?
+The NHS now calls the condition polyendocrine metabolic ovarian syndrome, or PMOS, and says it "used to be called polycystic ovary syndrome (PCOS)". The guideline we quote uses the older name, and so do most searches, so we say PCOS here.
+:::
 
-Laser manages the hair. A gynaecologist or endocrinologist manages the cause, and that appointment matters more than ours. (The NHS now calls the condition PMOS. Most people still type PCOS.)
+Laser acts on the hair. It does not change hormone levels, so it does nothing for the rest of PCOS.
 
-## Is laser hair removal on the face safe for Indian skin?
+:::compare
+| | Laser | Your doctor |
+|---|---|---|
+| Looks at | The hair and the skin | Why the hair is growing |
+| Can offer | Less hair growing back, over a course | Tests, and the medicines the NHS lists for hair growth |
+:::
 
-It can be, when the device type and settings are chosen for your skin tone. The laser targets pigment, and brown skin carries pigment too. With settings meant for paler skin, the surface absorbs energy intended for the hair, and that is how burns and dark patches happen.
+The two can run together. As a practice point, the guideline says adding a combined contraceptive pill to laser "may provide greater hair reduction and maintenance compared to laser alone". Whether that suits you is for the doctor who prescribes it.
 
-The American Academy of Dermatology (AAD) says laser "must be performed very carefully" in people who tan or have darker skin. In practice that means a longer wavelength (the Nd:YAG type is usually described as safest for darker skin), skin cooling, a test patch, and no session on a fresh tan. At Leevora a qualified doctor assesses you and oversees the course, and a trained therapist carries out the session.
+## How many sessions, and will it last?
 
-## What are the side effects, and can facial laser cause cancer?
+Nobody can give you an honest number before looking, and some hair can return afterwards. The NHS says of laser and electrolysis that "they're not usually permanent".
 
-Most side effects are brief, a few can last, and no link to cancer has been shown. The AAD lists discomfort, swelling and redness for one to three days as the common ones. It lists burns, scars, cold sore outbreaks and permanent changes in skin colour as the rarer ones. The upper lip is thin skin, so a wrong setting shows there first, as a burn or a dark patch.
+The American Academy of Dermatology (AAD) says "most patients need 2 to 6 laser treatments", stay hair free "for months or even years", and "may need maintenance laser treatments". Those lines cover every body area, not hormonal facial hair in particular.
 
-On cancer: Cancer Council Australia says that for most people laser hair removal is safe, and that it does not use the ionising radiation of X-rays. It also admits that long-term effects, including any cancer risk, "have not been studied", and advises caution if you or your family have had skin cancer or atypical moles.
+For PCOS, the guideline says "a greater number of laser treatment sessions may be required" than for women whose excess hair has no known cause. No source we read says how often a hormonal chin or upper lip needs a top-up, so we will not guess.
 
-> **Worried about your skin tone or an old burn?** Ask before you commit to anything. The consultation has no fee. [Message us on WhatsApp](https://wa.me/918076467352?text=Hello%20Leevora%2C%20I%20read%20your%20guide%20on%20laser%20hair%20removal%20for%20the%20face.%20I%20have%20a%20question%20about%20my%20skin%20tone.) or [call +91 80764 67352](tel:+918076467352).
+We explain the likely number and the price at the consultation, after looking at the hair and the skin. Read [what happens at your first visit](/first-visit/) and [what decides laser hair removal cost in Delhi](/journal/laser-hair-removal-cost-delhi/).
 
-## Can laser make facial hair grow more?
+## Can laser make facial hair worse?
 
-Occasionally, yes. It is called paradoxical hypertrichosis: more or thicker hair in or beside a treated area. A 2021 meta-analysis in the American Journal of Clinical Dermatology pooled 9,733 patients and put it at about 3%, with wide variation between studies. It was linked to the face and neck, and seen in 0.08% of cases elsewhere. Nobody has settled why. In three of the four studies that tracked it, it improved with continued treatment.
+Occasionally, and the face is where it is reported. The name is paradoxical hypertrichosis: more hair after laser, where less was the aim.
 
-It is seldom in the brochure, so ask before you pay for a face package.
+A 2021 review in the *American Journal of Clinical Dermatology* pooled 22 studies, most of them looking back at old records, with 9,733 patients in all. It put the rate at about 3 per cent, and the studies disagreed widely. The link was with the face and neck: elsewhere it occurred in 0.08 per cent of cases.
 
-## How many sessions does the full face or chin need?
+The review calls the effect poorly understood, and had too little data to say whether skin type matters. In three of the four studies that followed it, the extra hair gradually improved with continued treatment.
 
-More than one, and nobody can honestly give the exact number in advance. The AAD says most people need 2 to 6 treatments, a general figure and not one for the face. Hair grows in cycles, so sessions are spaced weeks apart. Chin and jawline hair is strongly hormone-driven, so courses there tend to run longer, and longer again with PCOS.
+## What are the risks on the face?
 
-Read these as reports, not our promise. Your number is discussed at your [consultation](/skin/consultation/). There is more in [laser hair reduction myths and facts](/journal/laser-hair-reduction-myths-and-facts/).
+Mostly short-lived ones, and a few that can last. The AAD says the most common side effects are minor and last one to three days: discomfort, swelling and redness.
 
-## How long does upper lip laser hair removal last, and is it permanent?
+It also lists blistering, cold sore outbreaks, infections, scarring and lighter or darker skin. It calls these rare "when laser hair removal is performed by a dermatologist or under the dermatologist's direct supervision". Skin colour tends to return to normal in time, the AAD adds, though some changes are permanent.
 
-It lasts months to years, and it is not permanent in the sense of never again. The AAD says most people stay hair-free "for months or even years", that regrowth tends to be finer and lighter, and that maintenance treatments may be needed. On a hormone-driven upper lip or chin, expect a top-up now and then.
+On dark skin the AAD says laser "must be performed very carefully". At Leevora a qualified doctor assesses and oversees laser hair reduction, and a trained therapist carries out the session.
 
-If a clinic promises a permanently bare upper lip, ask how it knows what your hormones will do.
+Why the upper lip feels sharper is in [does laser hair reduction hurt?](/journal/does-laser-hair-reduction-hurt/) The cancer question is in [laser hair reduction myths and facts](/journal/laser-hair-reduction-myths-and-facts/).
 
-## What decides face and upper lip laser hair removal cost in Delhi?
+:::cta Not sure which kind of facial hair you have? We look first. The consultation has no fee.
+:::
 
-Four things decide it, and the advertised per-session rate is only one of them.
+## What should I ask?
 
-| What decides the price | What to ask |
-|---|---|
-| Area | Upper lip, chin, or full face? Does "full face" include sideburns and neck? |
-| Number of sessions | Per session or package? What does a maintenance session cost? |
-| Who carries it out | Does a doctor assess you first? Who runs the session? |
-| What is included | Consultation, test patch, aftercare, a review if something goes wrong |
+Ask about your own face first. Then these.
 
-To compare Delhi quotes fairly, match the area, the sessions and the supervision. A low upper lip price tied to a long compulsory package is not the cheaper quote. You hear the likely course and its price at the consultation.
+:::ask
+- Is my facial hair dark and thick enough to respond?
+- I have, or may have, PCOS. How does that change the plan?
+- Who assesses me, and what is their qualification?
+- How are the settings chosen for my skin tone?
+- What do you do about a burn, a dark patch or extra hair growth?
+:::
 
-<!-- OWNER: optional. Add your real starting price here, e.g. "At Leevora, this starts from Rs ____ per session." -->
+If laser is not suitable for you, we say so and explain why. We are near Subhash Nagar Metro Station (Blue Line, Gate no. 3), open every day from 10:30 am to 8:00 pm. For the comparison with waxing, read [laser hair reduction or waxing](/journal/laser-hair-reduction-or-waxing/).
 
-## Questions to bring
+:::faq
+### Do home IPL kits work on PCOS facial hair?
+The 2023 PCOS guideline says there is "no evidence to support the efficacy of home-based IPL kits". IPL in general "could be considered", it says, with benefits that "may be less pronounced compared to laser treatment".
 
-- [ ] Which wavelength will you use on my skin tone, and why?
-- [ ] Does a doctor assess me first, and who carries out the session?
-- [ ] Is my facial hair dark enough to respond?
-- [ ] I have, or may have, PCOS. How does that change the course?
-- [ ] What do you do about a burn, a dark patch or extra hair growth?
+### Does chin hair always mean PCOS?
+No. The NHS names PCOS as the most common cause of thick, dark hair, and adds that sometimes there is no obvious cause. Lighter, finer facial hair is "probably not hirsutism", it says, and most women get more of it with age.
 
-[Send us these on WhatsApp](https://wa.me/918076467352?text=Hello%20Leevora%2C%20I%20read%20your%20guide%20on%20laser%20hair%20removal%20for%20the%20face%20and%20have%20some%20questions%20before%20I%20book.)
+### PCOS mein laser hair removal karwa sakte hain?
+Haan, karwa sakte hain. 2023 ki international PCOS guideline chehre ke baalon ke liye laser par vichar karne ko kehti hai, aur yeh bhi ki zyada sessions lag sakte hain. Laser baal kam karta hai, hormones par asar nahin karta. Isliye apne doctor se zaroor milein.
+:::
 
-## FAQ
-
-### Can I shave my upper lip after laser hair removal?
-
-Yes, once any redness has settled. Shaving leaves the root in place for the laser to target at the next session. Threading, waxing and plucking pull the root out, so stop those during a course.
-
-### Does laser on the face hurt?
-
-Most people describe a quick snap, like a rubber band. Pain is personal, so we give no pain score. There is more in our piece on whether [laser hair reduction hurts](/journal/does-laser-hair-reduction-hurt/).
-
-### Is laser better than threading or waxing for facial hair?
-
-They do different jobs. Threading and waxing clear the hair for a few weeks at a time. Laser reduces how much grows back, and suits dark hair only. We compare them in [laser hair reduction or waxing](/journal/laser-hair-reduction-or-waxing/).
-
-### Where can I get facial laser hair removal in Delhi?
-
-Leevora Aesthetics is in West Delhi, near Subhash Nagar Metro Station (Blue Line, Gate no. 3), two stops from Rajouri Garden. We are open every day, 10:30 am to 8:00 pm. You can [book a consultation](/book/).
-
-### Face laser hair removal kya hota hai?
-
-Isme laser ki roshni baal ki jad ko garam karke kamzor karti hai, jisse upper lip aur chin ke kaale, mote baal dheere dheere kam hote hain. PCOS ho to zyada sessions lag sakte hain. Laser baal kam karta hai, PCOS ka ilaaj nahi karta, isliye doctor se zaroor milein.
-
-> **Still deciding?** If laser is wrong for your hair, we will say so. The consultation has no fee. [Message us on WhatsApp](https://wa.me/918076467352?text=Hello%20Leevora%2C%20I%20read%20your%20guide%20on%20laser%20hair%20removal%20for%20the%20face.%20I%27d%20like%20to%20book%20a%20consultation.) or [call +91 80764 67352](tel:+918076467352).
-
-*This is general information, not medical advice. Suitability is assessed in consultation. Results vary from person to person.*
-
-## Sources
-
-1. Teede HJ, Tay CT, Laven J, et al. "Recommendations from the 2023 International Evidence-based Guideline for the Assessment and Management of Polycystic Ovary Syndrome." *Human Reproduction*, 2023;38(9):1655-1679. https://pmc.ncbi.nlm.nih.gov/articles/PMC10477934/ Accessed 13 December 2026.
-2. Snast I, Kaftory R, Lapidoth M, Levi A. "Paradoxical Hypertrichosis Associated with Laser and Light Therapy for Hair Removal: A Systematic Review and Meta-analysis." *American Journal of Clinical Dermatology*, 2021 (Springer, doi:10.1007/s40257-021-00611-w). https://www.springermedizin.de/de/paradoxical-hypertrichosis-associated-with-laser-and-light-thera/19213032 Accessed 13 December 2026.
-3. "Laser hair removal: FAQs." American Academy of Dermatology. https://www.aad.org/public/cosmetic/hair-removal/laser-hair-removal-faqs Accessed 13 December 2026.
-4. "Laser hair removal is fine for those without a history of skin cancer" (iheard). Cancer Council Australia. https://cancer.org.au/iheard/can-laser-hair-removal-cause-cancer Accessed 13 December 2026.
+:::sources
+- Teede HJ, Tay CT, Laven J, et al. [Recommendations from the 2023 International Evidence-based Guideline for the Assessment and Management of Polycystic Ovary Syndrome](https://pmc.ncbi.nlm.nih.gov/articles/PMC10477934/). Human Reproduction, 2023. Accessed 13 December 2026.
+- NHS. [Excessive hair growth (hirsutism)](https://www.nhs.uk/conditions/hirsutism/). Last reviewed August 2025. Accessed 13 December 2026.
+- NHS. [Polyendocrine metabolic ovarian syndrome (PMOS)](https://www.nhs.uk/conditions/polyendocrine-metabolic-ovarian-syndrome-pmos/). Last reviewed June 2026. Accessed 13 December 2026.
+- Snast I, Kaftory R, Lapidoth M, Levi A. [Paradoxical Hypertrichosis Associated with Laser and Light Therapy for Hair Removal: A Systematic Review and Meta-analysis](https://pubmed.ncbi.nlm.nih.gov/34057666/). American Journal of Clinical Dermatology, 2021. Abstract only. Accessed 13 December 2026.
+- American Academy of Dermatology. [Laser hair removal: FAQs](https://www.aad.org/public/cosmetic/hair-removal/laser-hair-removal-faqs). Undated page. Accessed 13 December 2026.
+:::

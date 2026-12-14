@@ -1,143 +1,146 @@
 ---
-title: "Anti-Wrinkle Injections in Delhi: A First-Timer's Guide"
-description: "Anti-wrinkle injections in Delhi for first-timers: how they work, how long they last, the side effects, and how to compare per-unit and per-area quotes."
+title: "Anti-wrinkle injections in Delhi: a first-timer's guide"
+description: "Anti-wrinkle injections in Delhi for a first-timer: what they do, how long sources say they last, what can go wrong, who should inject and what to ask."
 slug: "anti-wrinkle-injections-delhi"
-category: "Skin"
-primaryKeyword: "anti-wrinkle injections in Delhi"
-secondaryKeywords: ["how do anti wrinkle injections work", "how long does anti wrinkle injections take to work", "anti wrinkle injections side effects long term", "anti wrinkle treatment cost in delhi", "anti wrinkle injections after care", "botulinum toxin injections for forehead lines"]
-readTime: "6 min read"
+tag: "Skin"
+h1: "Anti-wrinkle injections in Delhi: what to know before your first"
+crumb: "Anti-wrinkle injections"
+readTime: "5 min read"
 date: "2026-12-13"
-author: "Leevora Aesthetics editorial team"
+dateLong: "13 December 2026"
+inShort: "Anti-wrinkle injections in Delhi use botulinum toxin, a medicine that relaxes the small muscles which fold skin into lines. Published sources put the first effect within a week and the duration at about three to four months. Then it wears off. The risk to ask about is a brow or eyelid that droops for some weeks."
+coverFrom: "first-consultation-questions"
+waText: "Hello Leevora Aesthetics, I was reading your journal and have a question."
+ref: "AWI"
+primaryKeyword: "anti-wrinkle injections in Delhi"
+secondaryKeywords: ["Botox in Delhi", "botox treatment for face", "how long do anti-wrinkle injections last", "anti-wrinkle injections side effects", "who should give anti-wrinkle injections", "anti-wrinkle injections before wedding"]
+related: ["/skin/consultation/", "/first-visit/"]
+keepReading:
+  - {slug: "dermal-fillers-delhi-lips-under-eyes", tag: "Skin", title: "Dermal fillers in Delhi: lips, under-eyes and safety"}
+  - {slug: "first-consultation-questions", tag: "First visit", title: "Questions to ask at a skin consultation"}
+  - {slug: "pre-bridal-timeline-winter-wedding", tag: "Bridal", title: "When to start pre-bridal care"}
 ---
 
-# Anti-wrinkle injections in Delhi: a first-timer's guide to not looking frozen
+:::pick What brings you here?
+First lines showing :: This treatment is for lines made by movement, such as frown lines. Lines that look the same when your face is still are a different question for the doctor.
+A wedding coming :: Do not try it for the first time close to the date. The full result takes about two weeks, and a droop, if one happens, can take far longer to pass.
+Afraid of a frozen face :: The American Academy of Dermatology says dermatologists inject "just enough to weaken and relax the targeted muscles without affecting other muscles". Tell the doctor which expressions you want to keep.
+:::
 
-> **Short answer:** Anti-wrinkle injections in Delhi use botulinum toxin, a prescription medicine that relaxes the small muscles which fold skin into lines. The American Academy of Dermatology says most people see results within 3 to 7 days, lasting about 3 to 4 months. The effect wears off. A frozen look comes from too much medicine, not from the medicine itself.
+## What do the injections do?
 
-> **Nervous? Ask first.** The consultation has no fee. [Message us on WhatsApp](https://wa.me/918076467352?text=Hello%20Leevora%2C%20I%20read%20your%20guide%20on%20anti-wrinkle%20injections.%20I%27d%20like%20to%20book%20a%20consultation.) or [call +91 80764 67352](tel:+918076467352).
+They relax chosen facial muscles for a few months, so the skin above them folds less.
 
-## At a glance
+A muscle contracts when its nerve releases a chemical signal. DermNet explains that botulinum toxin holds back that release, and says it is effective for lines caused by muscle movement: frown lines, forehead lines and crow's feet.
 
-| | |
-|---|---|
-| What it is | Botulinum toxin, a prescription medicine, injected into chosen facial muscles |
-| When it shows | 3 to 7 days for most people (American Academy of Dermatology) |
-| How long it lasts | About 3 to 4 months (same source) |
-| Who does it at Leevora | A doctor only, after a face assessment |
+:::glance
+First effect :: Within the first week
+Lasts :: About 3 to 4 months
+Ask about :: Brow or eyelid droop
+At Leevora :: By a doctor only
+:::
 
-## What are anti-wrinkle injections, and how do they work?
+## When does it show, and how long?
 
-They are small injections of botulinum toxin into the muscles that crease your skin when you frown, squint or raise your brows. A muscle contracts when its nerve releases a chemical signal. DermNet explains that botulinum toxin holds back that release, so the injected muscle contracts less and the skin above it folds less.
+Within days, and for a few months. Three sources give slightly different figures, and none is a promise from us.
 
-So it suits lines made by movement: frown lines, forehead lines, crow's feet. A crease that stays when your face is at rest is a different problem, and the injection does less for it.
-
-Is it the same as Botox? In everyday speech, yes. That word is one brand name of botulinum toxin, used the way Xerox is for photocopies. The clinic term is anti-wrinkle injections, one of the [skin treatments at Leevora](/skin/).
-
-## Will anti-wrinkle injections make my face look frozen?
-
-Not if the amount and placement fit your face. Frozen is what you see when a muscle gets more than it needed, or when muscles that should have been left alone are treated too. The American Academy of Dermatology describes the aim as injecting "just enough to weaken and relax the targeted muscles without affecting other muscles".
-
-That is why a careful doctor starts low and reviews. More can be added once the first amount has settled. Too much cannot be taken out. You wait for it to wear off.
-
-A one-minute self-check: in a mirror, raise your brows, frown, then smile hard. Lines that appear only with movement are the ones this treatment addresses. Tell the doctor which expressions you want to keep.
-
-## How long do anti-wrinkle injections take to work, and how long do they last?
-
-A few days to start, about two weeks to judge, a few months to fade. These are reports, not our promise:
-
-- **American Academy of Dermatology:** most people see results within 3 to 7 days, lasting about 3 to 4 months, sometimes longer.
-- **Cleveland Clinic:** the effect shows around the third or fourth day, the full result within 10 to 14 days, and it wears off within three to six months.
-
-So the treatment is temporary, on the forehead or anywhere else. DermNet gives the reason: the nerve sprouts new endings and reconnects with the muscle.
-
-## Are anti-wrinkle injections safe, and who should not have them?
-
-They have a long record in medical hands, and they still have side effects. The American Academy of Dermatology says most mild ones come from the needle, not the medicine: swelling, redness, soreness, and bruising that lasts about a week.
-
-The one worth knowing is weakness in a neighbouring muscle, which can leave a brow or eyelid drooping for a while. The Academy calls it rare. DermNet puts unintended weakness of nearby muscles at fewer than 10% of treatments and says it can persist for up to 12 weeks. Very rarely, trouble breathing, swallowing or speaking follows. That needs a doctor at once.
-
-Long term, Cleveland Clinic reports no known risk in repeat treatments. DermNet adds that in rare cases the body makes antibodies that blunt the effect, so injections should be at least eight to twelve weeks apart.
-
-Both say to avoid it if you are pregnant or breastfeeding. DermNet also rules out conditions that cause muscle weakness, such as myasthenia gravis and motor neurone disease, and infection at the site. Some antibiotics strengthen the effect, so list every medicine you take.
-
-> **Not sure it suits you?** If it does not, we will say so. The consultation has no fee. [Message us on WhatsApp](https://wa.me/918076467352?text=Hello%20Leevora%2C%20I%20read%20your%20guide%20on%20anti-wrinkle%20injections.%20Can%20I%20check%20if%20they%20suit%20me%3F) or [call +91 80764 67352](tel:+918076467352).
-
-## How much is needed for forehead lines?
-
-There is no standard amount and no honest minimum to quote, because the dose is set for one face at a time. The medicine is measured in units. What your forehead needs depends on how strong the muscle is, where your brows sit and how much movement you want to keep. The same muscle lifts the brows, so too much can make them feel heavy.
-
-DermNet adds that a unit of one brand does not equal a unit of another. A number borrowed from a friend or a reel tells you little. We give no dose here.
-
-## What decides the cost of anti-wrinkle injections in Delhi?
-
-Two things: how much medicine your face needs, and how the clinic charges. Whether you typed anti-wrinkle treatment cost or "Botox cost in Delhi" (the brand name standing in for the medicine), quotes come in two forms.
-
-| | Per unit | Per area |
+:::compare
+| | First effect | How long it lasts |
 |---|---|---|
-| You pay for | Each unit injected | A fixed price per zone, such as the forehead |
-| Ask | Which brand, and how many units for you | What counts as one area |
-| The catch | A low rate means little without the unit count | A light dose costs the same as a heavy one |
+| DermNet | Within two to four days | Around three months |
+| Cleveland Clinic | Around the third or fourth day | About three to four months, on average |
+| US label, one brand | One to two days, building over the first week | Approximately 3-4 months, for frown lines |
+:::
 
-To compare fairly, ask each clinic for the total for your face: brand, estimated units, areas, who injects, and whether a review and top-up are included. At Leevora the price is discussed at your [skin consultation](/skin/consultation/).
+The full effect takes longer: Cleveland Clinic says 10 to 14 days. The American Academy of Dermatology puts the duration at about 3 to 4 months, sometimes longer. The label is the maker's own document. The effect fades, DermNet says, because the affected nerves sprout new endings.
 
-<!-- OWNER: optional. Add your real starting price here, e.g. "At Leevora, this starts from Rs ____ per session." -->
+## What can go wrong?
 
-## What happens at a first appointment, and what is the aftercare?
+Mostly small things from the needle. The one to ask about is a brow or eyelid that droops for a while.
 
-The consultation comes first, and the injecting is the short part.
+The American Academy of Dermatology says the injections, rather than the medicine, cause most mild side effects. It lists swelling, redness, soreness and bruising, and says a bruise lasts about a week.
 
-1. **Camera skin analysis.** Skin visits at Leevora start with a camera scan of the face.
-2. **History.** Medicines, pregnancy or breastfeeding, any muscle or nerve condition.
-3. **Face assessment.** The doctor watches you frown, squint and raise your brows.
-4. **A straight answer.** Whether it suits you, the likely plan and the price.
-5. **The injections, if you go ahead.** Small amounts, placed by the doctor with a fine needle.
+On the droop, the sources differ. The Academy lists a temporarily droopy brow or eyelid as "rare". DermNet says unintended weakness of nearby muscles occurs in "fewer than 10% of treatments" and can persist for up to 12 weeks. The US label for one brand reports eyelid droop in 13 of 405 people (3%) in the frown-line trials on the maker's label, and in none of 130 given a placebo.
 
-Aftercare advice differs by source. The American Academy of Dermatology says not to rub the area and to wait two hours before strenuous activity. Cleveland Clinic is stricter: no pressure for 12 hours, upright for three to four hours, no exertion for 24. Follow your own doctor's instructions.
+:::note blush !Get help at once
+Trouble swallowing, speaking or breathing after an injection needs urgent medical care. The Academy calls this very rare. The US label says such symptoms have been reported hours to weeks after injection.
+:::
 
-Leevora is in West Delhi, near Subhash Nagar Metro Station (Blue Line, Gate no. 3), two stops from Rajouri Garden. See [what a first visit looks like](/first-visit/) or [book a consultation](/book/).
+## Who should not have them?
 
-## What is myth and what is fact about anti-wrinkle injections?
+Anyone pregnant or breastfeeding, and people with certain muscle or nerve conditions. DermNet and Cleveland Clinic both say so.
 
-Three common beliefs do not survive the sources.
+:::fit Worth asking a doctor about | Wait, or tell the doctor first
++ Your lines appear when you frown, squint or raise your brows
++ You accept that the effect fades and has to be repeated
+- You are pregnant or breastfeeding
+- You have a condition that weakens muscles, such as myasthenia gravis
+- The skin at the site is infected
+- You have reacted to botulinum toxin before
+- You take blood thinners or certain antibiotics
+:::
 
-- **Myth: once you start, you cannot stop.** Fact: Cleveland Clinic says the effect wears off, movement returns and the lines come back.
-- **Myth: more units give a better result.** Fact: enough is the target. More is where frozen comes from.
-- **Myth: anywhere will do.** Fact: the American Academy of Dermatology warns against a party, someone's home or any non-medical setting.
+The second list is DermNet's. List every medicine you take, and do not stop one on your own.
 
-## Questions to bring
+## What do people get wrong?
 
-- [ ] Will a doctor assess my face and inject personally?
-- [ ] Which brand do you use, and is the price per unit or per area?
-- [ ] How many units do you estimate for me, and what is the total?
-- [ ] Is a review included, and what does a top-up cost?
-- [ ] If a brow or eyelid droops, whom do I call?
+Mostly three things: that you cannot stop, that a friend's dose applies to you, and that any setting will do.
 
-[Send us these on WhatsApp](https://wa.me/918076467352?text=Hello%20Leevora%2C%20I%20read%20your%20guide%20on%20anti-wrinkle%20injections%20and%20have%20a%20few%20questions%20before%20I%20book.)
+:::myths
+Once you start, you cannot stop :: The effect wears off. Cleveland Clinic says muscles regain movement and the lines return.
+A friend's unit count will suit me :: Units differ by product. The US label for one brand says its units "cannot be compared to nor converted into" those of any other. We give no dose here.
+Any setting will do :: The Academy says never to have these injections at a non-medical spa, a party, a salon or someone's home.
+:::
 
-## FAQ
+## Who should inject it?
+
+A registered doctor, in a medical setting, after a consultation.
+
+India's health ministry publishes minimum standards for cosmetology clinics on its Clinical Establishments Act website, and botulinum toxin injection is on their list of procedures. They say such a clinic "should only be manned by a dermatologist or plastic surgeon", with the doctor's name, qualification and registration number on display. The same site says Delhi has not adopted that Act, so read this as a national benchmark, not a Delhi rule.
+
+Leevora has a salon and treatment rooms at one address, so the question applies to us too. Our menu lists anti-wrinkle injections as "by a doctor only". Ask us for that doctor's name, qualification and registration number.
+
+:::cta First time, and unsure? Ask the doctor before you decide. The consultation has no fee.
+:::
+
+## What if a wedding is coming?
+
+Then a first try belongs well before it, not in the last weeks.
+
+Going by the figures above, a bruise can last about a week and the full result takes 10 to 14 days. If a brow or eyelid droops, DermNet's figure is up to 12 weeks. A first treatment in the last month leaves no room for that. Our [pre-bridal timeline](/journal/pre-bridal-timeline-winter-wedding/) keeps the final week for things you have already tried.
+
+## What should I ask first?
+
+Ask who injects, what is used, and what happens if something goes wrong.
+
+:::ask
+- Which doctor will inject, and what is their qualification and registration number?
+- Which product do you use, and how do you decide the amount for my face?
+- How often do you see a drooping brow or eyelid, and what do you do about it?
+- Whom do I call afterwards, and is a review visit included?
+- What does the price include, and does a top-up cost extra?
+:::
+
+At Leevora the consultation has no fee, it is with a qualified doctor, and the price is explained before anything begins. Start with a [skin consultation](/skin/consultation/), see [what a first visit involves](/first-visit/), or read our wider list of [questions to ask at a skin consultation](/journal/first-consultation-questions/). We are near Subhash Nagar Metro Station (Blue Line, Gate no. 3).
+
+:::faq
+### Is this the same as Botox?
+In everyday speech, yes. That name is one brand of botulinum toxin, and DermNet lists several others. Ask any clinic, ours included, which product it uses.
 
 ### Do anti-wrinkle injections hurt?
-Cleveland Clinic describes a slight pinching or stinging from very small needles, and DermNet says a local anaesthetic is not usually needed for facial lines. Pain is personal, so we give no pain score.
+Cleveland Clinic says most people feel "little to no discomfort", and some describe a slight pinching or stinging.
 
-### What is the difference between anti-wrinkle injections and fillers?
-They do different jobs. Anti-wrinkle injections relax a muscle so the skin folds less. Fillers add volume under the skin, a distinction Cleveland Clinic also draws. Which a line needs, if either, is judged on your face.
+### What should I avoid afterwards?
+The American Academy of Dermatology says not to rub or massage the area, and to wait two hours before strenuous activity. Cleveland Clinic is stricter: no pressure for 12 hours, upright for three to four hours, no exertion for 24. Follow your own doctor's instructions.
 
-### How often can you have anti-wrinkle injections?
-When the lines return, says the American Academy of Dermatology. DermNet advises against injections more often than every eight to twelve weeks, since frequent treatment is the main risk factor for antibodies. Your doctor sets the interval.
+### Are they the same as fillers?
+No. Cleveland Clinic says these injections relax muscles, "while dermal fillers add volume". Our guide to [dermal fillers for lips and under-eyes](/journal/dermal-fillers-delhi-lips-under-eyes/) covers those.
+:::
 
-### What should I avoid before anti-wrinkle injections?
-Cleveland Clinic advises no alcohol for 24 hours beforehand, because it makes bruising more likely, as do blood thinners and some painkillers. Do not stop a prescribed medicine on your own. Ask the doctor.
-
-### Botox kya hota hai?
-Yeh botulinum toxin naam ki dawa ka ek brand naam hai, jise log aam bol-chaal mein anti-wrinkle injection ke liye bolte hain. Doctor ise kam matra mein chehre ki muscles mein lagate hain, jisse lakeerein halki dikhti hain. Asar kuch mahinon mein utar jaata hai.
-
-> **Bring your questions.** The consultation has no fee, and a doctor assesses your face first. [Message us on WhatsApp](https://wa.me/918076467352?text=Hello%20Leevora%2C%20I%20read%20your%20guide%20on%20anti-wrinkle%20injections.%20I%27d%20like%20to%20ask%20about%20a%20consultation.) or [call +91 80764 67352](tel:+918076467352).
-
-*This is general information, not medical advice. Suitability is assessed in consultation. Results vary from person to person.*
-
-## Sources
-
-1. "Botulinum toxin therapy: FAQs", American Academy of Dermatology Association. https://www.aad.org/public/cosmetic/wrinkles/botulinum-toxin-faqs Accessed 13 December 2026.
-2. "Botulinum toxin therapy: Overview", American Academy of Dermatology Association. https://www.aad.org/public/cosmetic/wrinkles/botulinum-toxin-overview Accessed 13 December 2026.
-3. "Botulinum toxin", DermNet. https://dermnetnz.org/topics/botulinum-toxin Accessed 13 December 2026.
-4. "Botox (Botulinum Toxin): What It Is, Results & Side Effects", Cleveland Clinic. https://my.clevelandclinic.org/health/treatments/8312-botulinum-toxin-injections Accessed 13 December 2026.
+:::sources
+- American Academy of Dermatology Association. [Botulinum toxin therapy: FAQs](https://www.aad.org/public/cosmetic/wrinkles/botulinum-toxin-faqs). Undated page. Accessed 13 December 2026.
+- Ip KH-K. [Botulinum toxin](https://dermnetnz.org/topics/botulinum-toxin). DermNet, January 2020. Accessed 13 December 2026.
+- Cleveland Clinic. [Botox (Botulinum Toxin)](https://my.clevelandclinic.org/health/treatments/8312-botulinum-toxin-injections). Last updated 2022. Accessed 13 December 2026.
+- AbbVie. [BOTOX Cosmetic (onabotulinumtoxinA) injection: prescribing information](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=485d9b71-6881-42c5-a620-a4360c7192ab). DailyMed, US National Library of Medicine. The maker's label for one brand, revised October 2024. Accessed 13 December 2026.
+- Ministry of Health and Family Welfare, Government of India. [Cosmetology Clinic: minimum standards](https://www.clinicalestablishments.mohfw.gov.in/sites/default/files/2025-12/14.%20Cosmetology%20Minimum%20standards.pdf). Clinical Establishments Act website. Accessed 13 December 2026.
+:::
