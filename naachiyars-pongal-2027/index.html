@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Naachiyars Pongal scripts</title>
+<meta name="claude:search" content="A campaign document with five Tamil-language Instagram Reel scripts for a Madurai womenswear store's Pongal 2027 campaign, plus competitor ad research, a bank of opening hooks, rules for keeping skip rates low, and a walk-in focused media plan. Maroon and turmeric pages with a drawn Pongal pot boiling over. Also known as a creative brief, ad script deck or festive campaign plan.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Arima:wght@500;700&family=Hind+Madurai:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#1a0609);--ink:light-dark(#2a0a10,#f7ebe6);--mut:light-dark(#74545a,#c9afb3);--rule:light-dark(#eedfe1,#3d1a21);--mar:light-dark(#6b0d20,#3b0612);--gold:#f3b21b;--gk:light-dark(#8a5600,#f3b21b);--tint:light-dark(#fff5d9,#2a0d13)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Hind Madurai",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Arima,"Hind Madurai",serif;line-height:1.08;margin:0;font-weight:700}
+h2{font-size:clamp(28px,3.6vw,42px);margin-bottom:14px}
+h3{font-size:clamp(22px,2.4vw,28px)}
+p{margin:0 0 12px}
+a{color:inherit;text-underline-offset:3px}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+.lede{font-size:clamp(17px,1.6vw,19px);max-width:68ch}
+.mut{color:var(--mut)}
+.small{font-size:14px}
+/* hero */
+.hero{background:var(--mar);color:#fff4ea}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(20px,4vw,56px);align-items:center}
+.prov{font-family:Arima,serif;color:var(--gold);font-size:clamp(32px,4.8vw,52px);line-height:1.15;margin-bottom:6px}
+.provtl{color:#f5d9c4;font-size:15px;margin-bottom:22px}
+.hero h1{font-size:clamp(32px,4vw,46px);margin-bottom:16px}
+.hero .lede{color:#fbe9dc}
+.hero svg{width:100%;height:auto;max-height:440px;display:block}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2px;margin-top:26px;background:#ffffff26}
+.facts div{background:var(--mar);padding:12px 12px 10px}
+.facts b{display:block;font-family:Arima,serif;font-size:clamp(19px,2vw,24px);color:var(--gold);line-height:1.15}
+.facts span{font-size:14px;color:#f5d9c4}
+/* do now */
+.do{background:var(--gold);color:#2a0a10}
+.do .wrap{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,2fr);gap:24px;align-items:start}
+.do h2{margin:0}
+.do ol{margin:0;padding-left:22px;display:grid;gap:8px;font-size:17px}
+/* nav */
+nav.scroll{display:flex;gap:6px;padding:10px max(5vw,16px);background:var(--bg);border-bottom:1px solid var(--rule);white-space:nowrap}
+nav.scroll a{flex:none;text-decoration:none;padding:10px 14px;border-radius:22px;font-weight:600;font-size:15px}
+nav.scroll a:hover,nav.scroll a:focus-visible{background:var(--tint)}
+@media(min-width:900px){nav.scroll{position:sticky;top:0;z-index:5}}
+/* strategy */
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,4vw,56px)}
+.insight{background:var(--tint);padding:clamp(18px,3vw,32px);font-size:clamp(19px,2vw,24px);line-height:1.4;font-family:Arima,serif;margin:22px 0}
+ul.clean{margin:0;padding-left:20px;display:grid;gap:8px}
+.map{width:100%;border-collapse:collapse;margin-top:8px}
+.map th,.map td{text-align:left;padding:10px 10px 10px 0;border-bottom:1px solid var(--rule);vertical-align:top}
+.map th{font-size:14px;color:var(--mut);font-weight:600}
+.tag{display:inline-block;background:var(--gold);color:#2a0a10;font-size:13px;font-weight:600;padding:1px 9px;border-radius:12px}
+/* competitors */
+.bars{display:grid;gap:10px;margin:14px 0 8px}
+.bar{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr);gap:12px;align-items:center}
+.track{background:var(--tint);height:28px;position:relative}
+.fill{background:var(--mar);height:100%;display:flex;align-items:center;justify-content:flex-end;padding-right:8px;color:#fff4ea;font-weight:600;font-size:14px;min-width:28px}
+.fill.us{background:var(--gold);color:#2a0a10}
+.wall{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:18px 0}
+.wall figure{margin:0;border-top:3px solid var(--rule);padding-top:10px}
+.wall q{font-family:Arima,serif;font-size:19px;line-height:1.25;display:block;quotes:"\201C" "\201D"}
+.wall figcaption{font-size:14px;color:var(--mut);margin-top:6px}
+.wall figure.odd{border-top-color:var(--gold)}
+/* scripts */
+article.s{border-top:1px solid var(--rule);padding-top:clamp(24px,3vw,40px);margin-top:clamp(24px,3vw,40px)}
+article.s:first-of-type{border-top:0;margin-top:0;padding-top:0}
+.shead{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:baseline;justify-content:space-between}
+.shead h3 span{display:block;font-size:.72em;color:var(--gk);margin-top:4px}
+.meta{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px;color:var(--mut);margin:10px 0 14px}
+.meta b{color:var(--ink);font-weight:600}
+.why{border-left:4px solid var(--gold);padding:4px 0 4px 14px;margin:0 0 16px;max-width:75ch}
+.tw{overflow-x:auto;margin:6px 0 16px}
+table.beats{width:100%;border-collapse:collapse;font-size:15px}
+.beats th{text-align:left;font-size:13px;color:var(--mut);font-weight:600;padding:8px 10px;border-bottom:2px solid var(--rule)}
+.beats td{padding:12px 10px;border-bottom:1px solid var(--rule);vertical-align:top}
+.beats td:first-child{white-space:nowrap;font-weight:600;color:var(--gk)}
+.beats td:nth-child(2){width:30%}
+.beats td:nth-child(3){width:38%}
+.beats td:nth-child(4){width:22%}
+.ta{font-weight:600;margin:0 0 2px;font-size:16px}
+.tl{font-style:italic;color:var(--mut);margin:0 0 2px}
+.en{margin:0 0 8px}
+.en:last-child{margin-bottom:0}
+.who{font-size:12.5px;font-weight:600;text-transform:none;color:var(--mut);display:block}
+.super{font-family:Arima,serif;font-size:16px;line-height:1.3}
+.ad{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;background:var(--tint);padding:16px}
+.ad div b{display:block;font-size:13px;color:var(--mut);font-weight:600}
+button.copy{min-height:44px;padding:0 18px;border-radius:22px;border:1.5px solid currentColor;background:transparent;color:inherit;font:600 15px "Hind Madurai",sans-serif;cursor:pointer}
+button.copy:focus-visible,nav a:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+/* hooks */
+.hooks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px;background:var(--rule)}
+.hooks div{background:var(--bg);padding:14px 16px}
+.hooks .ta{font-size:17px}
+.hooks .use{font-size:13px;color:var(--gk);font-weight:600}
+/* rules */
+.rules{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 40px;counter-reset:r;margin:0;padding:0;list-style:none}
+.rules li{padding-left:44px;position:relative}
+.rules li::before{counter-increment:r;content:counter(r);position:absolute;left:0;top:-2px;width:32px;height:32px;border-radius:50%;background:var(--mar);color:#fff4ea;display:grid;place-items:center;font-weight:600;font-size:15px}
+.rules b{display:block}
+/* flight */
+.flight{display:grid;gap:10px;margin:16px 0}
+.fl{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr);gap:12px;align-items:center}
+.ftr{position:relative;height:38px;background:var(--tint)}
+.fb{position:absolute;top:0;bottom:0;background:var(--mar);color:#fff4ea;font-size:13px;font-weight:600;display:flex;align-items:center;padding:0 8px;white-space:nowrap;overflow:hidden}
+.fb.g{background:var(--gold);color:#2a0a10}
+.axis{display:flex;justify-content:space-between;font-size:13px;color:var(--mut);margin-left:calc(11em + 12px)}
+.kpi{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:18px}
+.kpi div{border-top:3px solid var(--mar);padding-top:10px}
+.kpi b{font-family:Arima,serif;font-size:24px;display:block;color:var(--gk)}
+/* risks */
+.risk{background:var(--mar);color:#fff4ea}
+.risk table{width:100%;border-collapse:collapse}
+.risk th,.risk td{text-align:left;padding:12px 12px 12px 0;border-bottom:1px solid #ffffff2e;vertical-align:top}
+.risk th{font-size:14px;color:#f5d9c4;font-weight:600}
+.risk td:first-child{font-weight:600;color:var(--gold);width:22%}
+.src{font-size:14px;columns:2;column-gap:40px}
+.src li{break-inside:avoid;margin-bottom:6px}
+pre,.scroll{overflow-x:auto}.scroll a{flex:none}code{overflow-wrap:anywhere}
+@media(max-width:860px){.hero .wrap,.do .wrap,.two{grid-template-columns:minmax(0,1fr)}.hero svg{max-height:300px;max-width:420px;margin:0 auto}.wall,.ad,.kpi{grid-template-columns:minmax(0,1fr)}.hooks,.rules{grid-template-columns:minmax(0,1fr)}.src{columns:1}}
+@media(max-width:600px){.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.bar,.fl{grid-template-columns:minmax(0,1fr)}.axis{margin-left:0}
+table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start;width:auto!important;white-space:normal!important}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mut);font-weight:600}.stack td:empty{display:none}.stack tr{border-bottom:1px solid var(--rule)}}
+@media(prefers-reduced-motion:no-preference){.steam{animation:rise 3.2s ease-in-out infinite}.steam:nth-child(2){animation-delay:1s}.steam:nth-child(3){animation-delay:2s}@keyframes rise{0%{opacity:0;transform:translateY(8px)}40%{opacity:.7}100%{opacity:0;transform:translateY(-18px)}}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<header class="hero band">
+ <div class="wrap">
+  <div>
+   <p class="prov" lang="ta">தை பிறந்தால் வழி பிறக்கும்</p>
+   <p class="provtl">“When Thai is born, a way is born.” Every Tamil home says it in Pongal week. We make the way literal: 125–126 South Masi Street.</p>
+   <h1>Naachiyars Pongal 2027: five Reel scripts built to be watched, not skipped</h1>
+   <p class="lede">Lead with <b>“The tailor said no.”</b> Madurai’s Pongal feed is full of “collection is here” and price ads; none of the ones we found tells the story of the woman whose outfit isn’t ready. A ready-to-wear store is the only shop in town whose product <i>is</i> the rescue. Every script opens on a line the viewer has heard in her own home, and ends with directions to the store.</p>
+   <div class="facts">
+    <div><b>Fri 15 Jan</b><span>Thai Pongal 2027 (Bhogi Thu 14)</span></div>
+    <div><b>24 Dec → 14 Jan</b><span>Ad flight, three phases</span></div>
+    <div><b>5 scripts</b><span>plus 10 test hooks</span></div>
+    <div><b>“Vazhi Pirakkum”</b><span>walk-in code word at billing</span></div>
+   </div>
+  </div>
+  <svg viewBox="0 0 420 420" role="img" aria-label="A clay Pongal pot boiling over on a three-stone hearth, sugarcane crossed behind it, the sun rising, kolam dots on the ground">
+   <defs>
+    <radialGradient id="sun" cx="50%" cy="45%" r="55%"><stop offset="0" stop-color="#ffd866"/><stop offset="1" stop-color="#f3a514"/></radialGradient>
+    <linearGradient id="pot" x1="0" x2="1"><stop offset="0" stop-color="#d06d3f"/><stop offset="1" stop-color="#9b401f"/></linearGradient>
+    <linearGradient id="cane" x1="0" x2="1"><stop offset="0" stop-color="#5f9c35"/><stop offset="1" stop-color="#3c7424"/></linearGradient>
+    <clipPath id="potc"><path d="M118 236C108 300 146 352 210 354C274 352 312 300 302 236C296 210 266 200 210 200C154 200 124 210 118 236Z"/></clipPath>
+   </defs>
+   <circle cx="262" cy="128" r="96" fill="url(#sun)"/>
+      <g transform="rotate(-15 118 380)">
+    <rect x="106" y="56" width="18" height="330" rx="8" fill="url(#cane)"/>
+    <path d="M106 110h18M106 165h18M106 220h18M106 275h18M106 330h18" stroke="#2c5718" stroke-width="3"/>
+    <path d="M115 60C92 26 66 20 40 26M115 62C126 24 150 10 178 10M115 64C104 38 110 18 122 6" stroke="#79b84a" stroke-width="7" fill="none" stroke-linecap="round"/>
+   </g>
+   <g transform="rotate(13 302 380)">
+    <rect x="294" y="62" width="18" height="324" rx="8" fill="url(#cane)"/>
+    <path d="M294 116h18M294 171h18M294 226h18M294 281h18M294 336h18" stroke="#2c5718" stroke-width="3"/>
+    <path d="M303 66C320 30 346 20 372 24M303 68C290 30 268 18 244 18" stroke="#79b84a" stroke-width="7" fill="none" stroke-linecap="round"/>
+   </g>
+   <ellipse cx="210" cy="392" rx="196" ry="26" fill="#4a0816"/>
+   <g fill="#fff4ea" opacity=".85">
+    <circle cx="40" cy="392" r="3"/><circle cx="70" cy="382" r="3"/><circle cx="70" cy="402" r="3"/><circle cx="100" cy="392" r="3"/><circle cx="320" cy="392" r="3"/><circle cx="350" cy="382" r="3"/><circle cx="350" cy="402" r="3"/><circle cx="380" cy="392" r="3"/>
+   </g>
+   <path d="M40 392C55 372 85 372 100 392C85 412 55 412 40 392ZM320 392C335 372 365 372 380 392C365 412 335 412 320 392Z" stroke="#fff4ea" stroke-width="2" fill="none" opacity=".7"/>
+   <path d="M186 372C178 352 196 340 194 322C208 334 214 350 208 372ZM210 374C206 356 222 344 224 328C234 344 236 358 228 374Z" fill="#ff8a1e"/>
+   <path d="M196 372C194 360 202 354 202 344C210 354 210 364 206 372Z" fill="#ffd24a"/>
+   <rect x="126" y="330" width="46" height="54" rx="16" fill="#7d6b60"/><rect x="126" y="330" width="16" height="54" rx="8" fill="#9a887c"/>
+   <rect x="248" y="330" width="46" height="54" rx="16" fill="#6a5a51"/>
+   <path d="M118 236C108 300 146 352 210 354C274 352 312 300 302 236C296 210 266 200 210 200C154 200 124 210 118 236Z" fill="url(#pot)"/>
+   <g clip-path="url(#potc)"><ellipse cx="326" cy="300" rx="96" ry="118" fill="#6f2810" opacity=".45"/></g>
+   <path d="M132 234C126 282 150 324 184 342" stroke="#ec9468" stroke-width="5" fill="none" stroke-linecap="round" opacity=".75"/>
+   <path d="M124 266Q167 250 210 266T300 266" stroke="#fff4ea" stroke-width="4" fill="none"/>
+   <path d="M128 284Q169 270 210 284T296 284" stroke="#fff4ea" stroke-width="2" fill="none" opacity=".8"/>
+   <g fill="#f3b21b"><circle cx="160" cy="300" r="5"/><circle cx="210" cy="306" r="5"/><circle cx="260" cy="300" r="5"/></g>
+   <g fill="#c4122f"><circle cx="160" cy="300" r="2"/><circle cx="210" cy="306" r="2"/><circle cx="260" cy="300" r="2"/></g>
+   <ellipse cx="210" cy="203" rx="66" ry="15" fill="#86331a"/>
+   <path d="M150 206C118 172 110 140 118 116C138 140 152 172 158 204Z" fill="#5f9c35"/>
+   <path d="M160 206C150 162 160 130 180 114C182 146 176 178 166 206Z" fill="#3c7424"/>
+   <path d="M140 212Q210 232 282 212" stroke="#f3b21b" stroke-width="5" fill="none"/>
+   <ellipse cx="210" cy="194" rx="74" ry="16" fill="#d47444"/>
+   <path d="M140 192C134 170 156 156 172 166C176 146 206 140 218 158C232 144 262 150 266 170C286 170 292 190 278 198C282 212 284 230 273 234C262 234 264 216 260 206L172 206C170 224 170 242 159 244C148 242 152 222 150 208C136 206 130 198 140 192Z" fill="#ffffff"/>
+   <path d="M150 204C170 210 250 210 270 202" stroke="#e9ddd2" stroke-width="4" fill="none"/>
+   <g stroke="#fff4ea" stroke-width="4" fill="none" stroke-linecap="round">
+    <path class="steam" d="M180 140C170 124 190 116 180 98"/>
+    <path class="steam" d="M212 132C202 116 222 108 212 90"/>
+    <path class="steam" d="M244 140C234 124 254 116 244 98"/>
+   </g>
+  </svg>
+ </div>
+</header>
+
+<section class="do band" aria-labelledby="do-h">
+ <div class="wrap">
+  <h2 id="do-h">Decide this week</h2>
+  <ol>
+   <li><b>Approve Script 1 (hero) and Script 3 (Amma)</b> for a phone-shot production by Tue 22 Dec, so both go live Thu 24 Dec.</li>
+   <li><b>Confirm four facts with the store</b> before anything is shot: ready-to-wear hero pieces and size range, whether featured pieces need any stitching, store hours on 13–14 Jan, and the Pongal gift behind the code word (see “Before we shoot”).</li>
+   <li><b>Change what the ads are bought for.</b> Naachiyars’ current ads send people to Instagram. Profile visits are not walk-ins: buy reach and views for the stories, then retarget viewers with a WhatsApp “we’ll keep your size ready” ad and count code words at billing.</li>
+  </ol>
+ </div>
+</section>
+
+<nav class="scroll" aria-label="Sections">
+ <a href="#brand">Brand and insight</a><a href="#market">What competitors run</a><a href="#s1">Script 1</a><a href="#s2">Script 2</a><a href="#s3">Script 3</a><a href="#s4">Script 4</a><a href="#s5">Script 5</a><a href="#hooks">Hook bank</a><a href="#rules">Low-skip rules</a><a href="#media">Walk-in plan</a><a href="#risks">Before we shoot</a>
+</nav>
+
+<section id="brand" class="band" aria-labelledby="brand-h">
+ <div class="wrap">
+  <h2 id="brand-h">Naachiyars owns this season by name; nobody else does</h2>
+  <div class="two">
+   <div>
+    <p class="lede">What the public record shows about the brand:</p>
+    <ul class="clean">
+     <li>A family clothing house at <b>125–126 South Masi Street</b>, in the textile belt around Meenakshi Amman Temple near Vilakkuthoon, the busiest festival-shopping stretch in Madurai.</li>
+     <li>Runs <b>two Meta pages</b>: “Naachiyars” and “Naachiyars - Ready to wear”. The Ad Library shows 23 of their ads; the newest send people to Instagram. An earlier campaign line: “Saree Everyday To Occasion”.</li>
+     <li>The website’s ranges are Madurai cottons (Sungudi), linen, semi-Maheswari, “Urban Silks” and an “Insta Famous” edit. That reads as accessible-premium for everyday to occasion, not a bridal silk house. Pongal is exactly that occasion.</li>
+     <li>Its Facebook page calls it a family clothing hub operating since 1977, with about 12,900 followers. Directory listings disagree on the year (see “Before we shoot”).</li>
+    </ul>
+   </div>
+   <div>
+    <p class="lede"><b>The name is the asset.</b> Tamil Nadu calls Andal “Naachiyar”. Her Thiruppavai is sung at every Margazhi dawn while women draw kolams, and Pongal (Thai 1) is the day Margazhi ends. No competitor’s name belongs to this month the way this one does.</p>
+    <p>That is why the campaign borrows the proverb rather than inventing a slogan: <i>Thai pirandhaal vazhi pirakkum</i>. Every viewer already knows it; we only change what “the way” points to.</p>
+   </div>
+  </div>
+  <p class="insight">In Pongal week, everything in a Madurai home gets ready on time: the house on Bhogi, the kolam at dawn, the pot on Thai 1. The one thing that slips is her outfit. The tailor stops taking orders, the big showrooms run token queues, and she is the last person on her own list.</p>
+  <h3>One problem per script, one audience per problem</h3>
+  <div class="scroll">
+  <table class="map stack">
+   <thead><tr><th>Script</th><th>The jam</th><th>Who it is for</th><th>Length and job</th></tr></thead>
+   <tbody>
+    <tr><td><a href="#s1">1. The tailor said no</a> <span class="tag">Hero</span></td><td>Tailor can’t deliver before Pongal</td><td>Working women and homemakers, 22–40</td><td>30s story; reach, phase 1</td></tr>
+    <tr><td><a href="#s3">3. Enakku edhukku?</a></td><td>Amma shops for everyone but herself</td><td>Daughters 20–35 (they bring Amma: two walk-ins)</td><td>30s emotional; reach and shares, phase 1</td></tr>
+    <tr><td><a href="#s2">2. Thalai Pongal</a></td><td>First Pongal at the in-laws’</td><td>Brides married this year, and their mothers</td><td>35s story; intent, phase 2</td></tr>
+    <tr><td><a href="#s5">5. The 15-minute Pongal</a></td><td>Office till the 13th, Bhogi on the 14th</td><td>Salaried women 24–40</td><td>25s with on-screen timer; intent, phase 2</td></tr>
+    <tr><td><a href="#s4">4. The three questions</a></td><td>Relatives’ Pongal interrogation</td><td>College girls and young women, 18–26</td><td>18s loopable; last-minute push, phase 3</td></tr>
+   </tbody>
+  </table>
+  </div>
+ </div>
+</section>
+
+<section id="market" class="band" style="background:var(--tint)" aria-labelledby="market-h">
+ <div class="wrap">
+  <h2 id="market-h">Competitors are announcing collections; nobody is telling a story</h2>
+  <div class="two">
+   <div>
+    <p>Meta Ad Library, live ads matching “Madurai saree” in India, first 50 results on 16 Dec 2026:</p>
+    <div class="bars" role="list">
+     <div class="bar" role="listitem"><span>Thanvi Boutique</span><div class="track"><div class="fill" style="width:66%">33</div></div></div>
+     <div class="bar" role="listitem"><span><b>Naachiyars</b></span><div class="track"><div class="fill us" style="width:4%">2</div></div></div>
+     <div class="bar" role="listitem"><span>Rajmahal Silks</span><div class="track"><div class="fill" style="width:4%">2</div></div></div>
+     <div class="bar" role="listitem"><span>Gayathri k</span><div class="track"><div class="fill" style="width:4%">2</div></div></div>
+     <div class="bar" role="listitem"><span>11 other pages</span><div class="track"><div class="fill" style="width:2%">1</div></div></div>
+    </div>
+    <p class="small mut">The 11 include Kalyan Silks, Santhas Silks, Sri Aarupadai Pattu Center, Aishwaryam (Sungudi), Needle and Threads Madurai, Harini Collection and Kayasha Boutique, at one ad each. The list is ordered by recency, not spend, so read it as who is active, not share of voice.</p>
+    <p><b>What it means:</b> one boutique is buying attention with sheer volume of product creatives. Out-posting it is expensive; out-storying it is cheap. A single film people finish and forward beats 33 catalogue cards.</p>
+   </div>
+   <div>
+    <p>Headlines on the Pongal ads now running (all India, “Pongal collection” search: 234 ads):</p>
+    <div class="wall" style="grid-template-columns:repeat(2,minmax(0,1fr))">
+     <figure><q>Celebrate Pongal in Timeless Elegance</q><figcaption>Varali Clothing Co., six variants, same line</figcaption></figure>
+     <figure><q>Pongal Looks Are Here</q><figcaption>MYDESIGNATION, one of eight Pongal lines</figcaption></figure>
+     <figure><q>Wear a Little Tamil Heritage</q><figcaption>MYDESIGNATION</figcaption></figure>
+     <figure><q>AT JUST ₹1099 ONLY!</q><figcaption>Harini Collection, Madurai</figcaption></figure>
+     <figure><q>Shop MCR Jallikattu Special Collection</q><figcaption>MCR Textiles</figcaption></figure>
+     <figure class="odd"><q>Dear Parents, Your Baby’s First Pongal Is a Memory You’ll Cherish Forever!</q><figcaption>Karmikh, kids’ wear: the only moment-led line we found</figcaption></figure>
+    </div>
+   </div>
+  </div>
+  <p class="lede">The big-brand Pongal work that people remember is about a relationship, never a rack: Peter England’s father and son, Kalyan Jewellers’ Tamil hospitality film, Asian Paints’ homecoming, Myntra’s “Palich Palich Pongal” written in street-level Tamil. Our five scripts follow that rule at a Madurai scale.</p>
+ </div>
+</section>
+
+<section class="band" aria-labelledby="scripts-h">
+ <div class="wrap">
+  <h2 id="scripts-h">The scripts</h2>
+  <p class="mut small">Format for all: 9:16 Reels, phone-shot, real Madurai locations, Tamil supers burned in from frame one. Each line is given in Tamil, then romanised, then in English. Names are suggestions.</p>
+
+  <article class="s" id="s1">
+   <div class="shead"><h3>Script 1: The tailor said no <span lang="ta">டெய்லர் சொன்ன “முடியாது”</span></h3><button class="copy" type="button" id="c1">Copy script</button></div>
+   <div class="meta"><span><b>Hero</b></span><span>30 seconds</span><span>Divya, 26 · her Amma · Mani Anne, the tailor · a friend · store staff</span><span>Pairs with hooks 1, 7</span></div>
+   <p class="why"><b>Why it holds:</b> every woman in Madurai has stood in a tailor’s shop and heard “Pongal-ku mudiyaadhu”. The product truth (no stitching, no wait) is the plot, not a claim, and the tailor’s cameo at the end gives a laugh that gets it shared.</p>
+   <div class="tw"><table class="beats stack">
+    <thead><tr><th>Time</th><th>What we see</th><th>What they say</th><th>On-screen text</th></tr></thead>
+    <tbody>
+     <tr><td>0–2s</td><td>Tight on a tailor at his machine, a wall of 200 tagged blouse bundles behind him. He doesn’t look up. Machine stops dead.</td><td><span class="who">Tailor</span><p class="ta" lang="ta">பொங்கலுக்கா? முடியாதும்மா. தை கடைசில வாங்க.</p><p class="tl">Pongalukkaa? Mudiyaadhumma. Thai kadaisila vaanga.</p><p class="en">For Pongal? Can’t do it. Come at the end of Thai.</p></td><td class="super" lang="ta">பொங்கலுக்கு 10 நாள் முன்னாடி</td></tr>
+     <tr><td>2–4s</td><td>Divya, cloth bag in hand. He just points at the pile.</td><td><span class="who">Divya</span><p class="ta" lang="ta">அண்ணே, இன்னும் பத்து நாள் இருக்கே!</p><p class="tl">Anne, innum pathu naal irukke!</p><p class="en">Anne, there are still ten days!</p><span class="who">Tailor</span><p class="ta" lang="ta">இதெல்லாம் பாத்தியா? இருநூறு ப்ளவுஸ்.</p><p class="tl">Idhellaam paathiyaa? Irunooru blouse.</p><p class="en">See all this? Two hundred blouses.</p></td><td></td></tr>
+     <tr><td>4–7s</td><td>She walks out onto the street, phone rings: “Amma”. She answers too brightly.</td><td><span class="who">Amma (phone)</span><p class="ta" lang="ta">ஏ புள்ள, பொங்கல் டிரெஸ் ரெடியா?</p><p class="tl">Ae pulla, Pongal dress ready-aa?</p><p class="en">Girl, is your Pongal outfit ready?</p><span class="who">Divya</span><p class="ta" lang="ta">ரெடிம்மா… ரெடி!</p><p class="tl">Ready-mma… ready!</p><p class="en">Ready, Amma… ready!</p></td><td class="super" lang="ta">ரெடி…? இல்ல.</td></tr>
+     <tr><td>7–10s</td><td>Fast cuts with a ticking clock: a second tailor shakes his head, a third waves her off, a crowded showroom billing board reads “Token 247”.</td><td><p class="en">No dialogue. Ticking clock, rising.</p></td><td class="super" lang="ta">டெய்லர் 2: முடியாது · டெய்லர் 3: முடியாது · ஷோரூம்: டோக்கன் 247</td></tr>
+     <tr><td>10–13s</td><td>Bus stop. Her friend turns her phone around: a Naachiyars ready-to-wear Reel.</td><td><span class="who">Friend</span><p class="ta" lang="ta">நாச்சியார்ஸ்ல ரெடி-டு-வேர் வந்திருக்கு டி. தைக்கவே வேண்டாம். அளவு பாத்து அப்படியே போட்டுட்டு வரலாம்.</p><p class="tl">Naachiyars-la ready-to-wear vandhirukku di. Thaikkave vendaam. Alavu paathu appadiye pottuttu varalaam.</p><p class="en">Naachiyars has ready-to-wear. No stitching at all. Pick your size and walk out wearing it.</p></td><td></td></tr>
+     <tr><td>13–20s</td><td>South Masi Street with the temple tower in the background; she walks into Naachiyars. Three match-cut turns at the trial-room mirror, a different outfit each turn, landing on the hero piece.</td><td><span class="who">Staff</span><p class="ta" lang="ta">உங்க அளவுலயே இருக்கும்மா. ஆல்டரேஷன் கூட வேண்டாம்.</p><p class="tl">Unga alavulaye irukkumma. Alteration kooda vendaam.</p><p class="en">It’s in your size already. Doesn’t even need alteration.</p></td><td class="super">125–126, South Masi Street</td></tr>
+     <tr><td>20–26s</td><td>Pongal morning: kolam, the pot boils over, “Pongalo Pongal!”. Divya steps out in the outfit. Amma stops mid-stir. Then Mani Anne walks past the gate with sugarcane and does a double take.</td><td><span class="who">Amma</span><p class="ta" lang="ta">ஆத்தாடி! யாரு தைச்சது இத?</p><p class="tl">Aathaadi! Yaaru thaichadhu idha?</p><p class="en">Oh my! Who stitched this?</p><span class="who">Divya</span><p class="ta" lang="ta">யாரும் இல்லம்மா. நாச்சியார்ஸ். ரெடிமேட்.</p><p class="tl">Yaarum illamma. Naachiyars. Readymade.</p><p class="en">Nobody, Amma. Naachiyars. Ready-made.</p><span class="who">Tailor (muttering)</span><p class="ta" lang="ta">இத நான் தைக்கலையே…</p><p class="tl">Idha naan thaikkalaye…</p><p class="en">I didn’t stitch this one…</p></td><td></td></tr>
+     <tr><td>26–30s</td><td>End card on maroon: proverb in gold, store front photo, map pin.</td><td><span class="who">Divya (voice-over)</span><p class="ta" lang="ta">தை பிறந்தா வழி பிறக்கும்னு சொல்லுவாங்க. எனக்கு வழி தெற்கு மாசி வீதில பிறந்துச்சு.</p><p class="tl">Thai pirandhaa vazhi pirakkum-nu solluvaanga. Enakku vazhi Therku Maasi Veedhi-la piranduchu.</p><p class="en">They say when Thai is born, a way is born. Mine was born on South Masi Street.</p></td><td class="super"><span lang="ta">தை பிறந்தால் வழி பிறக்கும்.</span> No tailor. No waiting. Naachiyars, 125–126 South Masi Street.</td></tr>
+    </tbody>
+   </table></div>
+   <div class="ad">
+    <div><b>Primary text (118 characters)</b>Tailor said “Pongal-ku mudiyaadhu”? Skip the wait. Ready-to-wear at Naachiyars, South Masi Street. Try, fit, walk out.</div>
+    <div><b>Headline (36 characters)</b>No tailor. No waiting. Pongal-ready.</div>
+    <div><b>Cutdowns</b>15s: beats 0–7s, jump to the mirror and Amma’s line, end card. 6s: “Mudiyaadhumma” → mirror turn → address.</div>
+   </div>
+  </article>
+
+  <article class="s" id="s2">
+   <div class="shead"><h3>Script 2: Thalai Pongal <span lang="ta">தலைப் பொங்கல்</span></h3><button class="copy" type="button" id="c2">Copy script</button></div>
+   <div class="meta"><span>35 seconds</span><span>Priya, 24, married in November · Karthik, her husband · her Amma · her mamiyar · relatives</span><span>Pairs with hook 2</span></div>
+   <p class="why"><b>Why it holds:</b> the first Pongal at the in-laws’ is the highest-stakes outfit of a bride’s year, and her own family is expected to bring the <i>seer</i>. The husband’s “wear anything” is a laugh every wife recognises, and the payoff is the mamiyar claiming her as family. Keep the mamiyar warm and particular, never a villain.</p>
+   <div class="tw"><table class="beats stack">
+    <thead><tr><th>Time</th><th>What we see</th><th>What they say</th><th>On-screen text</th></tr></thead>
+    <tbody>
+     <tr><td>0–2s</td><td>Phone screen, WhatsApp from “Athai”. Cut to Priya’s face, frozen.</td><td><span class="who">Message</span><p class="ta" lang="ta">தலைப் பொங்கலுக்கு சொந்தம் முழுசும் வருது. நல்லா ரெடியாகி வாம்மா.</p><p class="tl">Thalai Pongal-ku sondham muzhusum varudhu. Nalla ready-aagi vaamma.</p><p class="en">The whole family is coming for Thalai Pongal. Come all dressed up, dear.</p></td><td class="super" lang="ta">கல்யாணம் ஆன முதல் பொங்கல். 47 சொந்தக்காரங்க.</td></tr>
+     <tr><td>2–6s</td><td>Priya turns to Karthik on the sofa, eyes on his phone.</td><td><span class="who">Priya</span><p class="ta" lang="ta">என்ன போட்டுக்கட்டும்?</p><p class="tl">Enna pottukkattum?</p><p class="en">What should I wear?</p><span class="who">Karthik</span><p class="ta" lang="ta">ஏதாவது போட்டுக்கோ.</p><p class="tl">Edhaavadhu pottukko.</p><p class="en">Wear anything.</p></td><td class="super" lang="ta">“ஏதாவது.”</td></tr>
+     <tr><td>6–10s</td><td>Video call with her Amma, wedding sarees piled on the bed behind Priya.</td><td><span class="who">Priya</span><p class="ta" lang="ta">மா, கல்யாணப் புடவை எல்லாம் ரொம்ப heavy. Simple-ஆ இருக்கணும், ஆனா grand-ஆ தெரியணும்.</p><p class="tl">Maa, kalyaana pudavai ellaam romba heavy. Simple-aa irukkanum, aanaa grand-aa theriyanum.</p><p class="en">Ma, the wedding sarees are all too heavy. It has to be simple, but look grand.</p><span class="who">Amma</span><p class="ta" lang="ta">நாச்சியார்ஸ் போவோம் வா. உனக்கு சீர் எடுக்க வேண்டியது நான் தானே.</p><p class="tl">Naachiyars povom vaa. Unakku seer edukka vendiyadhu naan dhaane.</p><p class="en">Let’s go to Naachiyars. Your seer is my job, isn’t it?</p></td><td></td></tr>
+     <tr><td>10–20s</td><td>Mother and daughter inside Naachiyars. Amma holds pieces up and rejects them, fast. Then one she doesn’t put down. Priya in the mirror; Amma’s eyes fill.</td><td><span class="who">Amma</span><p class="ta" lang="ta">இது வேணாம்… இது வேணாம்… இது.</p><p class="tl">Idhu venaam… idhu venaam… idhu.</p><p class="en">Not this… not this… this one.</p><p class="ta" lang="ta">அப்படியே எங்க அம்மா மாதிரி இருக்க.</p><p class="tl">Appadiye enga amma maadhiri irukka.</p><p class="en">You look just like my mother.</p></td><td class="super">Naachiyars, South Masi Street</td></tr>
+     <tr><td>20–30s</td><td>Pongal morning at the in-laws’: clay pot on the hearth, relatives crowding the courtyard, everyone shouts as it boils over. A visiting aunt leans to the mamiyar. Karthik finally looks up from his phone.</td><td><span class="who">Everyone</span><p class="ta" lang="ta">பொங்கலோ பொங்கல்!</p><p class="tl">Pongalo Pongal!</p><span class="who">Aunt</span><p class="ta" lang="ta">மருமக நல்லா இருக்காளே. யாரு வீட்டுப் பொண்ணு?</p><p class="tl">Marumaga nalla irukkaale. Yaaru veettu ponnu?</p><p class="en">Your daughter-in-law looks lovely. Whose family’s girl is she?</p><span class="who">Mamiyar (proud)</span><p class="ta" lang="ta">எங்க வீட்டுப் பொண்ணு.</p><p class="tl">Enga veettu ponnu.</p><p class="en">Ours.</p><span class="who">Priya (to Karthik, whispering)</span><p class="ta" lang="ta">ஏதாவது தான்.</p><p class="tl">Edhaavadhu dhaan.</p><p class="en">Just “anything”.</p></td><td></td></tr>
+     <tr><td>30–35s</td><td>End card.</td><td></td><td class="super"><span lang="ta">தலைப் பொங்கல் ஒரு முறை தான் வரும்.</span> Bride and Amma, come together. Naachiyars, 125–126 South Masi Street.</td></tr>
+    </tbody>
+   </table></div>
+   <div class="ad">
+    <div><b>Primary text (122 characters)</b>Thalai Pongal at your mamiyar’s house? Bring Amma. Find the look that’s simple, yet grand — Naachiyars, South Masi Street.</div>
+    <div><b>Headline (29 characters)</b>Your first Pongal. Only once.</div>
+    <div><b>Targeting note</b>Meta’s “newly engaged / newlywed” life-event audiences shrink fast in a 12 km radius; run it broad to women 22–55 and let the hook select.</div>
+   </div>
+  </article>
+
+  <article class="s" id="s3">
+   <div class="shead"><h3>Script 3: Enakku edhukku? <span lang="ta">எனக்கு எதுக்கு?</span></h3><button class="copy" type="button" id="c3">Copy script</button></div>
+   <div class="meta"><span>30 seconds</span><span>Amma, 52 · daughter Kavya, 27, salaried · Appa</span><span>Pairs with hook 3</span></div>
+   <p class="why"><b>Why it holds:</b> “Why would I need one? The old one is fine” is the most-heard sentence in Tamil households in festival week. Viewers tag their sisters on it. Commercially it brings in two women per visit, and the daughter pays.</p>
+   <div class="tw"><table class="beats stack">
+    <thead><tr><th>Time</th><th>What we see</th><th>What they say</th><th>On-screen text</th></tr></thead>
+    <tbody>
+     <tr><td>0–3s</td><td>Amma at the kitchen table, pallu tucked at her waist, ticking off shopping bags with a pen.</td><td><span class="who">Amma</span><p class="ta" lang="ta">அப்பாவுக்கு வேட்டி, பசங்களுக்கு டிரெஸ், கரும்பு, மஞ்சள் கொத்து, பானை…</p><p class="tl">Appaavukku veshti, pasangalukku dress, karumbu, manjal kothu, paanai…</p><p class="en">Veshti for Appa, clothes for the kids, sugarcane, turmeric bunch, the pot…</p><span class="who">Kavya</span><p class="ta" lang="ta">உனக்கு?</p><p class="tl">Unakku?</p><p class="en">And you?</p><span class="who">Amma</span><p class="ta" lang="ta">எனக்கு எதுக்குடி? பழசே போதும்.</p><p class="tl">Enakku edhukkudi? Pazhase podhum.</p><p class="en">What would I need it for? The old one’s enough.</p></td><td class="super" lang="ta">இந்த வரியை உங்க வீட்லயும் கேட்டிருப்பீங்க.</td></tr>
+     <tr><td>3–8s</td><td>Kavya scrolls the family photo album on her phone: three Pongals, everyone in new clothes, Amma in the same faded saree each year.</td><td><p class="en">No dialogue. A single veena note.</p></td><td class="super">Pongal 2024 · Pongal 2025 · Pongal 2026</td></tr>
+     <tr><td>8–11s</td><td>Kavya, casual, picking up her keys.</td><td><span class="who">Kavya</span><p class="ta" lang="ta">மா, என் blouse alteration-க்கு மாசி வீதி வரைக்கும் கூட வா.</p><p class="tl">Maa, en blouse alteration-kku Maasi Veedhi varaikkum kooda vaa.</p><p class="en">Ma, come with me to Masi Street, I need a blouse altered.</p></td><td></td></tr>
+     <tr><td>11–21s</td><td>Inside Naachiyars. Kavya whispers to the staff and nods at Amma. A set is brought out. Amma protests, then is gently pushed into the trial room. Mirror: she touches her hair, a shy smile she tries to hide.</td><td><span class="who">Kavya (whisper)</span><p class="ta" lang="ta">அம்மாவுக்கு.</p><p class="tl">Ammaavukku.</p><p class="en">It’s for Amma.</p><span class="who">Amma</span><p class="ta" lang="ta">ஐயோ வேணாம்டி, விலை…</p><p class="tl">Aiyo venaamdi, vilai…</p><p class="en">No no, the price…</p><span class="who">Kavya</span><p class="ta" lang="ta">என் சம்பளம். என் இஷ்டம்.</p><p class="tl">En sambalam. En ishtam.</p><p class="en">My salary. My call.</p></td><td class="super">Naachiyars, South Masi Street</td></tr>
+     <tr><td>21–27s</td><td>Pongal dawn: Amma drawing the kolam in the new outfit. Appa walks in with sugarcane and stops.</td><td><span class="who">Appa</span><p class="ta" lang="ta">யாரு இது? புது மருமகளா?</p><p class="tl">Yaaru idhu? Pudhu marumagalaa?</p><p class="en">Who’s this? A new daughter-in-law?</p><span class="who">Amma (blushing)</span><p class="ta" lang="ta">போங்க!</p><p class="tl">Ponga!</p><p class="en">Oh, stop it!</p></td><td></td></tr>
+     <tr><td>27–30s</td><td>New family photo. This year Amma is in the centre.</td><td></td><td class="super"><span lang="ta">இந்த பொங்கல், அவங்களுக்காக.</span> Bring her to Naachiyars, 125–126 South Masi Street.</td></tr>
+    </tbody>
+   </table></div>
+   <div class="ad">
+    <div><b>Primary text (114 characters)</b>“Enakku edhukku?” — every amma, every Pongal. This year, bring her to Naachiyars, South Masi Street. Let her pick.</div>
+    <div><b>Headline (29 characters)</b>This Pongal, start with Amma.</div>
+    <div><b>Cutdowns</b>15s: hook line → photo album → mirror smile → end card. Best organic post of the set; pin it to the profile.</div>
+   </div>
+  </article>
+
+  <article class="s" id="s4">
+   <div class="shead"><h3>Script 4: The three questions <span lang="ta">மூணு கேள்வி</span></h3><button class="copy" type="button" id="c4">Copy script</button></div>
+   <div class="meta"><span>18 seconds, loops</span><span>Meera, 20 · Periyamma · Athai · Chithi</span><span>Pairs with hook 4</span></div>
+   <p class="why"><b>Why it holds:</b> a numbered list in the first frame (“3 questions”) makes viewers wait for number three. Questions one and two are the universal ones nobody wants to answer; the third is the one she is happy to. The last frame cuts back to the first, so it replays.</p>
+   <div class="tw"><table class="beats stack">
+    <thead><tr><th>Time</th><th>What we see</th><th>What they say</th><th>On-screen text</th></tr></thead>
+    <tbody>
+     <tr><td>0–1s</td><td>Meera on a mat in a courtyard full of relatives, already looking trapped.</td><td></td><td class="super" lang="ta">பொங்கலுக்கு சொந்தக்காரங்க கேக்குற 3 கேள்வி</td></tr>
+     <tr><td>1–5s</td><td>Periyamma leans in. Meera fakes a cough and escapes.</td><td><span class="who">Periyamma</span><p class="ta" lang="ta">மார்க் எவ்வளவு?</p><p class="tl">Mark evvalavu?</p><p class="en">How much did you score?</p></td><td class="super">Question 1: skip</td></tr>
+     <tr><td>5–9s</td><td>Athai corners her. Meera points dramatically at the hearth.</td><td><span class="who">Athai</span><p class="ta" lang="ta">கல்யாணம் எப்போ?</p><p class="tl">Kalyaanam eppo?</p><p class="en">When’s the wedding?</p><span class="who">Meera</span><p class="ta" lang="ta">அத்தை, பொங்கல் பொங்குது பாருங்க!</p><p class="tl">Athai, Pongal ponguthu paarunga!</p><p class="en">Athai, look, the Pongal’s boiling over!</p></td><td class="super">Question 2: skip</td></tr>
+     <tr><td>9–14s</td><td>Chithi looks her up and down. Meera stops, smiles, and does a slow spin-transition into the full outfit.</td><td><span class="who">Chithi</span><p class="ta" lang="ta">பொங்கல் டிரெஸ் எங்க எடுத்த?</p><p class="tl">Pongal dress enga edutha?</p><p class="en">Where did you get your Pongal outfit?</p><span class="who">Meera</span><p class="ta" lang="ta">நாச்சியார்ஸ், தெற்கு மாசி வீதி. அளவு பாத்து அப்படியே போட்டுட்டு வந்தேன்.</p><p class="tl">Naachiyars, Therku Maasi Veedhi. Alavu paathu appadiye pottuttu vandhen.</p><p class="en">Naachiyars, South Masi Street. Picked my size and walked out in it.</p><span class="who">Chithi</span><p class="ta" lang="ta">நாளைக்கு நானும் வர்றேன்!</p><p class="tl">Naalaikku naanum varren!</p><p class="en">I’m coming with you tomorrow!</p></td><td class="super">Question 3: answered</td></tr>
+     <tr><td>14–18s</td><td>End card, then hard cut back to the opening frame so it loops.</td><td></td><td class="super"><span lang="ta">மூணாவது கேள்விக்கு மட்டும் பதில் ரெடி.</span> Naachiyars, 125–126 South Masi Street.</td></tr>
+    </tbody>
+   </table></div>
+   <div class="ad">
+    <div><b>Primary text (107 characters)</b>Marks? Kalyanam? Skip. “Pongal dress enga edutha?” — that one you’ll answer. Naachiyars, South Masi Street.</div>
+    <div><b>Headline (37 characters)</b>The only Pongal question you’ll love.</div>
+    <div><b>Audio</b>Use a trending Tamil Reel sound for the spin; keep dialogue on a separate track so the ad still works if the sound is swapped.</div>
+   </div>
+  </article>
+
+  <article class="s" id="s5">
+   <div class="shead"><h3>Script 5: The 15-minute Pongal <span lang="ta">15 நிமிஷ பொங்கல்</span></h3><button class="copy" type="button" id="c5">Copy script</button></div>
+   <div class="meta"><span>25 seconds, timer on screen</span><span>Nandhini, 31, works in an office · store staff · a flower seller</span><span>Pairs with hooks 5, 8</span></div>
+   <p class="why"><b>Why it holds:</b> a countdown in the corner is the strongest hold device in short video, because the viewer stays to see if she makes it. It also answers the real objection to festival shopping on Masi Street (crowds, parking, queues) with a promise the store must be able to keep.</p>
+   <div class="tw"><table class="beats stack">
+    <thead><tr><th>Time</th><th>What we see</th><th>What they say</th><th>On-screen text</th></tr></thead>
+    <tbody>
+     <tr><td>0–2s</td><td>Office desk, 7:30 pm. Desk calendar: 13 “last working day”, 14 “Bhogi”, 15 “Pongal”. A timer appears top-right at 15:00 and starts.</td><td></td><td class="super" lang="ta">பொங்கல் டிரெஸ் வாங்க நேரம்: 15 நிமிஷம்.</td></tr>
+     <tr><td>2–6s</td><td>Split screen: a jammed showroom billing counter, two-wheelers wedged on Masi Street, a tailor’s “no orders” face.</td><td><span class="who">Nandhini (voice-over)</span><p class="ta" lang="ta">பெரிய கடைக்குப் போனா billing-க்கே ரெண்டு மணி நேரம். Parking கிடையாது. Tailor? மறந்துடு.</p><p class="tl">Periya kadaikku ponaa billing-kke rendu mani neram. Parking kidaiyaadhu. Tailor? Marandhudu.</p><p class="en">At the big stores, billing alone takes two hours. No parking. A tailor? Forget it.</p></td><td class="super">14:12</td></tr>
+     <tr><td>6–17s</td><td>Scooter ride to South Masi Street (12:40). Walks into Naachiyars (11:50). Staff steer her straight to the festive sets. One try-on (6:10). Billing (3:05). Out the door with the bag (2:40).</td><td><span class="who">Staff</span><p class="ta" lang="ta">ஆஃபீஸ்ல இருந்து வர்றீங்களா? Festive sets இங்க இருக்கு, உங்க size-ல.</p><p class="tl">Office-la irundhu varreengalaa? Festive sets inga irukku, unga size-la.</p><p class="en">Coming from the office? Festive sets are right here, in your size.</p></td><td class="super">12:40 · 11:50 · 6:10 · 3:05 · 2:40</td></tr>
+     <tr><td>17–22s</td><td>Timer freezes at 2:40. She looks at it, grins, turns to the jasmine seller outside the store.</td><td><span class="who">Nandhini</span><p class="ta" lang="ta">மீதி ரெண்டு நிமிஷம்? மதுரை மல்லி வாங்க.</p><p class="tl">Meedhi rendu nimisham? Madurai malli vaanga.</p><p class="en">Two minutes left? For Madurai jasmine.</p></td><td></td></tr>
+     <tr><td>22–25s</td><td>End card with store front and hours.</td><td></td><td class="super">Ready-to-wear. Ready in 15 minutes. Naachiyars, 125–126 South Masi Street. Open till store closing on Bhogi.</td></tr>
+    </tbody>
+   </table></div>
+   <div class="ad">
+    <div><b>Primary text (112 characters)</b>Office till the 13th, Bhogi on the 14th? Your Pongal shopping takes 15 minutes at Naachiyars, South Masi Street.</div>
+    <div><b>Headline (27 characters)</b>Pongal-ready in 15 minutes.</div>
+    <div><b>Shoot rule</b>Film it as a real, continuous walk-through on a weekday evening. If it takes longer than 15 minutes, change the number, not the edit.</div>
+   </div>
+  </article>
+ </div>
+</section>
+
+<section id="hooks" class="band" style="background:var(--tint)" aria-labelledby="hooks-h">
+ <div class="wrap">
+  <h2 id="hooks-h">Ten opening lines to test against each other</h2>
+  <p class="lede">Shoot two or three openings per script and swap only the first two seconds. The rest of the film stays identical, so the test isolates the hook.</p>
+  <div class="hooks">
+   <div><p class="ta" lang="ta">பொங்கலுக்கு 10 நாள் முன்னாடி டெய்லர் சொல்ற ஒரே வார்த்தை…</p><p class="tl">Pongalukku 10 naal munnaadi tailor solra ore vaarthai…</p><p class="en">The one word your tailor says ten days before Pongal…</p><span class="use">Hook 1 · Script 1</span></div>
+   <div><p class="ta" lang="ta">மாமியார் வீட்ல தலைப் பொங்கல். 47 சொந்தக்காரங்க. ஒரே டிரெஸ்.</p><p class="tl">Maamiyaar veetla Thalai Pongal. 47 sondhakkaaranga. Ore dress.</p><p class="en">First Pongal at the in-laws’. 47 relatives. One outfit.</p><span class="use">Hook 2 · Script 2</span></div>
+   <div><p class="ta" lang="ta">எல்லா தமிழ் அம்மாவும் சொல்ற ஒரு வரி: “எனக்கு எதுக்கு?”</p><p class="tl">Ella Tamil ammavum solra oru vari: “Enakku edhukku?”</p><p class="en">The one line every Tamil amma says.</p><span class="use">Hook 3 · Script 3</span></div>
+   <div><p class="ta" lang="ta">பொங்கலுக்கு சொந்தக்காரங்க கேக்குற 3 கேள்வி.</p><p class="tl">Pongalukku sondhakkaaranga kekkura 3 kelvi.</p><p class="en">Three questions relatives ask at Pongal.</p><span class="use">Hook 4 · Script 4</span></div>
+   <div><p class="ta" lang="ta">15 நிமிஷத்துல பொங்கல் டிரெஸ் வாங்க முடியுமா? பாப்போம்.</p><p class="tl">15 nimishathula Pongal dress vaanga mudiyumaa? Paappom.</p><p class="en">Can you buy a Pongal outfit in 15 minutes? Let’s see.</p><span class="use">Hook 5 · Script 5</span></div>
+   <div><p class="ta" lang="ta">பானை ரெடி. கரும்பு ரெடி. கோலம் ரெடி. நீங்க?</p><p class="tl">Paanai ready. Karumbu ready. Kolam ready. Neenga?</p><p class="en">Pot ready. Sugarcane ready. Kolam ready. You?</p><span class="use">Hook 6 · any script; also a 6s bumper</span></div>
+   <div><p class="ta" lang="ta">ஜனவரி 1-க்கு டெய்லர்கிட்ட blouse குடுத்தா… பொங்கலுக்கு வருமா?</p><p class="tl">January 1-kku tailor-kitta blouse kuduthaa… Pongalukku varumaa?</p><p class="en">Gave your blouse to the tailor on 1 January. Will it be back by Pongal?</p><span class="use">Hook 7 · Script 1, phase 2</span></div>
+   <div><p class="ta" lang="ta">மாசி வீதில ரெண்டு மணி நேரம் சுத்தியாச்சு. இன்னும் டிரெஸ் கிடைக்கல.</p><p class="tl">Maasi Veedhi-la rendu mani neram suthiyaachu. Innum dress kidaikkala.</p><p class="en">Two hours walking Masi Street. Still no outfit.</p><span class="use">Hook 8 · Script 5</span></div>
+   <div><p class="ta" lang="ta">அலங்காநல்லூர்ல காளை ரெடி. உங்க பொங்கல் look ரெடியா?</p><p class="tl">Alanganallur-la kaalai ready. Unga Pongal look ready-aa?</p><p class="en">The bulls at Alanganallur are ready. Is your Pongal look?</p><span class="use">Hook 9 · phase 3; sound of the vaadivaasal only, no bull footage</span></div>
+   <div><p class="ta" lang="ta">தை பிறந்தா வழி பிறக்கும். டிரெஸ்ஸுக்கு?</p><p class="tl">Thai pirandhaa vazhi pirakkum. Dress-ukku?</p><p class="en">When Thai is born, a way is born. And for the outfit?</p><span class="use">Hook 10 · campaign line as an opener</span></div>
+  </div>
+ </div>
+</section>
+
+<section id="rules" class="band" aria-labelledby="rules-h">
+ <div class="wrap">
+  <h2 id="rules-h">Eight production rules that keep people watching</h2>
+  <ol class="rules">
+   <li><b>Open on a face mid-problem.</b> No logo, no product, no store front in the first two seconds. The brand earns its frame at second 13.</li>
+   <li><b>The first line is one she has heard at home.</b> Recognition beats production value; that is the whole hook strategy.</li>
+   <li><b>Tamil supers from frame one.</b> Large, high-contrast, inside the Reels safe zone (clear of the bottom 20% and right-hand icons).</li>
+   <li><b>Change the picture every 1.5–2 seconds for the first six.</b> After the hook lands, let the emotional beats breathe.</li>
+   <li><b>Shoot on a phone, in real Madurai.</b> Masi Street, Vilakkuthoon, a real terrace kolam, a real tailor’s shop. Cast local faces who speak with a southern accent: “Anne”, “pulla”, “Aathaadi”.</li>
+   <li><b>Show the street twice.</b> Once mid-film with the temple tower in shot, once on the end card with a map pin. People walk to places they can picture.</li>
+   <li><b>The payoff is a reaction, not a product shot.</b> Amma’s “Aathaadi”, the mamiyar’s “ours”, Appa’s double take. Then the product.</li>
+   <li><b>Make every film in three lengths.</b> The full story for reach, a 15-second cut for retargeting, a 6-second bumper (hook, mirror, address) for the final three days.</li>
+  </ol>
+ </div>
+</section>
+
+<section id="media" class="band" style="background:var(--tint)" aria-labelledby="media-h">
+ <div class="wrap">
+  <h2 id="media-h">Turn views into walk-ins, and count them</h2>
+  <div class="flight" role="list" aria-label="Ad flight from 24 December 2026 to 14 January 2027">
+   <div class="fl" role="listitem"><span><b>Phase 1 · Seed</b><br><span class="small mut">Thu 24 Dec – Sun 3 Jan</span></span><div class="ftr"><div class="fb" style="left:0;width:50%">Scripts 1 and 3 · reach and views</div></div></div>
+   <div class="fl" role="listitem"><span><b>Phase 2 · Intent</b><br><span class="small mut">Mon 4 – Sun 10 Jan</span></span><div class="ftr"><div class="fb" style="left:50%;width:31.8%">Scripts 2 and 5</div></div></div>
+   <div class="fl" role="listitem"><span><b>Retarget</b><br><span class="small mut">Mon 4 – Thu 14 Jan</span></span><div class="ftr"><div class="fb g" style="left:50%;width:50%">15s cuts + WhatsApp to viewers</div></div></div>
+   <div class="fl" role="listitem"><span><b>Phase 3 · Rush</b><br><span class="small mut">Mon 11 – Thu 14 Jan (Bhogi)</span></span><div class="ftr"><div class="fb" style="left:81.8%;width:18.2%">Script 4, bumpers</div></div></div>
+   <div class="axis"><span>24 Dec</span><span>4 Jan</span><span>14 Jan</span></div>
+  </div>
+  <div class="two">
+   <div>
+    <h3>Mechanics</h3>
+    <ul class="clean">
+     <li><b>Code word “Vazhi Pirakkum”.</b> Said at billing, it unlocks a small Pongal gift. Every code is a walk-in the ads caused. Suggested gift: a sugarcane stick or a kolam-powder pack, cheap and on theme. The gift is our proposal and needs the owner’s approval.</li>
+     <li><b>“We’ll keep it ready.”</b> Retargeting ads use a WhatsApp button: send your size and the piece you saw, staff keep it at the counter. It turns “ready-to-wear” into a service and gives a second count of intent.</li>
+     <li><b>Geography.</b> Women 20–55 within about 12 km of the store, plus Madurai district towns that shop on Masi Street for festivals. Broad targeting inside that; let the hook find the audience.</li>
+     <li><b>Buying.</b> Story films on reach or ThruPlay; retargeting of people who watched half or more on WhatsApp messages. Stop sending traffic to the Instagram profile for this campaign.</li>
+    </ul>
+   </div>
+   <div>
+    <h3>What to watch each morning</h3>
+    <div class="kpi">
+     <div><b>3-second hold</b>Share of impressions that reach 3s. Pause any opening that trails the best one by a third after 2,000 impressions.</div>
+     <div><b>Watched to the end</b>For the 30s films, how many reach the end card. This is where the address lives.</div>
+     <div><b>Codes + WhatsApps</b>Code words at billing and WhatsApp size requests, logged daily by the store. The only numbers that are walk-ins.</div>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="risks" class="risk band" aria-labelledby="risks-h">
+ <div class="wrap">
+  <h2 id="risks-h">Before we shoot: what we could not verify</h2>
+  <p class="lede" style="color:#fbe9dc">Instagram did not load for this research and the brand’s website did not respond, so the ready-to-wear range itself was not seen. The scripts are built to survive that, but these need a yes from the store first.</p>
+  <div class="scroll">
+  <table class="stack">
+   <thead><tr><th>Check</th><th>Why it matters</th><th>What to do</th></tr></thead>
+   <tbody>
+    <tr><td>The ready-to-wear range</td><td>Script 1 promises “no stitching”. If a featured piece needs a blouse stitched, the hero film breaks its own promise.</td><td>Pick two or three hero pieces that are fully wearable off the rack, in a full size run, with stock to last to 14 Jan.</td></tr>
+    <tr><td>Store hours</td><td>One listing says 9:30 am–9:30 pm daily; another says 10 am–7 pm, closed Sunday. Script 5 and the Bhogi push depend on late opening.</td><td>Confirm hours for 4–14 Jan and print them on the end cards.</td></tr>
+    <tr><td>“Since 1977”</td><td>Facebook says 1977; one directory says 2015, another “40 years”.</td><td>Keep the year out of the ads until the owner confirms it.</td></tr>
+    <tr><td>Tamil dialogue</td><td>Lines are written in a southern, Madurai-leaning register, but slang lands or dies on small details.</td><td>Have a Madurai-native writer or the store team read every line aloud before the shoot.</td></tr>
+    <tr><td>The 15-minute claim</td><td>A timed promise is a claim people will test on a busy evening.</td><td>Time a real walk-through; use the number it actually takes.</td></tr>
+    <tr><td>Competitor data</td><td>The Ad Library search returns page names, headlines and dates, not the videos. Our read of competitors is from their headlines.</td><td>Open the five or six closest competitors’ ads in the Ad Library before final edit, to make sure no one has the same story.</td></tr>
+   </tbody>
+  </table>
+  </div>
+ </div>
+</section>
+
+<footer class="band" aria-labelledby="src-h">
+ <div class="wrap">
+  <h3 id="src-h" style="margin-bottom:12px">Sources</h3>
+  <ul class="src">
+   <li><a href="https://www.facebook.com/ads/library/">Meta Ad Library</a>, India, searched 16 Dec 2026: “Naachiyars”, “Pongal collection”, “பொங்கல்”, live “Madurai saree”.</li>
+   <li><a href="https://naachiyars.in/collections/madurai-cottons">naachiyars.in collection pages</a>, as listed by search</li>
+   <li><a href="https://www.facebook.com/Naachiyars/">Naachiyars on Facebook</a></li>
+   <li><a href="https://yappe.in/tamil-nadu/madurai/naachiyars/524348">Yappe listing</a> · <a href="https://threebestrated.in/naachiyars-madurai-clothing-stores-madurai-tn-LeBdc">ThreeBestRated</a> · <a href="https://www.textileinfomedia.com/naachiyars">Textile Infomedia</a></li>
+   <li>Pongal 2027 dates: <a href="https://www.redbus.in/blog/pongal-2027-dates/">redBus</a>, <a href="https://www.drikpanchang.com/festivals/pongal/thai-pongal-date-time.html?year=2027">Drik Panchang</a></li>
+   <li><a href="https://www.afaqs.com/news/advertising/how-talented-tapped-into-a-native-publicity-art-form-for-myntras-pongal-campaign-in-tamil-nadu">Myntra Pongal campaign (afaqs)</a></li>
+   <li><a href="https://indiantelevision.com/mam/media-and-advertising/ad-campaigns/peter-england-celebrates-new-beginnings-in-latest-pongal-campaign-220110/">Peter England Pongal film</a> · <a href="https://www.exchange4media.com/advertising-news/kalyan-jewellers-launches-pongal-digital-campaign-124688.html">Kalyan Jewellers Pongal film</a></li>
+   <li><a href="https://www.socialsamosa.com/samosa-snippets/brands-celebrate-pongal-storytelling-tech-personalisation-8621307">How brands celebrate Pongal (Social Samosa)</a></li>
+   <li><a href="https://www.malaymail.com/news/life/2026/01/15/thala-pongal-explained-how-newlywed-tamil-couples-fete-their-first-harvest-festival-together/205395">Thalai Pongal explained (Malay Mail)</a></li>
+   <li><a href="https://www.thestar.com.my/news/nation/2026/10/26/stitching-against-the-clock">Tailors stop new orders two weeks before festivals (The Star)</a></li>
+   <li><a href="https://webjosh.com/article/encroachment-on-pedestrian-platforms-carriage-way-creates-chaos-on-south-masi-street-1665502086-10721">Festival congestion on South Masi Street</a></li>
+  </ul>
+ </div>
+</footer>
+
+<script>
+{
+ for (const b of document.querySelectorAll('button.copy')) {
+  b.addEventListener('click', async () => {
+   const a = b.closest('article');
+   const t = a.innerText.replace(/Copy script|Copied|Copy blocked: select the text/g, '').trim();
+   try { await navigator.clipboard.writeText(t); b.textContent = 'Copied'; }
+   catch (e) { b.textContent = 'Copy blocked: select the text'; }
+   setTimeout(() => { b.textContent = 'Copy script'; }, 1800);
+  });
+ }
+}
+</script>
+</body>
+</html>
