@@ -9,52 +9,63 @@
 <style>
 @page{size:A4;margin:16mm 16mm 18mm}
 *{box-sizing:border-box}
-body{margin:0;color:#2a0a10;font:10.5pt/1.5 "Hind Madurai",sans-serif;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body{margin:0;color:#2a0a10;font:10pt/1.42 "Hind Madurai",sans-serif;-webkit-print-color-adjust:exact;print-color-adjust:exact}
 h1,h2,h3{font-family:Arima,"Hind Madurai",serif;margin:0;line-height:1.15}
 p{margin:0}
 .kick{font-size:8.5pt;font-weight:600;letter-spacing:.08em;color:#8a5600;text-transform:uppercase}
-.cover{background:#6b0d20;color:#fff4ea;border-radius:8px;padding:18px 20px;margin-bottom:14px}
+.cover{background:#6b0d20;color:#fff4ea;border-radius:8px;padding:18px 20px;margin-bottom:6px}
 .cover .kick{color:#f3b21b}
 .cover h1{font-size:24pt;margin:6px 0 2px}
 .cover .ta{font-size:14pt;color:#f3b21b;font-weight:600}
 .cover p.story{margin-top:10px;font-size:10.5pt;color:#fbe9dc}
 h2{font-size:15pt;color:#6b0d20;margin:16px 0 8px}
-.facts{display:grid;grid-template-columns:28mm 1fr;border-top:1px solid #eadfd0}
+.facts{display:grid;grid-template-columns:30mm 1fr;border-top:1px solid #eadfd0}
 .facts div{padding:5px 0;border-bottom:1px solid #eadfd0}
 .facts div:nth-child(odd){font-weight:600;color:#74545a}
 .cast{display:grid;grid-template-columns:1fr 1fr;gap:4px 16px}
 .cast div{padding:4px 0;border-bottom:1px solid #eadfd0}
 .cast b{font-weight:600}
 .cast span{color:#74545a}
-.part{border:1px solid #eadfd0;border-radius:8px;padding:12px 14px;margin:0 0 10px;break-inside:avoid}
+.note{background:#fff8e6;border-left:3px solid #f3b21b;border-radius:0 6px 6px 0;padding:8px 12px;margin-top:10px;break-inside:avoid}
+.note b{color:#6b0d20}
+.part{border:1px solid #eadfd0;border-radius:8px;padding:10px 12px;margin:0 0 8px;break-inside:avoid}
 .ph{display:flex;justify-content:space-between;align-items:baseline;gap:10px;border-bottom:2px solid #f3b21b;padding-bottom:6px;margin-bottom:8px}
 .ph h3{font-size:13.5pt;color:#6b0d20}
 .ph .t{font-weight:600;color:#8a5600;white-space:nowrap;font-size:10.5pt}
-.lab{font-size:8.5pt;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:#74545a;margin:8px 0 3px}
+.lab{font-size:8.5pt;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:#74545a;margin:6px 0 2px}
 .lab:first-of-type{margin-top:0}
-ul{margin:0;padding-left:16px}
-li{margin:1px 0}
-.dlg{border-left:3px solid #f3b21b;background:#fff8e6;padding:6px 10px;margin:4px 0;border-radius:0 6px 6px 0}
+ul,ol{margin:0;padding-left:16px}
+li{margin:0}
+.dlg{border-left:3px solid #f3b21b;background:#fff8e6;padding:5px 10px;margin:3px 0;border-radius:0 6px 6px 0}
 .dlg .who{font-weight:600;font-size:9.5pt;color:#6b0d20}
 .dlg .who span{font-weight:500;color:#8a5600}
-.dlg .tam{font-size:12pt;font-weight:600}
+.dlg .tam{font-size:11.5pt;font-weight:600}
 .dlg .rom{font-style:italic;color:#74545a}
-.dlg .eng{color:#2a0a10}
 .ost{font-family:Arima,serif;font-size:11pt}
+.offer{display:inline-block;background:#6b0d20;color:#f3b21b;font-weight:600;padding:1px 8px;border-radius:4px;font-family:"Hind Madurai",sans-serif;font-size:10pt}
 .shots{width:100%;border-collapse:collapse;margin-top:2px}
 .shots td{border-bottom:1px solid #eadfd0;padding:4px 6px 4px 0;vertical-align:top}
 .shots td:first-child{white-space:nowrap;font-weight:600;color:#8a5600;width:16mm}
-.shots td:nth-child(2){font-weight:600;width:34mm}
+.shots td:nth-child(2){font-weight:600;width:36mm}
 .prod{width:100%;border-collapse:collapse}
 .prod th{text-align:left;font-size:8.5pt;letter-spacing:.06em;text-transform:uppercase;color:#74545a;border-bottom:2px solid #eadfd0;padding:4px 6px 4px 0}
-.prod td{border-bottom:1px solid #eadfd0;padding:5px 6px 5px 0}
-.prod td:first-child{font-weight:600;color:#6b0d20;width:20mm}
+.prod td{border-bottom:1px solid #eadfd0;padding:5px 6px 5px 0;vertical-align:top}
+.prod td:first-child{font-weight:600;color:#6b0d20;white-space:nowrap}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 .box{border:1px solid #eadfd0;border-radius:8px;padding:10px 12px;break-inside:avoid}
 .box h3{font-size:12pt;color:#6b0d20;margin-bottom:4px}
+.box .sub{color:#74545a;font-size:9.5pt;margin-bottom:6px}
+.copy{border:1px solid #eadfd0;border-radius:6px;padding:6px 10px;margin-bottom:5px;break-inside:avoid}
+.copy b{display:block;font-size:8.5pt;letter-spacing:.06em;text-transform:uppercase;color:#74545a}
+.cap{white-space:pre-line;font-size:10.5pt}
 .pb{break-before:page}
-.end{background:#6b0d20;color:#fff4ea;border-radius:8px;padding:10px 14px;margin-top:12px;font-size:10pt}
+.end{background:#6b0d20;color:#fff4ea;border-radius:8px;padding:10px 14px;margin-top:12px;font-size:10pt;break-inside:avoid}
 .end b{color:#f3b21b}
+.track{width:100%;border-collapse:collapse;margin-top:8px}
+.track th{background:#6b0d20;color:#fff4ea;text-align:left;font-size:9.5pt;padding:6px 8px}
+.track td{border:1px solid #d9c9cc;padding:0 8px;height:9.6mm;vertical-align:middle}
+.track td:first-child{font-weight:600;color:#6b0d20;width:28mm}
+.track tr.tot td{background:#fff8e6;font-weight:600}
 </style>
 </head>
 <body>
@@ -63,15 +74,17 @@ li{margin:1px 0}
  <p class="kick">Naachiyars · Pongal 2027 · Instagram Reel script</p>
  <h1>Thalai Pongal: One Place for Everyone</h1>
  <p class="ta" lang="ta">தலை பொங்கல்: எல்லாருக்கும் ஒரே இடம்</p>
- <p class="story">Meena is a new bride. Her wardrobe is full of wedding silk sarees, but she wants something different for her first Pongal (Thalai Pongal). She also has to buy new clothes for her whole new family. At Naachiyars she finds everything in one place: her own Pongal look, and gifts for her in-laws, her husband and the kids.</p>
+ <p class="story">Meena is a new bride. Her wardrobe is full of wedding silk sarees, but she wants something different for her first Pongal (Thalai Pongal). She also has to buy new clothes for her whole new family. At Naachiyars she finds everything in one place: her own Pongal look, and gifts for her in-laws, her husband and the kids. At the end, she tells viewers to show the Reel at billing for free Pongal gift packing.</p>
 </div>
 
 <h2>Basic details</h2>
 <div class="facts">
- <div>Length</div><div>30 seconds</div>
+ <div>Goal</div><div>Bring as many families as possible to the store, 1 to 14 January</div>
+ <div>Length</div><div>30 seconds, plus a 15-second version from the same footage</div>
  <div>Format</div><div>Instagram Reel, vertical (9:16)</div>
  <div>Language</div><div>Tamil, simple everyday spoken Tamil</div>
  <div>Message</div><div>Women · Men · Kids: everything for Pongal, under one roof</div>
+ <div>Offer</div><div><span class="offer">Show this Reel at billing: free Pongal gift packing</span> (1 to 14 January)</div>
  <div>Store</div><div>Naachiyars, 125–126 South Masi Street, Madurai</div>
 </div>
 
@@ -86,9 +99,10 @@ li{margin:1px 0}
  <div><b>Appa</b> <span>· Meena’s father · no lines</span></div>
  <div><b>2 kids</b> <span>· girl 5–7, boy 3–5 · no lines</span></div>
 </div>
+<div class="note"><b>Cast a Madurai Instagram creator as Meena.</b> Pick a local fashion or lifestyle creator who looks natural on camera. Post the Reel as a collab from her account and Naachiyars’ account: her followers see it too, it feels like a real recommendation, and people scroll past it less.</div>
 
 <div style="break-inside:avoid">
-<h2>The script</h2>
+<h2>The script (30 seconds)</h2>
 
 <div class="part">
  <div class="ph"><h3>Part 1 · The hook</h3><span class="t">0 – 3 sec</span></div>
@@ -103,7 +117,7 @@ li{margin:1px 0}
   <p class="who">Meena <span>· 2.5 sec</span></p>
   <p class="tam" lang="ta">பீரோ ஃபுல்லா கல்யாணப் பட்டு… தலை பொங்கலுக்கு டிஃபரண்ட்டா ஒண்ணும் இல்லையே!</p>
   <p class="rom">Beero full-aa kalyaana pattu… Thalai Pongal-ukku different-aa onnum illaiye!</p>
-  <p class="eng">A wardrobe full of wedding silk… and nothing different for Thalai Pongal!</p>
+  <p>A wardrobe full of wedding silk… and nothing different for Thalai Pongal!</p>
  </div>
  <p class="lab">On-screen text</p>
  <p class="ost"><span lang="ta">POV: புது பொண்ணு, தலை பொங்கல்</span> (POV: new bride, first Pongal)</p>
@@ -122,13 +136,13 @@ li{margin:1px 0}
   <p class="who">Amma <span>· 2 sec</span></p>
   <p class="tam" lang="ta">அதோட, சம்பந்தி வீட்டுல எல்லாருக்கும் புது துணி எடுக்கணும்!</p>
   <p class="rom">Adhoda, sambandhi veetla ellaarukkum pudhu thuni edukkanum!</p>
-  <p class="eng">And we have to buy new clothes for everyone at your in-laws’ too!</p>
+  <p>And we have to buy new clothes for everyone at your in-laws’ too!</p>
  </div>
  <div class="dlg">
   <p class="who">Meena <span>· 1 sec</span></p>
   <p class="tam" lang="ta">எத்தனை கடை ஏறி இறங்கணும்?!</p>
   <p class="rom">Ethanai kadai eri iranganum?!</p>
-  <p class="eng">How many shops will we have to go to?!</p>
+  <p>How many shops will we have to go to?!</p>
  </div>
  <p class="lab">On-screen text</p>
  <p class="ost">Athai · Maamaa · Avar · Kutties (pop up one by one, like stickers)</p>
@@ -146,48 +160,48 @@ li{margin:1px 0}
   <p class="who">Divya <span>· 1.5 sec</span></p>
   <p class="tam" lang="ta">ஒரே கடை போதும் கா. நாச்சியார்ஸ்!</p>
   <p class="rom">Ore kadai podhum ka. Naachiyars!</p>
-  <p class="eng">One shop is enough, akka. Naachiyars!</p>
+  <p>One shop is enough, akka. Naachiyars!</p>
  </div>
  <p class="lab">On-screen text</p>
  <p class="ost">Naachiyars Pongal collection</p>
 </div>
 
 <div class="part">
- <div class="ph"><h3>Part 4 · Shopping at Naachiyars</h3><span class="t">8 – 20 sec</span></div>
+ <div class="ph"><h3>Part 4 · Shopping at Naachiyars</h3><span class="t">8 – 19 sec</span></div>
  <p class="lab">Scene: quick shots, cut to the music</p>
  <table class="shots">
   <tr><td>1 sec</td><td>Store entry</td><td>Naachiyars signboard on South Masi Street. Meena, Amma and Divya walk in.</td></tr>
   <tr><td>2 sec</td><td>Her look</td><td>Meena comes out of the trial room in a light festive ready-to-wear saree (turmeric yellow or leaf green) and twirls at the mirror.</td></tr>
-  <tr><td>2 sec</td><td>Athai’s saree</td><td>Amma holds up a graceful saree and nods.</td></tr>
-  <tr><td>2 sec</td><td>Maamaa’s veshti-shirt</td><td>Amma checks the border of a veshti and shirt set.</td></tr>
-  <tr><td>2 sec</td><td>Husband’s shirt</td><td>Meena holds a shirt up at the mirror and smiles shyly.</td></tr>
-  <tr><td>2 sec</td><td>Kids’ clothes</td><td>Divya holds up a small pavadai sattai and a tiny veshti-shirt set. Both sisters laugh.</td></tr>
-  <tr><td>1 sec</td><td>Billing</td><td>Many Naachiyars bags on the billing counter.</td></tr>
+  <tr><td>1.5 sec</td><td>Athai’s saree</td><td>Amma holds up a graceful saree and nods.</td></tr>
+  <tr><td>1.5 sec</td><td>Maamaa’s veshti-shirt</td><td>Amma checks the border of a veshti and shirt set.</td></tr>
+  <tr><td>1.5 sec</td><td>Husband’s shirt</td><td>Meena holds a shirt up at the mirror and smiles shyly.</td></tr>
+  <tr><td>1.5 sec</td><td>Kids’ clothes</td><td>Divya holds up a small pavadai sattai and a tiny veshti-shirt set. Both sisters laugh.</td></tr>
+  <tr><td>2 sec</td><td>Billing + gift packing</td><td>At the billing counter, staff wrap each gift in Naachiyars Pongal gift packing. A stack of packed gifts and bags.</td></tr>
  </table>
  <p class="lab">Dialogue</p>
  <div class="dlg">
   <p class="who">Divya, when Meena twirls <span>· 1 sec</span></p>
   <p class="tam" lang="ta">அக்கா… செம!</p>
   <p class="rom">Akka… sema!</p>
-  <p class="eng">Akka… stunning!</p>
+  <p>Akka… stunning!</p>
  </div>
  <div class="dlg">
   <p class="who">Meena, at billing, to camera <span>· 1.5 sec</span></p>
   <p class="tam" lang="ta">எல்லாமே ஒரே இடத்துல!</p>
   <p class="rom">Ellaame ore idathula!</p>
-  <p class="eng">Everything in one place!</p>
+  <p>Everything in one place!</p>
  </div>
  <p class="lab">On-screen text</p>
- <p class="ost">A tick appears with each item: For her ✓ · Athai ✓ · Maamaa ✓ · Avar ✓ · Kutties ✓<br>At billing: Women · Men · Kids, all under one roof</p>
+ <p class="ost">A tick appears with each item: For her ✓ · Athai ✓ · Maamaa ✓ · Avar ✓ · Kutties ✓<br>At billing: Women · Men · Kids, all under one roof · Free Pongal gift packing</p>
 </div>
 
 <div class="part">
- <div class="ph"><h3>Part 5 · Pongal morning</h3><span class="t">20 – 27 sec</span></div>
+ <div class="ph"><h3>Part 5 · Pongal morning</h3><span class="t">19 – 26 sec</span></div>
  <p class="lab">Scene</p>
  <ul>
   <li>Thai Pongal morning at the in-laws’ house: kolam, sugarcane, the new pot on a wood fire.</li>
-  <li>Meena in her new saree, with Amma and Appa beside her. She gives the Naachiyars bags to everyone.</li>
-  <li>Athai opens her saree, Maamaa holds up his veshti, Karthik smiles at his shirt, the kids run around in their new clothes.</li>
+  <li>Meena in her new saree, with Amma and Appa beside her. She gives the gift-packed Naachiyars presents to everyone.</li>
+  <li>Athai unwraps her saree, Maamaa holds up his veshti, Karthik smiles at his shirt, the kids run around in their new clothes.</li>
   <li>The pot boils over.</li>
  </ul>
  <p class="lab">Dialogue</p>
@@ -195,13 +209,13 @@ li{margin:1px 0}
   <p class="who">Athai, touching the saree <span>· 2 sec</span></p>
   <p class="tam" lang="ta">அழகா இருக்கு மா… எங்க எடுத்தீங்க?</p>
   <p class="rom">Azhagaa irukku maa… enga edutheenga?</p>
-  <p class="eng">It’s lovely, dear… where did you get it?</p>
+  <p>It’s lovely, dear… where did you get it?</p>
  </div>
  <div class="dlg">
   <p class="who">Meena <span>· 1 sec</span></p>
   <p class="tam" lang="ta">நாச்சியார்ஸ்ல அத்தை!</p>
   <p class="rom">Naachiyars-la, Athai!</p>
-  <p class="eng">At Naachiyars, Athai!</p>
+  <p>At Naachiyars, Athai!</p>
  </div>
  <div class="dlg">
   <p class="who">Everyone, as the pot boils over <span>· 1.5 sec</span></p>
@@ -211,18 +225,79 @@ li{margin:1px 0}
 </div>
 
 <div class="part">
- <div class="ph"><h3>Part 6 · End</h3><span class="t">27 – 30 sec</span></div>
+ <div class="ph"><h3>Part 6 · The offer and end</h3><span class="t">26 – 30 sec</span></div>
  <p class="lab">Scene</p>
- <ul><li>The whole family together in one frame, in their new clothes. End card comes in.</li></ul>
- <p class="lab">Voice-over</p>
+ <ul>
+  <li>Meena turns to the camera holding her phone up, the family behind her in their new clothes.</li>
+  <li>The end card comes in for the last 1.5 seconds.</li>
+ </ul>
+ <p class="lab">Dialogue</p>
  <div class="dlg">
-  <p class="who">Meena’s voice <span>· 3 sec</span></p>
-  <p class="tam" lang="ta">தலை பொங்கல் ஷாப்பிங்கா? எல்லாருக்கும் ஒரே இடம், நாச்சியார்ஸ்.</p>
-  <p class="rom">Thalai Pongal shopping-aa? Ellaarukkum ore idam, Naachiyars.</p>
-  <p class="eng">Thalai Pongal shopping? One place for everyone: Naachiyars.</p>
+  <p class="who">Meena, to camera, holding up the phone <span>· 2.5 sec</span></p>
+  <p class="tam" lang="ta">இந்த ரீலை பில்லிங்ல காட்டுங்க… கிஃப்ட் பேக்கிங் ஃப்ரீ!</p>
+  <p class="rom">Indha Reel-a billing-la kaattunga… gift packing free!</p>
+  <p>Show this Reel at billing… gift packing is free!</p>
+ </div>
+ <div class="dlg">
+  <p class="who">Voice-over, on the end card <span>· 1.5 sec</span></p>
+  <p class="tam" lang="ta">நாச்சியார்ஸ். எல்லாருக்கும் ஒரே இடம்.</p>
+  <p class="rom">Naachiyars. Ellaarukkum ore idam.</p>
+  <p>Naachiyars. One place for everyone.</p>
  </div>
  <p class="lab">End card</p>
- <p class="ost">Naachiyars logo · Women · Men · Kids · Pongal collection now in store<br>125–126 South Masi Street, Madurai</p>
+ <p class="ost">Naachiyars logo<br>Women · Men · Kids · Pongal collection now in store<br><span class="offer">Show this Reel at billing: FREE Pongal gift packing</span><br>Sarees from ₹____ · Offer till 14 January<br>125–126 South Masi Street, Madurai · Open ____ to ____</p>
+</div>
+
+<div class="end"><b>Total: 30 seconds · 6 parts · 11 short dialogue lines.</b> The brand name is heard 3 times, and the offer is said by Meena and shown on screen twice, so viewers know exactly why to visit.</div>
+
+<div class="pb"></div>
+<h2 style="margin-top:0">15-second version</h2>
+<p style="margin-bottom:8px">Made from the same footage, so <b>no extra shooting is needed</b>. Use it for people who have not seen Naachiyars before, and in the last week before Pongal.</p>
+<table class="prod">
+ <thead><tr><th>Time</th><th>What plays</th></tr></thead>
+ <tbody>
+  <tr><td>0 – 2 sec</td><td>Part 1: Meena, “Beero full-aa kalyaana pattu… Thalai Pongal-ukku different-aa onnum illaiye!”</td></tr>
+  <tr><td>2 – 4 sec</td><td>Part 2: Amma, “Adhoda, sambandhi veetla ellaarukkum pudhu thuni edukkanum!”</td></tr>
+  <tr><td>4 – 5 sec</td><td>Part 3: Divya, “Naachiyars!”</td></tr>
+  <tr><td>5 – 10 sec</td><td>Part 4: her look, Athai’s saree, Maamaa’s veshti, the shirt, the kids’ clothes, one quick shot each with ticks; end on gift packing at billing</td></tr>
+  <tr><td>10 – 12 sec</td><td>Part 5: Athai, “Enga edutheenga?” Meena, “Naachiyars-la, Athai!”</td></tr>
+  <tr><td>12 – 15 sec</td><td>Part 6: Meena, “Indha Reel-a billing-la kaattunga… gift packing free!” and the end card</td></tr>
+ </tbody>
+</table>
+
+<h2>Second opening, for testing</h2>
+<p>Also made from the same footage. Run it alongside the main version in the first week; keep the one that more people watch to the end.</p>
+<div class="part" style="margin-top:8px">
+ <div class="ph"><h3>Opening B · The payoff first</h3><span class="t">adds 2 sec before Part 1</span></div>
+ <ul>
+  <li>Start with Athai’s shot from Part 5: “Azhagaa irukku maa… enga edutheenga?”</li>
+  <li>Freeze the frame. On-screen text: <span class="ost">“Where did I get it? Rewind 2 weeks.”</span></li>
+  <li>Then play the full 30-second Reel from Part 1. Total: 32 seconds.</li>
+ </ul>
+</div>
+
+<div class="pb"></div>
+<h2 style="margin-top:0">Ad copy and Instagram caption</h2>
+<div class="copy"><b>Instagram caption (for the collab post)</b>
+<p class="cap">Thalai Pongal-ku enna podradhu? Beero full-aa kalyaana pattu… aanaa different-aa onnum illa!
+En Pongal look-um, Athai, Maamaa, avar, kutties ellaarukkum gifts-um: ellaam ore idathula, Naachiyars-la.
+
+Indha Reel-a billing-la kaattunga: Pongal gift packing FREE (till 14 Jan).
+Naachiyars, 125–126 South Masi Street, Madurai
+
+#ThalaiPongal #Pongal2027 #Madurai #MaduraiShopping #PongalShopping #Naachiyars</p></div>
+<div class="two">
+ <div>
+  <div class="copy"><b>Ad text 1</b>Nothing new for Thalai Pongal? Your look and the whole family’s gifts at Naachiyars. Show this Reel: free gift packing.</div>
+  <div class="copy"><b>Ad text 2</b>Thalai Pongal shopping for the whole family, one store. Show this Reel at billing for free Pongal gift packing. Naachiyars.</div>
+  <div class="copy"><b>Ad text 3</b>Women, men, kids: the whole Thalai Pongal list in one trip. Show this Reel for free gift packing. Naachiyars, Madurai.</div>
+ </div>
+ <div>
+  <div class="copy"><b>Headline 1</b>Show this Reel: free gift packing</div>
+  <div class="copy"><b>Headline 2</b>Thalai Pongal? One place for everyone.</div>
+  <div class="copy"><b>Headline 3</b>Women. Men. Kids. One store.</div>
+  <div class="copy"><b>Button</b>Get Directions (to 125–126 South Masi Street)</div>
+ </div>
 </div>
 
 <div class="pb"></div>
@@ -240,13 +315,13 @@ li{margin:1px 0}
   <tr><td>Kids</td><td>Veshti and shirt set, boy 3–5 years</td><td>Little boy</td></tr>
  </tbody>
 </table>
-<p style="margin-top:6px;color:#74545a">Please keep these pieces in stock until 14 January, so customers who come in asking for “the saree from the ad” can find it.</p>
+<p style="margin-top:6px;color:#74545a">Keep these pieces in stock until 14 January, so customers who ask for “the saree from the Reel” can find it.</p>
 
 <div class="two" style="margin-top:14px">
  <div class="box"><h3>Locations (3)</h3>
   <ul><li>A bedroom with a wardrobe (Parts 1–3)</li><li>Naachiyars store, before opening time (Part 4)</li><li>A house front with space for kolam, sugarcane and the Pongal pot on a wood fire (Parts 5–6)</li></ul></div>
  <div class="box"><h3>Props</h3>
-  <ul><li>8–10 wedding silk sarees in boxes</li><li>A folded paper list</li><li>10 or more Naachiyars shopping bags</li><li>Sugarcane, clay pot, wood-fire stove, kolam, turmeric plant, rice and jaggery</li><li>A Naachiyars Pongal collection Reel on Instagram, to show on Divya’s phone (Part 3)</li></ul></div>
+  <ul><li>8–10 wedding silk sarees in boxes</li><li>A folded paper list</li><li>10 or more Naachiyars bags and the Pongal gift packing</li><li>Sugarcane, clay pot, wood-fire stove, kolam, turmeric plant, rice and jaggery</li><li>A Naachiyars Pongal collection Reel on Instagram, to show on Divya’s phone (Part 3)</li></ul></div>
 </div>
 
 <div class="box" style="margin-top:14px"><h3>Simple shooting tips</h3>
@@ -259,7 +334,42 @@ li{margin:1px 0}
  </ul>
 </div>
 
-<div class="end"><b>Total: 30 seconds · 6 parts · 10 short dialogue lines.</b> Brand name is heard 3 times (Part 3, Part 5, Part 6) and seen from second 6.</div>
+<div class="box" style="margin-top:14px"><h3>Naachiyars to confirm before the shoot</h3>
+ <ol>
+  <li><b>The offer:</b> free Pongal gift packing for anyone who shows the Reel, 1 to 14 January. If you want more footfall, add a family offer too (for example, a discount on 4 or more pieces); we will add it to the end card.</li>
+  <li><b>Starting saree price</b> for the end card: “Sarees from ₹____”.</li>
+  <li><b>Store timings</b> for the end card.</li>
+  <li><b>Gift packing material</b> ready at billing, and billing staff told about the offer.</li>
+  <li><b>The 6 pieces</b> above, in stock until 14 January.</li>
+  <li><b>Store access</b> before opening time on the shoot day.</li>
+  <li><b>A Pongal collection Reel</b> posted on Naachiyars’ Instagram before the shoot.</li>
+  <li><b>Logo files.</b></li>
+ </ol>
+</div>
+
+<div class="pb"></div>
+<h2 style="margin-top:0">Walk-in tracker</h2>
+<p>Print this page and keep it at the billing counter. Each time a customer shows the Reel: give free gift packing, and add a mark for that day. This shows how many people the Reel brought into the store.</p>
+<table class="track">
+ <thead><tr><th>Date</th><th>Customers who showed the Reel</th><th>Total bill value (₹)</th><th>Staff name</th></tr></thead>
+ <tbody>
+  <tr><td>Fri 1 Jan</td><td></td><td></td><td></td></tr>
+  <tr><td>Sat 2 Jan</td><td></td><td></td><td></td></tr>
+  <tr><td>Sun 3 Jan</td><td></td><td></td><td></td></tr>
+  <tr><td>Mon 4 Jan</td><td></td><td></td><td></td></tr>
+  <tr><td>Tue 5 Jan</td><td></td><td></td><td></td></tr>
+  <tr><td>Wed 6 Jan</td><td></td><td></td><td></td></tr>
+  <tr><td>Thu 7 Jan</td><td></td><td></td><td></td></tr>
+  <tr><td>Fri 8 Jan</td><td></td><td></td><td></td></tr>
+  <tr><td>Sat 9 Jan</td><td></td><td></td><td></td></tr>
+  <tr><td>Sun 10 Jan</td><td></td><td></td><td></td></tr>
+  <tr><td>Mon 11 Jan</td><td></td><td></td><td></td></tr>
+  <tr><td>Tue 12 Jan</td><td></td><td></td><td></td></tr>
+  <tr><td>Wed 13 Jan</td><td></td><td></td><td></td></tr>
+  <tr><td>Thu 14 Jan</td><td></td><td></td><td></td></tr>
+  <tr class="tot"><td>Total</td><td></td><td></td><td></td></tr>
+ </tbody>
+</table>
 
 </body>
 </html>
