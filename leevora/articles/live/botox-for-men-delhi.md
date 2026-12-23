@@ -32,7 +32,7 @@ Be a little careful with how much weight you put on that. A 2013 review went thr
 
 ## What that does to the bill
 
-Five Delhi clinics print a price per unit. When we checked on 23 December 2026 it ran from ₹250 to ₹700.
+Five Delhi clinics print a price per unit. When we checked on 23 December 2026 it ran from ₹250 to ₹700. Some of those are estimates for the city, and none of them is ours.
 
 :::compare
 | | At ₹250 a unit | At ₹700 a unit |
@@ -45,9 +45,9 @@ If the quote you are given matches your wife's, ask whether it is for her dose. 
 
 ## Rested, and nobody asks
 
-The men who worry about this are usually worried about one thing, which is looking as though they had something done. Two things cause it. The first is a forehead that has stopped moving. You avoid it by keeping the amount there modest, and by saying out loud that you want to be able to raise your eyebrows. The second is the eyebrow itself. Lifted into an arch, it changes a man's face, and a 2015 review of male aesthetics warns that poor technique can make a man's features look feminine. Tell the doctor you want your brows left where they are. Then raise them, frown and smile while you are being looked at, because a plan made from a still face is a guess. If you are unsure, start small. More can be added two weeks later, and none can be taken out.
+The men who worry about this are usually worried about one thing, which is looking as though they had something done. Two things cause it. The first is a forehead that has stopped moving. You avoid it by keeping the amount there modest, and by saying out loud that you want to be able to raise your eyebrows. The second is the eyebrow itself. Lifted into an arch, it changes a man's face, and a 2015 review of male aesthetics warns that poor technique can make a man's features look feminine. Tell the doctor you want your brows left where they are. Then raise them, frown and smile while you are being looked at, because a plan made from a still face is a guess. If you are unsure, start small. The doctor can add a little at a two-week check, and none can be taken out.
 
-It also has limits. Botox relaxes muscle. It won't fill a hollow under the eye, lift a loose jaw or do anything for lines that are there when your face is at rest. For the first of those, read [dark circles or under-eye hollows](/journal/dark-circles-or-under-eye-hollows/).
+It also has limits. Botox relaxes muscle. It won't fill a hollow under the eye or lift a loose jaw, and it does less for lines that are already there when your face is at rest. For the first of those, read [dark circles or under-eye hollows](/journal/dark-circles-or-under-eye-hollows/).
 
 ## Gym, helmet, shave
 
@@ -57,13 +57,15 @@ The instructions afterwards are short, and they were not written with a Delhi we
 - Come by car or metro. For 12 hours nothing should press on the area, and that includes a helmet, a tight cap and a face-down massage.
 - Shave before you come, so you aren't rubbing your face that evening.
 - Don't lie down for three to four hours. An afternoon appointment is easier than a late one.
-- Leave a week before a shoot or a speech. If you bruise, that is about how long it takes to go, and two weeks is how long the result takes to settle.
+- Leave four weeks before a shoot or a speech, and three months if it is your first time. A bruise takes about a week to go, and the result two weeks to settle.
 
-An eyelid can droop for a while. On the maker's label it is about three in a hundred people treated for frown lines, and it wears off. If swallowing, speaking or breathing becomes difficult, even weeks later, go to a hospital.
+An eyelid can droop for a while. On the maker's label, at the 20-unit dose, it happened to about three in a hundred people treated for frown lines, and it wears off. If swallowing, speaking or breathing becomes difficult, even weeks later, go to a hospital.
+
+Before any of this, tell the doctor if you have a muscle or nerve condition, have ever reacted badly to a botulinum toxin, take blood thinners, or have an infection where the needle would go.
 
 ## Who will know
 
-Your booking asks for a name, a number, a time and the service. It does not ask about your skin or your health. The details are seen by the front desk, the clinic manager and the person who sees you, and they are never sold. An assistant can reserve for you as long as you have agreed to it. Ask them to give the number you want us to call.
+Your booking asks for a name, a number, a time and the service. It does not ask about your skin or your health. There is no Botox option on it either, so pick "Skin consultation" and say the rest in the room. The details are seen by the front desk, the clinic manager and the person who sees you, and they are never sold. An assistant can reserve for you as long as you have agreed to it. Ask them to give the number you want us to call.
 
 We are open every day until 8 pm, and there is parking below the building.
 
@@ -83,7 +85,7 @@ We are open every day until 8 pm, and there is parking below the building.
 It can, if too much goes into the forehead or if the eyebrows are lifted. Ask to keep some movement and to have your brows left level.
 
 ### How many units does a man need?
-For frown lines, the one trial that tested several doses on men suggests at least 40 units. The label dose is 20. Your own number depends on how strong the muscle is.
+For frown lines, the trial that tested several doses on men suggests at least 40 units. The label dose is 20. Those are units of the Botox brand, and other brands count differently. Your own number depends on how strong the muscle is, and the doctor decides it.
 
 ### Can I go to the gym after Botox?
 Give it 24 hours. Some doctors allow it after two hours, but the longer wait only costs you one workout.

@@ -31,7 +31,7 @@ By the time most people ask this question they have already spent money. There w
 |---|---|---|
 | Dermatologist | A medical doctor with a further degree in skin, hair and nails | First, for almost any hair loss |
 | Another registered doctor | Can examine you, order blood tests and prescribe | To look for a cause, and to hear whether you need a specialist |
-| Transplant surgeon | Moves hair from one part of your scalp to another | Once the cause has a name and you've been told a transplant suits it |
+| Transplant surgeon | A doctor, ideally trained in dermatology or plastic surgery, who moves hair from one part of your scalp to another | Once the cause has a name and you've been told a transplant suits it |
 | Trichologist | Trained in hair and scalp, usually not a doctor | For hair-care advice, after a doctor has ruled out disease |
 | Salon | Cuts, colour, a hair spa | For how your hair looks and feels, not for why it is falling |
 :::
@@ -40,7 +40,7 @@ By the time most people ask this question they have already spent money. There w
 
 India has no medical degree called trichology. Some courses are taken by post or online, and dermatologists here complain of people who call themselves specialists after a week or two. Even Britain's Institute of Trichologists, which has trained them since 1902, says plainly that its members are not medically qualified and refer people to doctors for blood tests, biopsies and prescriptions. Plenty of them are good at what they do. But if your hair is falling because of your thyroid, or because something is inflaming the scalp, you need a person who is allowed to test for it and treat it.
 
-To complicate things, some Delhi doctors put "trichologist" on the board as well, because that is the word people search for. So don't argue about titles. Ask one question: are you a registered doctor, and what is your registration number? A doctor will simply tell you. Then type the number into the [Delhi Medical Council's register](https://online.delhimedicalcouncil.org/smrSearch). It shows the name and the date the registration runs to. That search works by number, so a name alone won't get you there.
+To complicate things, some Delhi doctors put "trichologist" on the board as well, because that is the word people search for. So don't argue about titles. Ask one question: are you a registered doctor, and what is your registration number? A doctor will simply tell you. Then look them up in the [national register](https://www.nmc.org.in/information-desk/indian-medical-register/), which you can search by name or by number, and see that the number, the council and the degree match what you were told. If you can't find them, ask to see the certificate.
 
 ## What kind of falling is it?
 
@@ -54,7 +54,9 @@ You can narrow it down before you see anyone.
 
 **Hair going from a spot that burns, itches, scabs or oozes.** Don't wait on this one. Some of these conditions scar the root, and hair does not grow back from a scar. Caught very early, medicine can sometimes stop it before the root is lost.
 
-One more, because it is so easy to put right: a tight ponytail or bun, worn every day for years, can thin the hairline for good.
+One more, because it is so easy to prevent: a tight ponytail or bun, worn every day for years, can thin the hairline for good.
+
+A new medicine can also make hair fall. Don't stop it on your own. Ask the doctor who gave it to you.
 
 ## What a good first appointment is like
 
@@ -62,7 +64,7 @@ The doctor asks when it started and whether it came on quickly. They ask about y
 
 At the end you should be able to say what you have. If you walk out with a package and no name for the problem, you have been to a sales meeting.
 
-Three things make the appointment better. Bring any blood reports from the past year. Bring the products you use, or photos of the labels. And find a picture of yourself from two years ago with your parting showing, because your phone remembers your hairline better than you do.
+Three things make the appointment better. Bring any blood reports from the past year. Bring the products you use, or photos of the labels, and say if you take biotin, because it can throw off a thyroid test. And find a picture of yourself from two years ago with your parting showing, because your phone remembers your hairline better than you do.
 
 ## How it works here
 
@@ -75,7 +77,7 @@ You have just read an article telling you to check, so check us as well. Ask for
 
 ## Before you pay for sessions
 
-Britain's NHS gives its patients one line of advice on this: see a doctor about the cause before you think about a commercial hair clinic. We are a clinic that offers PRP and GFC, and we agree with it. Those treatments are for thinning hair of the pattern type. They won't correct low iron or calm an inflamed scalp. If somebody recommends a number of sessions before looking at your head, you have learned what you needed to know about them. When you do get to that stage, [this comparison of PRP and GFC](/journal/prp-or-gfc-hair-treatment-delhi/) has the trial results and what Delhi clinics charge.
+Britain's NHS gives its patients one line of advice on this: see a doctor about the cause before you think about a commercial hair clinic. We are a clinic that offers PRP and GFC, and we agree with it. Those treatments are for thinning hair of the pattern type. They won't correct low iron or calm an inflamed scalp. If somebody recommends a number of sessions before looking at your head, you have learned what you needed to know about them. When you do get to that stage, [this comparison of PRP and GFC](/journal/prp-or-gfc-hair-treatment-delhi/) has the trial results and what Delhi clinics print.
 
 :::faq
 ### Is a dermatologist or a trichologist better for hair fall?
@@ -102,4 +104,6 @@ Sabse pehle dermatologist ko, yaani skin aur baalon ke doctor ko. Agar gol patch
 - Institute of Trichologists, UK. [Frequently asked questions](https://www.trichologists.org.uk/faqs). Accessed 23 December 2026.
 - Cleveland Clinic. [Scarring alopecia](https://my.clevelandclinic.org/health/diseases/24582-scarring-alopecia). Last updated January 2023. Accessed 23 December 2026.
 - DermNet. [Alopecia areata](https://dermnetnz.org/topics/alopecia-areata). May 2022. Accessed 23 December 2026.
+- American Thyroid Association. [Biotin and thyroid blood tests](https://www.thyroid.org/patient-thyroid-information/ct-for-patients/december-2018/vol-11-issue-12-p-3-4/). December 2018. Accessed 23 December 2026.
+- National Medical Commission. [Indian Medical Register](https://www.nmc.org.in/information-desk/indian-medical-register/). Searched 23 December 2026.
 :::

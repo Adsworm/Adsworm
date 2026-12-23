@@ -1,5 +1,5 @@
 ---
-title: "Botox cost in Delhi: real prices and how long it lasts"
+title: "Botox cost in Delhi: printed prices and how long it lasts"
 description: "What six Delhi clinics print for Botox per unit, per area and for the upper face, how long it lasts, and what a full year of it costs before you book."
 slug: "botox-cost-in-delhi"
 tag: "Skin"
@@ -8,7 +8,7 @@ crumb: "Botox cost in Delhi"
 readTime: "6 min read"
 date: "2026-12-23"
 dateLong: "23 December 2026"
-inShort: "Six Delhi clinics that publish Botox prices put it at ₹250 to ₹700 a unit, ₹5,000 to ₹21,000 for one area, and ₹14,000 to ₹35,000 for the forehead, frown and crow's feet together. It starts to work in two to four days, is complete in about two weeks and lasts three to four months, so a year means three or four visits."
+inShort: "For Botox, six Delhi clinics between them print ₹250 to ₹700 a unit, ₹5,000 to ₹21,000 for one area, and ₹14,000 to ₹35,000 for the forehead, frown and crow's feet together. It starts to work in two to four days, is complete in about two weeks and lasts three to four months, so a year means three or four visits."
 cover: "H27"
 card: "H27"
 waText: "Hello Leevora Aesthetics, I was reading your journal and have a question."
@@ -43,7 +43,7 @@ These figures come from the clinics' own websites. Some are that clinic's rate a
 
 ## Why the same forehead is ₹5,000 here and ₹21,000 there
 
-Two numbers are being multiplied: the price of a unit and how many units you need. A strong frown takes more than a faint one. The maker's own label in the United States uses 20 units for frown lines, 24 for crow's feet, and 40 when the forehead and the frown are treated together, so all three areas come to 64. At ₹250 to ₹700 a unit, that is roughly ₹16,000 to ₹45,000. The clinics' own prices for the set sit a little under that. So if someone offers you all three areas for far less than ₹14,000, the lowest figure we found, there is a simple question to ask: how many units is that, and of which brand?
+Two numbers are being multiplied: the price of a unit and how many units you need. A strong frown takes more than a faint one. The maker's own label in the United States uses 20 units for frown lines, 24 for crow's feet, and 40 when the forehead and the frown are treated together, so all three areas come to 64. At ₹250 to ₹700 a unit, that is roughly ₹16,000 to ₹45,000. The clinics' own prices for the set sit under that, at ₹14,000 to ₹35,000. So if someone offers you all three areas for far less than ₹14,000, the lowest in the table, there is a simple question to ask: how many units is that, and of which brand?
 
 The brand matters because units are not like millilitres. The same label says its units cannot be converted into the units of any other product. A ₹300 unit of one and a ₹500 unit of another are two different things, and neither is automatically the bargain. Ask for the name on the box and the number going into you. Then ask to see the box.
 
@@ -56,7 +56,7 @@ The first bill is the small one. The effect fades in three to four months, so ke
 - One area at ₹5,000 to ₹21,000 a visit is ₹15,000 to ₹84,000 a year.
 - All three upper-face areas at ₹14,000 to ₹35,000 a visit is ₹42,000 to ₹1,40,000 a year.
 
-You are free to stop at any point. The muscles start moving again and the lines come back as they were. That makes Botox one of the easier things to try once and then think about.
+Tax may come on top, so ask. You are free to stop at any point: the muscles start moving again and the lines come back as they were. That makes Botox one of the easier things to try once and then think about.
 
 ## When it shows, and when it goes
 
@@ -69,7 +69,7 @@ Months 3 to 4 :: Movement returns, a little at a time.
 
 ## How to avoid the frozen look
 
-If you are nervous about this, you probably have a particular face in mind: somebody at a party whose forehead stayed perfectly still while they laughed. That look comes from the amount and from where it was put. The useful thing to know is that the decision only runs one way. More can be added at the two-week visit. None can be taken out, and you wait about three months for it to wear off. So the first time, ask for less than you could have. Say which expressions you want to keep. Raise your eyebrows, frown and smile while the doctor watches, because the plan should come from how your face moves and not from how it looks in a photograph. Then go back in two weeks and decide together whether it needs anything else.
+If you are nervous about this, you probably have a particular face in mind: somebody at a party whose forehead stayed perfectly still while they laughed. That look comes from the amount and from where it was put. The useful thing to know is that the decision only runs one way. The doctor can add a little at the two-week visit. None can be taken out, and you wait about three months for it to wear off. So the first time, ask for less than you could have. Say which expressions you want to keep. Raise your eyebrows, frown and smile while the doctor watches, because the plan should come from how your face moves and not from how it looks in a photograph. Then go back in two weeks and decide together whether it needs anything else. After that, leave about three months before the next round.
 
 The side effect to ask about is a drooping eyelid. In the maker's trials for frown lines it happened to 13 of 405 people, about three in a hundred, and to none of the 130 who had a dummy injection. It passes, though weakness of this kind can hang around for up to 12 weeks. A bruise, if you get one, takes about a week.
 
@@ -94,7 +94,7 @@ The American Academy of Dermatology is blunt on this: never at a party, in a sal
 
 :::faq
 ### How much is one unit of Botox in Delhi?
-₹250 to ₹700, going by the five clinics that print a unit price. We checked their websites on 23 December 2026. Always ask how many units are planned, because the unit price alone tells you very little.
+₹250 to ₹700, going by the five clinics that print a unit price. We checked their websites on 23 December 2026. Some of these are estimates for the city, and none is our price. Always ask how many units are planned, because the unit price alone tells you very little.
 
 ### How many units does a forehead need?
 The maker's label uses 40 units for the forehead and frown lines together, 20 in each. Delhi clinics print anything from 10 to 30 for the forehead alone. Your doctor sets the number after watching the muscles work. [Men usually need more](/journal/botox-for-men-delhi/).
@@ -103,13 +103,13 @@ The maker's label uses 40 units for the forehead and frown lines together, 20 in
 Most people feel very little. Some describe a pinch or a sting.
 
 ### Who should not have Botox?
-Anyone who is pregnant or breastfeeding, or who has a condition that weakens the muscles, such as myasthenia gravis. Wait if there is an infection where the needle would go. Tell the doctor about blood thinners and any antibiotics you are taking.
+Anyone who is pregnant or breastfeeding, who has a condition that weakens the muscles, such as myasthenia gravis, or who has ever reacted badly to a botulinum toxin. Wait if there is an infection where the needle would go. Tell the doctor about blood thinners and any antibiotics you are taking.
 
 ### Should I choose Botox or fillers?
 Botox relaxes a muscle, so it suits lines that appear when you move. [Fillers](/skin/dermal-fillers/) add volume where a face has lost it. Some people need one, some both, and some neither.
 
 ### Botox ka asar kitne din rehta hai?
-Aam taur par 3 se 4 mahine. Asar 2 se 4 din mein dikhna shuru hota hai aur poora result lagbhag 2 hafte mein aata hai. Uske baad muscles dheere dheere pehle jaisi chalne lagti hain.
+Aam taur par 3 se 4 mahine. Asar 2 se 4 din mein dikhna shuru hota hai aur poora result lagbhag 2 hafte mein aata hai. 3 se 4 mahine baad muscles dheere dheere pehle jaisi chalne lagti hain.
 :::
 
 :::sources

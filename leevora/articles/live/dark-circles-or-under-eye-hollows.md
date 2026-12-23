@@ -8,7 +8,7 @@ crumb: "Dark circles or hollows"
 readTime: "6 min read"
 date: "2026-12-23"
 dateLong: "23 December 2026"
-inShort: "A dark circle is colour in the skin. A hollow is a shadow. Face a bright window: a shadow fades and colour stays. That decides the treatment. Sunscreen, creams and gentle peels work on colour, while a filler works on a hollow. A filler won't lighten brown skin, and no cream fills a dip. Many people have a little of both."
+inShort: "A dark circle is colour in the skin. A hollow is a shadow. Face a bright window: a shadow fades and colour stays. That decides the treatment. Sunscreen, creams and gentle peels can help with colour, and a filler can help with a hollow. A filler won't lighten brown skin, and no cream fills a dip. Many people have a little of both."
 cover: "H46"
 card: "H46"
 waText: "Hello Leevora Aesthetics, I was reading your journal and have a question."
@@ -47,7 +47,7 @@ Doctors use the light test and the stretch test too, with better light and more 
 | A bag | A bulge with a shadow under it, often worse in the morning | An extra pillow and less swelling. If it is fat, surgery | Creams |
 :::
 
-If you're Indian, colour is the likeliest answer. When skin doctors in Gujarat examined 200 people with dark circles, about three in four had one of the two pigment types. Nearly two-thirds had it in the family. A third had a habit of rubbing their eyes, and 40 per cent weren't sleeping enough. So before you spend on anything, deal with whatever makes you rub: the dust allergy, the lens that irritates, the eye make-up that stings.
+If you're Indian, colour is the likeliest answer. When skin doctors in Gujarat examined 200 people with dark circles, about three in four had one of the two pigment types. Nearly two-thirds had it in the family. A third had a habit of rubbing their eyes, and 40 per cent weren't sleeping enough. Half were anaemic on a blood test, so ask a doctor whether you need one. Lids that stay puffy can come from a thyroid problem. And before you spend on anything, deal with whatever makes you rub: the dust allergy, the lens that irritates, the eye make-up that stings.
 
 And if it runs in your family, lower your target from "gone" to "lighter". Even specialists call dark circles difficult to treat.
 
@@ -57,12 +57,14 @@ Sunscreen every morning is dull advice, and it still comes before any cream. Aft
 
 ## If it is a hollow
 
-A dip can be filled with hyaluronic acid, the gel used in most fillers. It is not a small decision. Reviewers in Britain put the under-eye among the high-risk places to inject, higher than lips. The American regulator advises against having fillers injected around the eyes, although in 2021 it did approve one product for under-eye hollows in adults over 21. In its maker's trial of 140 people, nearly three in four still looked better a year later. More than half had some reaction where the needle went in, and most of those were gone within a week.
+A dip can be filled with hyaluronic acid, the gel used in most fillers. It is not a small decision. Reviewers in Britain put the under-eye among the high-risk places to inject, higher than lips. The American regulator advises against having fillers injected around the eyes, although since 2021 it has approved a few products for under-eye hollows in adults. In the first maker's trial, 69 of the 94 treated people checked a year later still looked better. More than half had some reaction where the needle went in, and most of those were gone within a week.
 
 The danger is rare and serious. If filler gets into a blood vessel it can cut off the supply to the skin or to the eye, and people have lost their sight. This is why the person matters more than the price, and why three questions belong before the needle. Who is injecting, and what is their registration number? Do you keep hyaluronidase here, the enzyme that dissolves the gel in an emergency? Is this product approved for use under the eye?
 
+Tell the doctor if you are pregnant or breastfeeding, and about past fillers, allergies (numbing medicine included), a bleeding problem, blood thinners, scars that grow thick and any skin infection.
+
 :::note blush !Go straight to a hospital
-Sudden pain, blurred or lost vision, or skin that turns white or blotchy during or after a filler is an emergency. Do not wait to see whether it settles.
+Unusual pain, any change in vision, skin that turns white, grey, blue or blotchy, trouble speaking or breathing, a drooping face, or weakness on one side. After a filler any of these is an emergency, even if it starts days later or doesn't hurt. Don't wait to see whether it settles.
 :::
 
 A bag is a poor case for filler, because it adds volume to a place that already has too much. Ask for a frank opinion on that before you agree.
@@ -71,17 +73,17 @@ A bag is a poor case for filler, because it adds volume to a place that already 
 
 We read three clinics' own pages on 23 December 2026.
 
-- Under-eye filler: ₹18,000 to ₹45,000 at a clinic in Greater Kailash, and ₹22,000 to ₹35,000 a syringe at one in Hauz Khas. Another in Hauz Khas puts fillers in general at ₹18,000 to ₹35,000 a syringe.
-- Under-eye peels: ₹1,500 to ₹5,000 a session.
-- Laser for pigment: ₹3,000 to ₹12,000 a session.
+- Under-eye filler: ₹18,000 to ₹45,000 at a clinic in Greater Kailash, and ₹22,000 to ₹35,000 at one in Hauz Khas. Another in Hauz Khas puts fillers in general at ₹18,000 to ₹35,000 a syringe, as a Delhi average.
+- Under-eye peels: ₹1,500 to ₹5,000 a session at the Greater Kailash clinic.
+- Laser for pigment: ₹3,000 to ₹12,000 a session at the same clinic.
 
-Notice how far apart those are. If what you have is colour, a filler is the dearest way of not treating it. Hyaluronic acid also wears off, usually within six to twelve months, so count that in.
+None of these is our price. Notice how far apart they are, though. If what you have is colour, a filler is the dearest way of not treating it. Hyaluronic acid also wears off, usually within six to twelve months, so count that in.
 
 ## What we would do first
 
-Look at you in proper light and tell you which of the four it is. Dermal fillers here are done by a doctor only, and pigmentation starts with a consultation too. You may leave with a sunscreen, a routine and nothing booked. If it needs a different kind of doctor, such as an eye surgeon for bags, you'll be told plainly.
+Look at you in proper light and tell you which of the four seems most likely. Dermal fillers here are done by a doctor only, and pigmentation starts with a consultation too. You may leave with a sunscreen, a routine and nothing booked. If it needs a different kind of doctor, such as an eye surgeon for bags, you'll be told plainly.
 
-:::cta Not sure what the mirror told you? A doctor can tell you in one visit. The consultation has no fee.
+:::cta Not sure what the mirror told you? Let a doctor take a proper look. The consultation has no fee.
 :::
 
 :::faq

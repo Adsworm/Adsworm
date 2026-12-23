@@ -1,6 +1,6 @@
 ---
 title: "PRP or GFC for hair: which works, and the cost in Delhi"
-description: "PRP or GFC for thinning hair? What the head-to-head trial found, what seven Delhi clinics charge per session, and when neither is the right place to start."
+description: "PRP or GFC for thinning hair? What the head-to-head trial found, what seven Delhi clinics print per session, and when neither is the right place to start."
 slug: "prp-or-gfc-hair-treatment-delhi"
 tag: "Hair"
 h1: "PRP or GFC for thinning hair, and what each costs in Delhi"
@@ -14,7 +14,7 @@ card: "H65"
 waText: "Hello Leevora Aesthetics, I was reading your journal and have a question."
 ref: "PVG"
 filterTags: "hair"
-excerpt: "What the head-to-head trial found, what seven Delhi clinics charge, and when to choose neither."
+excerpt: "What the head-to-head trial found, what seven Delhi clinics print, and when to choose neither."
 related: ["/hair/prp/", "/hair/gfc/", "/hair/"]
 keepReading:
   - {slug: "which-doctor-for-hair-loss-delhi", tag: "Hair", title: "Which doctor should you see for hair loss in Delhi?"}
@@ -36,11 +36,11 @@ Both start the same way, with a blood sample from your arm. For PRP it is spun u
 
 In 2026 doctors in India published a trial of 44 people with pattern hair loss. One group had GFC and the other had PRP, once a month for three months. Everyone used minoxidil as well. Measured as thick hairs against fine ones, the GFC group improved by about 39 per cent and the PRP group by about 41. That is a draw. The real gap was in comfort: people scored the pain at 2 with GFC and 6 with PRP.
 
-Now the small print, because a salesperson won't read it to you. Forty people finished. The company that makes the GFC kit supplied the kits. And no group used minoxidil on its own, so the trial can't tell anyone how much of the improvement came from the injections. A review of ten studies published the same year ended by saying that no firm conclusion could be drawn about one being better than the other.
+Now the small print, because a salesperson won't read it to you. Forty people finished. The company that makes the GFC kit supplied the kits. And no group used minoxidil on its own, so the trial can't tell anyone how much of the improvement came from the injections. A review of ten studies published the same year noted that several small ones leaned towards GFC, and still ended by saying that no firm conclusion could be drawn about one being better than the other.
 
 PRP has the longer record. Fourteen trials with 431 people have set it against a dummy injection, and on average it added about 28 hairs in every square centimetre. Only a little over half of those trials found a clear difference, though, and the reviewers called the evidence weak. "It may well help, and nobody can promise it" is a fair summary of PRP. For GFC the honest version is "it looks similar, and we know less".
 
-## What Delhi clinics charge
+## What Delhi clinics print
 
 We read the websites of seven clinics on 23 December 2026.
 
@@ -56,13 +56,17 @@ We read the websites of seven clinics on 23 December 2026.
 | Hauz Khas | ₹12,000 to ₹15,000 | ₹15,000 to ₹18,000 |
 :::
 
-Look at the first row and the last. The same two treatments cost four times as much a few kilometres apart, and one clinic charges the same for both. No trial explains that gap. The kit, the rent and the time you get with the doctor do, and only one of those three is worth paying for.
+Clinic C in Rajouri Garden and the one in Greater Kailash give theirs as estimates. None of these prices is ours.
 
-Count the course as well as the session. The usual plan is one a month for three months, then a top-up every three to six months. That makes four to six sessions in the first year. At ₹4,000 each it is ₹16,000 to ₹24,000. At ₹18,000 it is ₹72,000 to ₹1,08,000, and you should know that before the first one.
+Look at the first row and the last. The same two treatments cost three to four and a half times as much in another part of the city, and one clinic charges the same for both. No trial explains that gap. The kit, the rent and the time you get with the doctor do, and only one of those three is worth paying for.
+
+Count the course as well as the session. The usual published plan is one a month for three months, then a top-up every three to six months. That makes four to six sessions in the first year. At ₹4,000 each it is ₹16,000 to ₹24,000. At ₹18,000 it is ₹72,000 to ₹1,08,000, and you should know that before the first one.
 
 ## When we'd say neither
 
 We don't rank one above the other, and we can't promise how your hair will respond. What we can do is look at the scalp first. Some of the most useful answers don't involve a needle at all. Hair that sheds after an illness, an operation, childbirth or a sudden loss of weight usually fills back in over six to nine months. If a thyroid problem or lupus is behind it, PRP is unlikely to do much, and it is the illness that needs treating. An area that has been smooth for years has little left to stimulate. And if you use minoxidil, don't stop it because you have started injections: when it is stopped, its benefit goes, and the Indian dermatologists who wrote the guidance on PRP say not to rely on PRP alone.
+
+Tell the doctor first if you take blood thinners or regular painkillers, are pregnant or breastfeeding, or have a low platelet count, a bleeding problem, a scalp infection, cancer, or scars that grow thick. Don't stop a blood thinner on your own.
 
 If one of them does make sense for you, here it is carried out by a qualified doctor, after the consultation and with the price explained first. For most people the choice between the two then comes down to budget and how you feel about needles.
 
@@ -88,7 +92,7 @@ Published plans start with three, a month apart, and then a top-up every three t
 No. Pattern hair loss carries on, so the gain has to be kept up. If you stop, expect to lose it over time.
 
 ### Does it hurt?
-There are many small injections, and the scalp is sore afterwards. In the trial, people scored PRP at 6 and GFC at 2.
+There are many small injections, and the scalp is sore afterwards. In the trial, people scored PRP at 6 and GFC at 2. A headache, itching and some shedding for a while can follow.
 
 ### PRP aur GFC mein kya farak hai?
 Dono aapke apne khoon se bante hain. PRP mein platelets scalp mein jaakar growth factors chhodte hain. GFC mein yeh kaam pehle hi tube mein ho jaata hai. Trial mein dono ka result lagbhag barabar tha, bas GFC mein dard kam tha.

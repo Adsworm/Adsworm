@@ -144,6 +144,7 @@ def texts(src, out, live, fms, changed):
             sub("## Journal\n\n", "## Journal\n\n" + "".join("- [%s](%s): %s\n" % (plain(fms[s]["h1"]), SITE + J + s + "/", plain(fms[s]["description"])) for s in ORDER))
             sub("- [Journal](%s/journal/): Plain guides to facials, first consultations, pre-bridal planning and the steam room, from a skin clinic and salon at Subhash Nagar metro, West Delhi." % SITE, "- [Journal](%s/journal/): %s" % (SITE, JOURNAL_DESC))
         else:
+            sub("We don't name devices or brands on this site.", "We don't name our device or its brand on this site.")
             block = ""
             for q in live.pages:
                 block += "## %s\n\n%s\n\n%s\n\n%s\n\n### Questions\n\n%s\n\n" % (q["h1"], SITE + q["path"], plain(q["overview"]["answer"]),
@@ -191,6 +192,10 @@ def main(src, out):
     p = page("men.html", "/men/")
     old = '<li class="bl-ul__item" data-astro-cid-zqo7psap>Beard line or hair fall: <a href="/first-visit/">the first visit</a>.</li>'
     p.swap(old, old + '<li class="bl-ul__item" data-astro-cid-zqo7psap>Thinking about Botox: <a href="%sbotox-for-men-delhi/">the dose, the look and the cost</a>.</li>' % J)
+
+    # The new pages say "Botox", so "we don't name brands on this site" would no longer be true.
+    for name, path, n in (("faq.html", "/faq/", 1), ("body__fat-freezing.html", "/body/fat-freezing/", 2)):
+        page(name, path).swap("We don’t name devices or brands on this site.", "We don’t name our device or its brand on this site.", n)
 
     p = page("pre.html", "/journal/pre-bridal-timeline-winter-wedding/")
     p.swap("We do not put clinical timings on a website, because they depend on the skin in front of the doctor.",
