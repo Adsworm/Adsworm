@@ -227,7 +227,8 @@ class Kit:
         rows = [[c.strip() for c in x.strip().strip("|").split("|")] for x in lines if not re.match(r"^\s*\|?[\s:|-]+\|?\s*$", x)]
         head, rest = rows[0], rows[1:]
         el = copy.copy(self.compare)
-        thead = "<tr><td></td>%s</tr>" % "".join('<th scope="col">%s</th>' % inline(h) for h in head[1:])
+        corner = '<th scope="col">%s</th>' % inline(head[0]) if head[0] else "<td></td>"
+        thead = "<tr>%s%s</tr>" % (corner, "".join('<th scope="col">%s</th>' % inline(h) for h in head[1:]))
         tbody = ""
         for r in rest:
             tbody += '<tr> <th scope="row">%s</th>%s </tr>' % (
@@ -362,7 +363,9 @@ def wa_link(fm, placement):
     return WA + urllib.parse.quote(text, safe="")
 
 
-def render(path, kit, known_slugs=(), drafts=None):
+def render(path, kit, known_slugs=(), drafts=None, live=None):
+    """Preview page by default. With `live` (see build_live.py) the same page is built for the real site:
+    the live security policy and robots line stay, links stay root-relative, and pictures come from /media/."""
     drafts = drafts or {}
     art = parse(path)
     fm = art["fm"]
@@ -375,14 +378,15 @@ def render(path, kit, known_slugs=(), drafts=None):
     s.title.string = fm["title"]
     s.find("meta", attrs={"name": "description"})["content"] = fm["description"]
     s.find("link", rel="canonical")["href"] = url
-    s.find("meta", attrs={"name": "robots"})["content"] = "noindex, nofollow"
+    if not live:
+        s.find("meta", attrs={"name": "robots"})["content"] = "noindex, nofollow"
     for prop, val in (("og:title", fm["title"]), ("og:description", fm["description"]), ("og:url", url),
                       ("article:published_time", str(fm["date"])), ("article:modified_time", str(fm["date"]))):
         tag = s.find("meta", property=prop)
         if tag:
             tag["content"] = val
     csp = s.find("meta", attrs={"http-equiv": "content-security-policy"})
-    if csp:
+    if csp and not live:
         csp.decompose()  # the live policy only allows same-origin assets; a preview is a local file
 
     # schema: same graph as the live page, with this article's values
@@ -394,6 +398,8 @@ def render(path, kit, known_slugs=(), drafts=None):
         t = node.get("@type")
         if t == "BlogPosting":
             node.update(headline=fm["h1"], description=fm["description"], datePublished=str(fm["date"]), dateModified=str(fm["date"]))
+            if live:
+                node["image"] = SITE + live.share(fm["cover"])
         elif t in ("MedicalWebPage", "WebPage"):
             node.update(name=fm["h1"], description=fm["description"], dateModified=str(fm["date"]))
             if not fm.get("medical", True):
@@ -418,7 +424,10 @@ def render(path, kit, known_slugs=(), drafts=None):
     main.select_one("h1").string = smart(fm["h1"])
     main.select_one(".in-short__text").string = smart(fm["inShort"])
     cover = kit.assets["covers"].get(fm.get("coverFrom", ""))
-    if cover:
+    if live:
+        live.cover(main.select_one(".article-head__media picture"), fm["cover"])
+        live.share_tags(s, fm["cover"])
+    elif cover:
         media = main.select_one(".article-head__media")
         media.clear(); media.append(frag(cover))
         media["data-preview-cover"] = "stand-in from /journal/%s/" % fm["coverFrom"]
@@ -475,7 +484,7 @@ def render(path, kit, known_slugs=(), drafts=None):
     proto = copy.copy(rel.find("li")); rel.clear()
     rel["data-count"] = str(len(fm["related"]))
     for href in fm["related"]:
-        title, line = kit.assets["doors"][href]
+        title, line = (live.doors if live else {}).get(href) or kit.assets["doors"][href]
         li = copy.copy(proto)
         li.a["href"] = href
         li.select_one(".related__title").string = title
@@ -487,6 +496,8 @@ def render(path, kit, known_slugs=(), drafts=None):
         href = "/journal/%s/" % item["slug"]
         if href in kit.assets["cards"]:
             more.append(frag(kit.assets["cards"][href]))
+        elif live:
+            more.append(live.card(copy.copy(cproto), drafts[item["slug"]]))
         else:  # another draft: its own headline and tag, and the card picture of its stand-in cover
             target = drafts.get(item["slug"], {})
             donor = kit.assets["cards"].get("/journal/%s/" % target.get("coverFrom", ""))
@@ -523,6 +534,9 @@ def render(path, kit, known_slugs=(), drafts=None):
         a["href"] = "/book/?utm_source=journal&utm_medium=%s&utm_campaign=%s" % (medium, str(fm["ref"]).lower())
 
     # preview marker
+    if live:
+        scope(s, kit)
+        return s, art
     badge = ('<div style="position:fixed;left:12px;bottom:84px;z-index:99999;background:#1c1c1c;color:#fff;font:600 12px/1 system-ui,sans-serif;'
              'padding:8px 10px;border-radius:4px;opacity:.9;pointer-events:none">Preview · not live</div>')
     s.body.append(frag(badge))

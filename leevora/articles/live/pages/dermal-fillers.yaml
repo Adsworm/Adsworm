@@ -1,0 +1,58 @@
+path: /skin/dermal-fillers/
+name: Dermal fillers
+schemaName: Dermal fillers
+title: "Dermal fillers in West Delhi, by a doctor only · Leevora"
+description: "What a dermal filler can do, how long it lasts, what it can’t fix and what to ask first. Done by a doctor only. The consultation has no fee. Subhash Nagar metro."
+date: "2026-12-23"
+dateLong: 23 December 2026
+label: Skin
+h1: Dermal fillers
+answerFirst: Volume where a face has lost it, placed by a doctor only.
+pictures: {hero: H49-4x5, overview: F1b-4x5, check: H42-4x5, share: H49, thumb: H42-4x5}
+overview:
+  heading: What a filler is
+  answer: "A dermal filler is a gel, most often hyaluronic acid, placed under the skin to add volume or soften a fold. At Leevora Aesthetics, at Subhash Nagar metro in West Delhi, fillers are done by a doctor only. The consultation comes first, and it includes hearing if a filler is the wrong answer."
+  body: "People usually ask about lips, cheeks, the folds beside the mouth or a hollow under the eyes. A filler adds volume and does nothing else. It can’t lighten brown skin under the eyes, which is [a different problem with a different treatment](/journal/dark-circles-or-under-eye-hollows/). It can’t stop a muscle folding the skin either; that is what [anti-wrinkle injections](/skin/anti-wrinkle-injections/) are for."
+glance:
+  - [Who looks after you, Carried out by a doctor only]
+  - [How long it lasts, "Hyaluronic acid, usually six to twelve months"]
+  - [Afterwards, "Swelling or a bruise, for days or up to two weeks"]
+steps:
+  - [Consultation first, "The doctor asks what you see in the mirror, about past fillers, allergies and medicines, and tells you if a filler suits you."]
+  - [A plan and its price, "Which area, which product and how much of it. You hear the price before anything begins."]
+  - [The filler, "The gel is placed in small amounts, with a needle or a fine tube called a cannula. You see most of the change straight away, under some swelling."]
+  - [Afterwards, "You’re told how to look after the area. Ask which signs mean you should ring at once, and which number to use."]
+suits:
+  - A hollow or a fold that is there at rest
+  - Lips or cheeks that have lost volume
+  - Had a filler elsewhere, want a doctor’s view
+  - Men as well as women
+before:
+  intro: "Tell the doctor about past fillers, allergies, blood thinners and any skin infection. Questions worth asking:"
+  ask:
+    - Is this product approved for the area I want treated?
+    - Do you keep hyaluronidase here, in case it has to be dissolved?
+    - What would you do first, if not a filler?
+notes:
+  heading: What is discussed first
+  items:
+    - What you want changed, and what should stay as it is
+    - Past fillers, with the product and the date if you know them
+    - Your health, allergies and regular medicines
+    - Whether a filler is the answer, or something else
+    - The price, and what it includes
+related: [/journal/dark-circles-or-under-eye-hollows/, /skin/anti-wrinkle-injections/, /skin/consultation/]
+interest: skin-consultation
+faq:
+  - q: How long do fillers last?
+    a: "Hyaluronic acid fillers usually last six to twelve months. In the lips it is often twelve to eighteen. The body breaks the gel down slowly, so the change fades and doesn’t stop on a date."
+  - q: Are dermal fillers safe?
+    a: "Swelling, redness and bruising are common and pass. The rare danger is gel entering a blood vessel, which can damage the skin or the eyesight. Unusual pain, a change in vision, or skin that turns white or blotchy needs a hospital straight away."
+  - q: Can a filler be dissolved?
+    a: "A hyaluronic acid filler can, with an enzyme called hyaluronidase. Other types can’t be dissolved that way, so ask which type you are being offered."
+  - q: What do dermal fillers cost in Delhi?
+    a: "Two clinics in Hauz Khas print ₹18,000 to ₹35,000 a syringe, and one in Greater Kailash prints ₹18,000 to ₹45,000 for the under-eye. We checked in December 2026. Our price is explained at the consultation, before anything begins."
+  - q: Botox or a filler, which do I need?
+    a: "Botox relaxes a muscle, so it suits lines that show when you move. A filler adds volume, so it suits a hollow or a fold that is there at rest. Some people need one, some both, and some neither."
+  - q: How long before a wedding should I have a filler?
+    a: "At least six weeks for a first time, and three if you have had it before and know how you heal. [The full wedding calendar](/journal/how-long-before-a-wedding-skin-treatments/) has the rest."

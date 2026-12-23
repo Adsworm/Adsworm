@@ -1,0 +1,30 @@
+{
+ "_about": "Crops made from pictures that are already on leevoraaesthetics.com. Each entry: source picture id, ratio, centre of the crop (0 to 1). Alt text comes from the source picture.",
+ "crops": {
+  "H27-16x9": {"src": "H27-21x9", "ratio": [16, 9], "cx": 0.62, "cy": 0.5},
+  "H27-4x5": {"src": "H27-21x9", "ratio": [4, 5], "cx": 0.665, "cy": 0.5},
+  "H60-16x9": {"src": "H60-4x5", "ratio": [16, 9], "cx": 0.5, "cy": 0.36},
+  "H60-4x5": {"src": "H60-4x5", "ratio": [4, 5], "cx": 0.5, "cy": 0.5},
+  "H65-16x9": {"src": "H65-3x2", "ratio": [16, 9], "cx": 0.5, "cy": 0.44},
+  "H65-4x5": {"src": "H65-3x2", "ratio": [4, 5], "cx": 0.55, "cy": 0.5},
+  "H30-16x9": {"src": "H30-3x2", "ratio": [16, 9], "cx": 0.5, "cy": 0.45},
+  "H30-4x5": {"src": "H30-4x5", "ratio": [4, 5], "cx": 0.5, "cy": 0.5},
+  "H45-16x9": {"src": "H45-4x5", "ratio": [16, 9], "cx": 0.5, "cy": 0.37},
+  "H45-4x5": {"src": "H45-4x5", "ratio": [4, 5], "cx": 0.5, "cy": 0.5},
+  "H76-4x5": {"src": "H76-3x2", "ratio": [4, 5], "cx": 0.55, "cy": 0.5},
+  "H46-16x9": {"src": "H46-4x5", "ratio": [16, 9], "cx": 0.5, "cy": 0.38},
+  "H46-4x5": {"src": "H46-4x5", "ratio": [4, 5], "cx": 0.5, "cy": 0.5},
+  "F12-16x9": {"src": "F12-4x5", "ratio": [16, 9], "cx": 0.5, "cy": 0.57},
+  "F12-4x5": {"src": "F12-4x5", "ratio": [4, 5], "cx": 0.5, "cy": 0.5},
+  "H91-16x9": {"src": "H91-3x2", "ratio": [16, 9], "cx": 0.5, "cy": 0.5},
+  "H91-4x5": {"src": "H91-4x5", "ratio": [4, 5], "cx": 0.5, "cy": 0.5},
+  "H59-16x9": {"src": "H59-4x5", "ratio": [16, 9], "cx": 0.5, "cy": 0.32, "only": "share"},
+  "H49-16x9": {"src": "H49-4x5", "ratio": [16, 9], "cx": 0.5, "cy": 0.4, "only": "share"},
+  "H59-4x5": {"src": "H59-4x5", "ratio": [4, 5], "cx": 0.5, "cy": 0.5},
+  "H49-4x5": {"src": "H49-4x5", "ratio": [4, 5], "cx": 0.5, "cy": 0.5},
+  "H31-4x5": {"src": "H31-4x5", "ratio": [4, 5], "cx": 0.5, "cy": 0.5},
+  "H42-4x5": {"src": "H42-4x5", "ratio": [4, 5], "cx": 0.5, "cy": 0.5},
+  "F3b-4x5": {"src": "F3b-4x5", "ratio": [4, 5], "cx": 0.5, "cy": 0.5},
+  "F1b-4x5": {"src": "F1b-4x5", "ratio": [4, 5], "cx": 0.5, "cy": 0.5}
+ }
+}
